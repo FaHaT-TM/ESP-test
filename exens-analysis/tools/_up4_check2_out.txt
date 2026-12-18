@@ -1,0 +1,51 @@
+== last 4 insns of each neighbour ==
+
+-- around 0x3977d0 --
+ 0x3976c0-0x39771e last4=['0x39770f xor r8d, r8d', '0x397712 mov edx, 3', '0x397717 add rsp, 0x28', '0x39771b jmp r10']
+ 0x397720-0x397772 last4=['0x39775c call 0x3fba90', '0x397761 jmp 0x3977b6', '0x397763 mov dword ptr [rsp + 0x20], 0', '0x39776b mov rax, qword ptr [rax + 0xb0]']
+ 0x397772-0x3977b6 last4=['0x3977a7 mov rcx, rdi', '0x3977aa call 0x3d7710', '0x3977af mov eax, ebx', '0x3977b1 mov rbx, qword ptr [rsp + 0x30]']
+ 0x3977b6-0x3977ca last4=['0x3977c3 add rsp, 0x38', '0x3977c7 pop rdi', '0x3977c8 pop rsi', '0x3977c9 ret ']
+ 0x3977d0-0x397867 last4=['0x39785b mov rdi, qword ptr [rsp + 0x68]', '0x397860 add rsp, 0x40', '0x397864 pop r14', '0x397866 ret ']
+ 0x397870-0x397997 last4=['0x397989 call 0x37e610', '0x39798e add rsp, 0xb0', '0x397995 pop rbx', '0x397996 ret ']
+ 0x3979a0-0x397a97 last4=['0x397a8c test eax, eax', '0x397a8e cmovle rcx, rbp', '0x397a92 mov rax, rcx', '0x397a95 jmp 0x397a5c']
+ 0x397aa0-0x397ada last4=['0x397ac7 mov qword ptr [rsp + 0x20], 0', '0x397ad0 call 0x399e50', '0x397ad5 add rsp, 0x48', '0x397ad9 ret ']
+ 0x397ae0-0x397b18 last4=['0x397b0c xor edx, edx', '0x397b0e call 0x399e50', '0x397b13 add rsp, 0x48', '0x397b17 ret ']
+
+-- around 0x5a3d80 --
+ 0x5a3a90-0x5a3aaa last4=['0x5a3a9a sub rsp, rax', '0x5a3a9d mov rcx, qword ptr [rcx + 0x10]', '0x5a3aa1 add rsp, 0x28', '0x5a3aa5 jmp 0x3d5cd0']
+ 0x5a3b20-0x5a3bc5 last4=['0x5a3bba mov rsi, qword ptr [rsp + 0x38]', '0x5a3bbf add rsp, 0x20', '0x5a3bc3 pop rdi', '0x5a3bc4 ret ']
+ 0x5a3bd0-0x5a3d55 last4=['0x5a3d46 mov rcx, rax', '0x5a3d49 call 0x3f94f0', '0x5a3d4e test eax, eax', '0x5a3d50 jmp 0x5a3c95']
+ 0x5a3d60-0x5a3d80 last4=['0x5a3d6d add rcx, 0x48', '0x5a3d71 mov r8d, 1', '0x5a3d77 add rsp, 0x28', '0x5a3d7b jmp 0x49fcf0']
+ 0x5a3d80-0x5a3dd5 last4=['0x5a3dc0 mov qword ptr [rsp + 0x40], 0', '0x5a3dc9 mov rsi, rax', '0x5a3dcc test rax, rax', '0x5a3dcf je 0x5a3e5d']
+ 0x5a3dd5-0x5a3de4 last4=['0x5a3dd5 mov qword ptr [rsp + 0x60], rbx', '0x5a3dda mov rcx, r13', '0x5a3ddd mov rbx, qword ptr [rbp + 0x168]']
+ 0x5a3de4-0x5a3e24 last4=['0x5a3e16 call 0x3a3530', '0x5a3e1b mov rdi, qword ptr [rsp + 0x58]', '0x5a3e20 test eax, eax', '0x5a3e22 jne 0x5a3e30']
+ 0x5a3e24-0x5a3e5d last4=['0x5a3e4f mov ebx, eax', '0x5a3e51 call 0x3a0e50', '0x5a3e56 mov eax, ebx', '0x5a3e58 mov rbx, qword ptr [rsp + 0x60]']
+ 0x5a3e5d-0x5a3e79 last4=['0x5a3e74 pop r12', '0x5a3e76 pop rsi', '0x5a3e77 pop rbp', '0x5a3e78 ret ']
+
+== caller bodies ==
+ site 0x3a49a1 body 0x3a4200-0x3a4b2b (2347 b) strings=['do_sigver_init', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c', 'do_sigver_init', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c', 'do_sigver_init']
+ site 0x4300b6 body 0x430070-0x43029a (554 b) strings=['PKCS7_add_signature', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\pkcs7\\pk7_lib.c', 'PKCS7_add_signer', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\pkcs7\\pk7_lib.c', 'PKCS7_add_signer']
+ site 0x5536a7 body 0x55354a-0x55374c (514 b) strings=['mlx_kem_decapsulate', 'D:\\work\\openssl3-win-build-3.6.0\\providers\\implementations\\kem\\mlx_kem.c', 'unexpected %s shared secret output size: %lu', 'mlx_kem_decapsulate', 'D:\\work\\openssl3-win-build-3.6.0\\providers\\implementations\\kem\\mlx_kem.c']
+ site 0x4c8bc2 body 0x4c8abe-0x4c8be1 (291 b) strings=[]
+ site 0x5a3e47 body 0x5a3e24-0x5a3e5d (57 b) strings=[]
+
+== tail target 0x49fcf0 ==
+ body: 0x49fcf0-0x49fd84 (148 b)
+ strings: ['ossl_x509_add_cert_new', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\x509\\x509_cmp.c']
+  0x49fcf0 mov qword ptr [rsp + 8], rbx
+  0x49fcf5 mov qword ptr [rsp + 0x10], rsi
+  0x49fcfa push rdi
+  0x49fcfb mov eax, 0x20
+  0x49fd00 call 0x3c94b0
+  0x49fd05 sub rsp, rax
+  0x49fd08 mov rax, qword ptr [rcx]
+  0x49fd0b mov edi, r8d
+  0x49fd0e mov rsi, rdx
+  0x49fd11 mov rbx, rcx
+  0x49fd14 test rax, rax
+  0x49fd17 jne 0x49fd67
+  0x49fd19 call 0x3d5df0
+  0x49fd1e mov qword ptr [rbx], rax
+
+0x3a0e00 body: 0x3a0e00-0x3a0e28 (40 b)
+ strings: ['D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\digest.c']

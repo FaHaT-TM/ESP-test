@@ -1,0 +1,4 @@
+base 0x570000  size 1044480
+startmenuexperiencehost.exe
+voutilityservice.exe
+p\CEF\NVIDIA Overlay.exe

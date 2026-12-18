@@ -1,0 +1,17 @@
+game	0x1A0912	11956	Window Class	STALZONE	True
+game	0x75081C	11956	NVOpenGLPbuffer	__wglDummyWindowFodder	False
+game	0xD0AE8	11956	NVOpenGLPbuffer	NVOGLDC invisible	False
+game	0x510AC6	11956	Winit Thread Event Target		True
+parent	0x210B1E	18068	SDL_app	STALCRAFT: X	False
+launcher	0x19091A	11212	NVOpenGLPbuffer	__wglDummyWindowFodder	False
+launcher	0x4C0A0E	11212	NVOpenGLPbuffer	NVOGLDC invisible	False
+launcher	0x2A094C	11212	Winit Thread Event Target		True
+game	0x2E091E	11956	MSCTFIME UI	MSCTFIME UI	False
+game	0x340AE4	11956	IME	Default IME	False
+game	0x120B16	11956	IME	Default IME	False
+game	0x1907D2	11956	IME	Default IME	False
+parent	0xD0920	18068	IME	Default IME	False
+launcher	0x110576	11212	MSCTFIME UI	MSCTFIME UI	False
+launcher	0x5C097E	11212	IME	Default IME	False
+launcher	0x3309E6	11212	IME	Default IME	False
+launcher	0x44098C	11212	IME	Default IME	False

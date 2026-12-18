@@ -1,0 +1,766 @@
+    29  12d8333a-ecfe-4e46-8cda-022675468cc9
+    19  9C7565A2-47C2-4869-B388-8C7F9AD8E577
+    12  Software\Policies\Microsoft\Windows\Safer\CodeIdentifiers
+    10  Software\Microsoft\Windows NT\CurrentVersion\Windows
+     9  Software\Classes
+     8  Software\Microsoft\Windows NT\CurrentVersion
+     8  b7babe9e-3143-4427-bdfa-09a8d1d86eef
+     7  SOFTWARE\Classes
+     7  5e3931ac-da7b-4f79-ae65-4eca79d113f5
+     6  http://schemas.microsoft.com/SMI/2011/WindowsSettings
+     6  de691b8b-40e8-4a61-a2cc-177b0df5f475
+     6  1c12ccd5-d6a9-4fcb-918e-451d522a04da
+     5  System\CurrentControlSet\Services
+     5  System\CurrentControlSet\Control
+     5  System\Setup
+     5  Software\Microsoft\OLE
+     5  System\CurrentControlSet\Control\SafeBoot\Option
+     5  e30cb393-cbf0-46d8-21b1-0e8cb7e5d1cf
+     5  0f3a91cc-ba6b-49fc-9fbf-5aff37013177
+     4  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/stove/BaseSDK.dll
+     4  System\CurrentControlSet\Control\Keyboard Layout
+     4  \\.\pipe
+     4  SYSTEM\Setup
+     4  Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+     4  Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\InstalledSDB
+     4  \\.\DISPLAY
+     4  SYSTEM\CurrentControlSet\Control\MiniNT
+     4  SYSTEM\CurrentControlSet\Services\crypt32
+     4  51B76210-7912-43EC-948A-BF867C0B324B
+     4  7B051648-D996-466B-81C5-47E032DDEB65
+     4  http://schemas.microsoft.com/SMI/2014/WindowsSettings
+     4  http://schemas.microsoft.com/SMI/2017/WindowsSettings
+     4  http://schemas.microsoft.com/SMI/2016/WindowsSettings
+     4  Software\Microsoft\WindowsRuntime
+     4  Software\Classes\PackagedCom
+     4  http://schemas.microsoft.com/SMI/2020/WindowsSettings
+     4  http://schemas.microsoft.com/SMI/2019/WindowsSettings
+     4  http://schemas.microsoft.com/SMI/2005/WindowsSettings
+     4  SYSTEM\CurrentControlSet\Control\WOW
+     4  System\CurrentControlSet\Control\NLS\Language
+     4  System\CurrentControlSet\Services\Tcpip\Parameters
+     4  Software\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\
+     4  System\CurrentControlSet\Control\MUI\UILanguages
+     4  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Perflib
+     3  5AEA657D-F3F5-4BD8-BFE9-A4B537FA24C3
+     3  http://ocsp2.globalsign.com/rootr60;
+     3  http://secure.globalsign.com/cacert/root-r6.crt06
+     3  http://crl.globalsign.com/root-r6.crl0!
+     3  http://secure.globalsign.com/cacert/gsgccr6alphasslca2025.crt0<
+     3  https://www.globalsign.com/repository/0D
+     3  Software\Microsoft\Windows\CurrentVersion\Explorer
+     3  Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+     3  Software\Policies\Microsoft\Internet Explorer\Main
+     3  Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings
+     3  SOFTWARE\Microsoft\Windows NT\CurrentVersion
+     3  24CF051B-7E9E-4730-9B52-78E64066EE6A
+     3  SOFTWARE\Microsoft\Windows\CurrentVersion\WINEVT\Publishers
+     3  System\HardwareConfig
+     3  SOFTWARE\Microsoft\Windows\CurrentVersion\Setup
+     3  Software\Microsoft\Windows\CurrentVersion\Setup
+     3  SYSTEM\Setup\SetupapiLogStatus
+     3  SYSTEM\Setup\SetupapiLogRename
+     3  SYSTEM\CurrentControlSet\Hardware Profiles\Current
+     3  00000000-0000-0000-0000-000000000000
+     3  SYSTEM\CurrentControlSet\Control
+     3  Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags
+     3  Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers
+     3  Software\Microsoft\Windows\CurrentVersion
+     3  HARDWARE\DESCRIPTION\System\CentralProcessor\0
+     3  Software\Microsoft\Cryptography\Wintrust\Config
+     3  Software\Microsoft\COM3
+     3  SOFTWARE\Microsoft\OLE
+     3  Software\Microsoft\Ole\AppCompat
+     3  Software\Microsoft\OLE\Tracing
+     3  Software\Microsoft\Ole
+     3  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Containers
+     3  00030003-0000-0000-C000-000000000046
+     3  Software\Classes\
+     3  SYSTEM\CurrentControlSet\Control\Session Manager
+     3  Software\Microsoft\LanguageOverlay
+     3  3e98aa54-864d-41bd-8f12-485edf083f17
+     3  2420933f-ab2a-44fb-9b13-64e856bcba43
+     2  2A335767-FC94-417F-ABC4-B4122ADBEE60
+     2  1274D398-C3C8-422E-87DD-2FAFFD5A7F2F
+     2  http://www.usertrust.com1
+     2  http://logo.verisign.com/vslogo.gif0
+     2  9FC8E510-A27C-4B3B-B9A3-BF65F00256A8
+     2  56FDF344-FD6D-11D0-958A-006097C9A090
+     2  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/steam_api64.dllP
+     2  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/fmodstudio.dll
+     2  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/stalzoner.exe
+     2  https://www.globalsign.com/repository/0
+     2  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/glfw3_64.dll
+     2  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/glfw3_64.dllll
+     2  Software\Microsoft\RegEdt32
+     2  SOFTWARE\\MICROSOFT\\CLOCK
+     2  Software\Microsoft\Windows NT\CurrentVersion\Devices
+     2  SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\EXTENSIONS
+     2  SOFTWARE\\MICROSOFT\\CHARMAP
+     2  SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\NETWORK\\PERSISTENT CONNECTIONS
+     2  Software\Microsoft\Windows NT\CurrentVersion\PrinterPorts
+     2  SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\TRUETYPE
+     2  SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\TWAIN
+     2  SOFTWARE\\MICROSOFT\\WINDOWS HELP
+     2  SYSTEM\\CURRENTCONTROLSET\\CONTROL\\WOW
+     2  Software\Valve\Steam\ActiveProcess
+     2  20D04FE0-3AEA-1069-A2D8-08002B30309D
+     2  Software\Microsoft\Windows\CurrentVersion\Explorer\TypedPaths
+     2  Software\Microsoft\Windows\CurrentVersion\Explorer\RunMRU
+     2  SOFTWARE\Microsoft\Windows\CurrentVersion\Themes\Personalize
+     2  Software\Policies
+     2  Software\Policies\Microsoft\Internet Explorer
+     2  Software\Policies\
+     2  Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\Zones
+     2  Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap
+     2  System\CurrentControlSet\Services\CoreUI\Navigation\ActivationPolicy
+     2  Software\Microsoft\Input
+     2  SYSTEM\CurrentControlSet\Control\WMI\Security
+     2  SYSTEM\CurrentControlSet\Control\WMI\AutoLogger
+     2  SYSTEM\CurrentControlSet\Services
+     2  SYSTEM\CurrentControlSet\Control\OsExtensionDatabase
+     2  SYSTEM\CurrentControlSet\Control\FirmwareResources
+     2  F750E6C3-38EE-11D1-85E5-00C04FC295EE
+     2  SYSTEM\CurrentControlSet\Control\Class
+     2  SOFTWARE\Microsoft\Windows\CurrentVersion\WINEVT\Channels
+     2  SYSTEM\CurrentControlSet\Services\Eventlog
+     2  0811c1af-7a07-4a06-82ed-869455cdf713
+     2  SOFTWARE\CLASSES
+     2  Software\Microsoft\Windows\CurrentVersion\AdvertisingInfo
+     2  SOFTWARE\Classes\OneCoreContracts\%s
+     2  Software\Microsoft\Windows\CurrentVersion\AppReadiness
+     2  Software\Microsoft\Direct3D
+     2  System\CurrentControlSet\Control\GraphicsDrivers
+     2  Software\Microsoft\DXTools
+     2  Software\Microsoft\Avalon.Graphics
+     2  Software\Classes\CLSID\
+     2  Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Custom
+     2  Software\Microsoft\Windows NT\CurrentVersion\ProfileList
+     2  SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList
+     2  Software\Microsoft\Windows\CurrentVersion\ThemeManager
+     2  Software\Microsoft\Windows\DWM
+     2  SOFTWARE\Microsoft\Windows\CurrentVersion\AppOnHMD
+     2  SOFTWARE\Microsoft\Windows NT\CurrentVersion\LanguagePack\DataStore_V1.0
+     2  SOFTWARE\Microsoft\Windows NT\CurrentVersion\LanguagePack\SurrogateFallback
+     2  SOFTWARE\Policies\Microsoft\Windows NT\Printers
+     2  Software\Microsoft\Windows NT\CurrentVersion\Type 1 Installer\Type 1 Fonts
+     2  SOFTWARE\Microsoft\Windows NT\CurrentVersion\FontLink\SystemLink
+     2  Software\Microsoft\Windows NT\CurrentVersion\GRE_Initialize
+     2  Software\Microsoft\Cryptography\OID
+     2  Software\Microsoft\Cryptography\OID\
+     2  SYSTEM\CurrentControlSet\Services\KDC
+     2  SYSTEM\CurrentControlSet\Control\Cryptography\ECCParameters
+     2  Software\Microsoft\Cryptography\OID\EncodingType 0\CertDllCreateCertificateChainEngine\Config
+     2  SYSTEM\CurrentControlSet\Control\CI\Config
+     2  Software\Microsoft\SystemCertificates\Root\ProtectedRoots
+     2  Software\Microsoft\SystemCertificates
+     2  Software\Microsoft\SystemCertificates\AuthRoot\AutoUpdate
+     2  Software\Policies\Microsoft\SystemCertificates\TrustedPublisher\Safer
+     2  Software\Microsoft\SystemCertificates\TrustedPublisher\Safer
+     2  Software\Policies\Microsoft\SystemCertificates\Root\ProtectedRoots
+     2  Software\Policies\Microsoft\SystemCertificates\AuthRoot
+     2  http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en
+     2  Software\Policies\Microsoft\SystemCertificates
+     2  Software\Microsoft\EnterpriseCertificates
+     2  Software\Policies\Microsoft\SystemCertificates\ChainEngine\Config
+     2  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppContainer\Mappings\%s
+     2  Software\Microsoft\Cryptography\Services
+     2  Software\Microsoft\WCOSCertificates
+     2  https://%s/%s/%s
+     2  https://%s.pinrules.crt/%s
+     2  Software\Microsoft\Windows\Windows Error Reporting
+     2  SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\DataCollection
+     2  Software\Microsoft\Windows\CurrentVersion\PFX
+     2  Software\Microsoft\Cryptography\PFX
+     2  Software\Microsoft\Cryptography\OID\EncodingType 0\CertDllCreateCertificateChainEngine\Config\ClientAuthSortOrder
+     2  Software\Microsoft
+     2  Software\Microsoft\Cryptography\CatalogDB
+     2  SOFTWARE\Classes\CLSID
+     2  e2011457-1546-43c5-a5fe-008deee3d3f0
+     2  35138b9a-5d96-4fbd-8e2d-a2440225f93a
+     2  4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38
+     2  1f676c76-80e1-4239-95bb-83d0f6d0da78
+     2  8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a
+     2  Software\Microsoft\Windows\Tablet PC\
+     2  Software\Policies\Microsoft\Windows\Display
+     2  System\CurrentControlSet\Control\Error Message Instrument\
+     2  System\CurrentControlSet\Control\Keyboard Layouts\
+     2  System\CurrentControlSet\Control\Keyboard Layout\
+     2  Software\Microsoft\Windows\CurrentVersion\Media Center\
+     2  Software\Microsoft\Windows\CurrentVersion\Reliability
+     2  Software\Policies\Microsoft\Windows NT\Reliability
+     2  System\CurrentControlSet\Services\EventLog\Application\Error Instrument\
+     2  SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags
+     2  System\CurrentControlSet\Services\i8042prt\Parameters
+     2  software\microsoft\windows\currentversion\setup\PnpLockdownFiles
+     2  software\microsoft\windows\currentversion\setup\PnpResources
+     2  Software\Microsoft\HookOleObject
+     2  b5866878-bd99-11d0-b04b-00c04fd91550
+     2  Software\Microsoft\Rpc
+     2  SOFTWARE\Microsoft\OLE\Diagnosis
+     2  Software\Microsoft\Ole\FeatureDevelopmentProperties
+     2  Software\Microsoft\OLE\AppCompat
+     2  Software\Classes\Unmarshalers\System\
+     2  Software\Classes\Local Settings
+     2  Software\Policies\Microsoft\Windows\App Management
+     2  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options
+     2  SOFTWARE\Microsoft\Ole\AppCompat\DisablePerAppHive
+     2  Software\Microsoft\WindowsRuntime\AllowedCOMCLSIDs\
+     2  Software\Classes\Extensions
+     2  Software\Classes\ActivatableClasses
+     2  00000003-0000-0000-C000-000000000046
+     2  Software\Microsoft\Windows\CurrentVersion\Diagnostics\DiagTrack\Partners\COM\RundownIIDsOfInterest
+     2  SOFTWARE\Microsoft\Windows NT\CurrentVersion\DebugObjectRPCEnabled
+     2  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppContainer\Mappings\
+     2  System\CurrentControlSet\Control\Nls\Sorting\Ids
+     2  Software\Microsoft\Windows\CurrentVersion\SideBySide
+     2  http://schemas.microsoft.com/SMI/2013/WindowsSettings
+     2  System\CurrentControlSet\Control\Terminal Server
+     2  System\CurrentControlSet\Control\ComputerName
+     2  SYSTEM\CurrentControlSet\Control\WinInit
+     2  \\.\MountPointManager
+     2  0497B57D-2E66-424F-A0C6-157CD5D41700
+     2  System\CurrentControlSet\Control\Session Manager\AppCertDlls
+     2  System\CurrentControlSet\Control\MUI\CallbackDlls
+     2  System\CurrentControlSet\Services\LanmanServer\Parameters
+     2  System\CurrentControlSet\Services\DnsCache\Parameters
+     2  Software\Microsoft\CoreShell\Oobe
+     2  Software\Microsoft\Windows NT\CurrentVersion\Terminal Server\Compatibility\Applications\
+     2  Software\Policies\Microsoft\Windows\AppCompat
+     2  Software\Microsoft\Windows NT\CurrentVersion\AeDebug
+     2  Software\Microsoft\Windows NT\CurrentVersion\AeDebugProtected
+     2  Software\Microsoft\Windows NT\CurrentVersion\AeDebug\AutoExclusionList
+     2  Software\Microsoft\Windows NT\CurrentVersion\AeDebugProtected\AutoExclusionList
+     2  Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Quirks
+     2  Software\Microsoft\Windows\Containers
+     2  System\CurrentControlSet\Control\ComputerName\ActiveComputerName
+     2  System\CurrentControlSet\Control\ComputerName\ComputerName
+     2  \\.\PhysicalDrive
+     2  System\CurrentControlSet\Services\Winsock2\Parameters
+     2  System\CurrentControlSet\Services\WinSock2\Parameters
+     2  HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\WinSock2\Parameters
+     2  System\CurrentControlSet\Services\WS2IFSL
+     2  Software\Microsoft\Windows\CurrentVersion\Explorer\FileAssociation
+     2  Software\Microsoft\Windows\CurrentVersion\Policies
+     2  SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Scaling
+     2  Software\Microsoft\Windows NT\CurrentVersion\OEM
+     2  Software\Microsoft\SecurityManager\AdminCapabilities
+     2  Software\Policies\Microsoft\Control Panel\Desktop
+     2  Software\Policies\Microsoft\MUI\Settings
+     2  System\CurrentControlSet\Control\MUI\Settings
+     2  System\CurrentControlSet\Control\ProductOptions
+     2  System\CurrentControlSet\Control\StateSeparation\RedirectionMap\Files
+     2  System\CurrentControlSet\Control\StateSeparation\RedirectionMap\Keys
+     2  Hardware\DeviceMap
+     2  System\CurrentControlSet\Control\Session Manager
+     2  Software\Microsoft\Windows NT\CurrentVersion\Image File Execution Options
+     2  System\CurrentControlSet\Control\Srp\GP\DLL
+     2  Software\Microsoft\Windows\CurrentVersion\SideBySide\AssemblyStorageRoots
+     2  System\CurrentControlSet\Control\Session Manager\kernel
+     2  SYSTEM\CurrentControlSet\Control\Nls\CustomLocale
+     2  Software\Microsoft\Windows\CurrentVersion\AppModel\StateChange
+     2  Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Compatibility Assistant\
+     2  Software\Microsoft\SQMClient\Windows\WMR
+     2  Software\Microsoft\Windows\Windows Error Reporting\Escalation
+     2  Software\Microsoft\Windows
+     2  System\CurrentControlSet\Control\Session Manager\Safe Load Prefixes
+     2  System\CurrentControlSet\Control\MUI\Settings\LanguageConfiguration
+     2  SOFTWARE\Microsoft\windows nt\CurrentVersion\Image File Execution Options\
+     2  SYSTEM\CurrentControlSet\Control\Session Manager\Segment Heap
+     2  System\CurrentControlSet\Control\ValidationRunlevels
+     2  System\CurrentControlSet\Control\MUI\UILanguages\PendingDelete
+     2  System\CurrentControlSet\Control\CommonGlobUserSettings\
+     2  SYSTEM\CurrentControlSet\Control\International
+     2  http://go.microsoft.com/fwlink/?LinkId=228610 for recommended diagnostic steps and the procedure to re-enable account creation.
+     2  https://go.microsoft.com/fwlink/?linkid=851152 for more information.
+     2  https://go.microsoft.com/fwlink/?linkid=852747
+     2  https://symweb
+     2  https://msdl.microsoft.com/download/symbols
+     2  Software\Microsoft\Windows\CurrentVersion\Internet Settings\Wpad
+     2  Software\Policies\Microsoft\Windows\Safer
+     2  2d6ed70e-d98b-4090-9119-0f10a607fcb7
+     1  http://i.pki.goog/r4.crt0+
+     1  http://c.pki.goog/r/r4.crl0
+     1  D5C4136A-93E5-4678-A6F8-0B2D9BB10999
+     1  abbf927a-2286-4a99-a699-276aa1deaad7
+     1  9a9ee07e-db0d-4da5-be18-a9d7742eebfb
+     1  8b21d652-152d-453e-b286-78b81f98ee02
+     1  c0f9b24b-3338-4784-a8d2-8e6e1d058e04
+     1  9dcfab8c-19d5-4d3b-9e33-87954f1c3022
+     1  e9dbe42e-998c-4e46-ad4c-2aa85fc2618d
+     1  a18562cb-1d98-4f8e-b84b-b95801cf8af6
+     1  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client.json0G
+     1  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/fmodstudio.dllQG
+     1  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/stalzoner.exeM
+     1  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/slug_c.dll
+     1  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/steam_api64.dllC
+     1  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/fmod.dll
+     1  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/update.json
+     1  365efd5a-43be-4acf-ba05-91fe27947e1d
+     1  https://12d8333a
+     1  https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/native_client/9a99f8fc-145100/stalzone_rust/glfw3_64.dllpX
+     1  https://sourceforge.net/project/?group_id=1519
+     1  http://chasen.aist-nara.ac.jp/chasen/distribution.html
+     1  http://casper.beckman.uiuc.edu/~c-tsai4
+     1  Software\Valve\Steam
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\Ribbon
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\Progress
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\IEAK
+     1  26EE0668-A00A-44D7-9371-BEB064C98683
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\SyncRootManager
+     1  SOFTWARE\Microsoft\TabletTip\ConvertibleSlateModeChanged
+     1  Software\Microsoft\Internet Explorer\Main
+     1  Software\Microsoft\Internet Explorer\Toolbar
+     1  BB06C0E4-D293-4F75-8A90-CB05B6477EEE
+     1  BB06C0E4-D293-4f75-8A90-CB05B6477EEE
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Advanced
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\AutoComplete\Client\
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\Browser Helper Objects
+     1  Software\Microsoft\OneDrive
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\StorageProvider\
+     1  Software\Microsoft\Windows\CurrentVersion\DeviceAccess\
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\StorageProviderStatus
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\Windows.playto
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\Windows.HistoryVaultRestore
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\Windows.RibbonSync.WorkOfflineOnline
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\Windows.AddMediaServer
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\Windows.BitLocker
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\CommandStore\shell\Windows.CleanUp
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\Search\PrimaryProperties\UnindexedLocations
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\Search\Preferences
+     1  679F85CB-0220-4080-B29B-5540CC05AAB6
+     1  C58C4893-3BE0-4B45-ABB5-A63E4B8C8651
+     1  17CD9488-1228-4B2F-88CE-4298E93E0966
+     1  F942C606-0914-47AB-BE56-1321B8035096
+     1  21EC2020-3AEA-1069-A2DD-08002B30309D
+     1  Software\Microsoft\Internet Explorer\Toolbar\QuickComplete
+     1  Software\Microsoft\Internet Explorer\Explorer Bars\
+     1  SOFTWARE\Microsoft\Internet Explorer\Main
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\Discardable\PostSetup\Component Categories64
+     1  9343812e-1c37-4a49-a12e-4b2d810d956b
+     1  Software\Microsoft\Windows Search
+     1  SOFTWARE\Microsoft\Cryptography
+     1  Software\Microsoft\Internet Explorer\Toolbar\ShellBrowser
+     1  8E718888-423F-11D2-876E-00A0C9082467
+     1  A4756F80-4AE7-4A1F-A776-F5E9D9B04406
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\WordWheelQuery
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\WCOSEnumerationConfigurableBlockedlist
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\WCOSNavigationBaselineAllowedlist
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\WCOSNavigationConfigurableBlockedlist
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\AllowedEnumeration
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\WCOSEnumerationBaselineAllowedlist
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\AllowedNavigation
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\StreamMRU
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\Streams\<nil>
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\Url History
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\SmallIcons
+     1  Software\Microsoft\Internet Explorer\URLSearchHooks
+     1  88E9D4A2-EF35-4D5D-BD0A-A191A61C1174
+     1  44075D61-2050-4DF4-BC5D-CBA88A84E75B
+     1  2627E361-24E2-4F14-99ED-A20D0685D8DD
+     1  1BBC83F3-72CB-453B-AD96-E1028AFFB5E9
+     1  62A252CF-8307-4B1F-90C6-1873ED297017
+     1  1ABAC973-1361-4C7B-B9CE-6A084DB70189
+     1  46E29DC9-EF87-48E3-A497-7D40369DAC79
+     1  SOFTWARE\NVIDIA Corporation\Global\NvApp\ShadowPlay
+     1  9988E254-4118-4CC0-B2DD-A533352B7330
+     1  F54CC444-0903-46F8-AF1E-105BE5E18F46
+     1  01E65E01-8E85-4eb7-BFD2-CFC47DF47519
+     1  BE4025FB-44A7-44a8-9A6E-10FA8128031B
+     1  SOFTWARE\Khronos\Vulkan\Drivers
+     1  SOFTWARE\Khronos\OpenCL\Vendors
+     1  SYSTEM\CurrentControlSet\Control\Class\
+     1  Software\Microsoft\Shell
+     1  Software\Microsoft\Windows NT\CurrentVersion\FontSubstitutes
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\NoFirstClickActivate
+     1  HKLM\%ws key. Error = 0x%08X
+     1  HKLM\SYSTEM\CurrentControlSet is allowed.
+     1  System\CurrentControlSet
+     1  System\CurrentControlSet\Control\Class
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\WUDF\Services
+     1  SYSTEM\CurrentControlSet\Control\PendingDriverOperations\Services
+     1  System\CurrentControlSet\Enum
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce
+     1  System\CurrentControlSet\
+     1  SYSTEM\CurrentControlSet\Services\EventLog
+     1  SYSTEM\CurrentControlSet\Control\DeviceClasses
+     1  SYSTEM\DriverDatabase
+     1  SYSTEM\HardwareConfig
+     1  SYSTEM\CurrentControlSet\Enum
+     1  SYSTEM\CurrentControlSet\Control\DeviceContainers
+     1  SYSTEM\CurrentControlSet\Control\DevicePanels
+     1  SYSTEM\CurrentControlSet\Control\PendingDriverOperations\OsExtensionDatabase
+     1  SYSTEM\CurrentControlSet\Control\WMI
+     1  SYSTEM\CurrentControlSet\Control\Wdf
+     1  System\HardwareConfig\Current\ComputerIds
+     1  SOFTWARE\Microsoft\Windows Media Foundation
+     1  SOFTWARE\Wow6432Node\Microsoft\Windows Media Foundation
+     1  SOFTWARE\WowAA32Node\Microsoft\Windows Media Foundation
+     1  SYSTEM\CurrentControlSet\Control\WMI\Autologger
+     1  SYSTEM\CurrentControlSet\Control\OSExtensionDatabase
+     1  SYSTEM\CurrentControlSet\Control\Power\PowerSettings
+     1  SYSTEM\CurrentControlSet\Control\MediaCategories
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\drivers.desc
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Drivers32
+     1  SOFTWARE\Microsoft\Cryptography\Calais\Readers
+     1  SOFTWARE\Microsoft\Cryptography\Calais\SmartCards
+     1  SYSTEM\ControlSet001
+     1  SYSTEM\CurrentControlSet
+     1  SYSTEM\CurrentControlSet\Control\Power\PowerSettings\%ws
+     1  SYSTEM\CurrentControlSet\Hardware Profiles
+     1  SYSTEM\CurrentControlSet\Control\CriticalDeviceDatabase
+     1  6bdd1fc1-810f-11d0-bec7-08002be2092f
+     1  66f250d6-7801-4a64-b139-eea80a450b24
+     1  7ebefbc0-3200-11d2-b4c2-00a0c9697d07
+     1  4d36e964-e325-11ce-bfc1-08002be10318
+     1  d45b1c18-c8fa-11d1-9f77-0000f805f530
+     1  c166523c-fe0c-4a94-a586-f1a80cfbbf3e
+     1  5989fce8-9cd0-467d-8a6a-5419e31529d4
+     1  c06ff265-ae09-48f0-812c-16753d7cba83
+     1  c243ffbd-3afc-45e9-b3d3-2ba18bc7ebc5
+     1  72631e54-78a4-11d0-bcf7-00aa00b7b32a
+     1  53d29ef7-377c-4d14-864b-eb3a85769359
+     1  e0cbf06c-cd8b-4647-bb8a-263b43f0f974
+     1  4d36e965-e325-11ce-bfc1-08002be10318
+     1  4d36e966-e325-11ce-bfc1-08002be10318
+     1  6bdd1fc2-810f-11d0-bec7-08002be2092f
+     1  14b62f50-3f15-11dd-ae16-0800200c9a66
+     1  4d36e967-e325-11ce-bfc1-08002be10318
+     1  4d36e968-e325-11ce-bfc1-08002be10318
+     1  48721b56-6795-11d2-b1a8-0080c72e74a2
+     1  49ce6ac8-6f86-11d2-b1e5-0080c72e74a2
+     1  9da2b80f-f89f-4a49-a5c2-511b085b9e8a
+     1  c459df55-db08-11d1-b009-00a0c9081ff6
+     1  e2f84ce7-8efa-411c-aa69-97454ca4cb57
+     1  4d36e969-e325-11ce-bfc1-08002be10318
+     1  f2e7dd72-6468-4e36-b6f1-6488f42c1b52
+     1  4d36e980-e325-11ce-bfc1-08002be10318
+     1  6bdd1fc3-810f-11d0-bec7-08002be2092f
+     1  4d36e96a-e325-11ce-bfc1-08002be10318
+     1  745a17a0-74d3-11d0-b6fe-00a0c90f57da
+     1  2a9fe532-0cdc-44f9-9827-76192f2ca2fb
+     1  d612553d-06b1-49ca-8938-e39ef80eb16f
+     1  6bdd1fc6-810f-11d0-bec7-08002be2092f
+     1  6bdd1fc5-810f-11d0-bec7-08002be2092f
+     1  e55fa6f9-128c-4d04-abab-630c74b1453a
+     1  4d36e96b-e325-11ce-bfc1-08002be10318
+     1  8ecc055d-047f-11d1-a537-0000f8753ed1
+     1  4d36e96c-e325-11ce-bfc1-08002be10318
+     1  43675d81-502a-4a82-9f84-b75f418c5dea
+     1  ce5939ae-ebde-11d0-b181-0000f8753ec4
+     1  5099944a-f6b9-4057-a056-8c550228544c
+     1  d421b08e-6d16-41ca-9c4d-9147e5ac98e0
+     1  4d36e96d-e325-11ce-bfc1-08002be10318
+     1  4d36e96e-e325-11ce-bfc1-08002be10318
+     1  4d36e96f-e325-11ce-bfc1-08002be10318
+     1  4d36e970-e325-11ce-bfc1-08002be10318
+     1  4d36e971-e325-11ce-bfc1-08002be10318
+     1  50906cb8-ba12-11d1-bf5d-0000f805f530
+     1  4d36e972-e325-11ce-bfc1-08002be10318
+     1  4d36e973-e325-11ce-bfc1-08002be10318
+     1  87ef9ad1-8f70-49ee-b215-ab1fcadcbe3c
+     1  4d36e974-e325-11ce-bfc1-08002be10318
+     1  4d36e975-e325-11ce-bfc1-08002be10318
+     1  4d36e976-e325-11ce-bfc1-08002be10318
+     1  d45b1c18-c8fa-11d1-9F77-0000f805f530
+     1  4d36e977-e325-11ce-bfc1-08002be10318
+     1  4658ee7e-f050-11d1-b6bd-00c04fa372a7
+     1  4d36e978-e325-11ce-bfc1-08002be10318
+     1  4d36e979-e325-11ce-bfc1-08002be10318
+     1  4d36e97a-e325-11ce-bfc1-08002be10318
+     1  1ed2bbf9-11f0-4084-b21f-ad83a8e6dcdc
+     1  50127dc3-0f36-415e-a6cc-4cb3be910b65
+     1  5630831c-06c9-4856-b327-f5d32586e060
+     1  9d6d66a6-0b0c-4563-9077-a0e9a7955ae4
+     1  13e42dfa-85d9-424d-8646-28a70f864f9c
+     1  d48179be-ec20-11d1-b6b8-00c04fa372a7
+     1  4d36e97b-e325-11ce-bfc1-08002be10318
+     1  a0a588a4-c46f-4b37-b7ea-c82fe89870c6
+     1  268c95a1-edfe-11d3-95c3-0010dc4050a5
+     1  d94ee5d8-d189-4994-83d2-f68d7d41b0e6
+     1  5175d334-c371-4806-b3ba-71fd53c9258d
+     1  990a2bd7-e738-46c7-b26f-1cf8fb9f1391
+     1  db4f6ddd-9c0e-45e4-9597-78dbbad0f412
+     1  50dd5230-ba8a-11d1-bf5d-0000f805f530
+     1  62f9c741-b25a-46ce-b54c-9bccce08b6f2
+     1  4d36e97c-e325-11ce-bfc1-08002be10318
+     1  4d36e97d-e325-11ce-bfc1-08002be10318
+     1  6d807884-7d21-11cf-801c-08002be10318
+     1  88a1c342-4539-11d3-b88d-00c04fad5171
+     1  4d36e97e-e325-11ce-bfc1-08002be10318
+     1  36fc9e60-c465-11cf-8056-444553540000
+     1  88bae032-5a81-49f0-bc3d-a4ff138216d6
+     1  bbbe8734-08fa-4966-b6a6-4e5ad010cdd7
+     1  71a27cdd-812a-11d0-bec7-08002be2092f
+     1  533c5b84-ec70-11d2-9505-00c04f79deaf
+     1  25dbce51-6c8f-4a72-8a6d-b54c2b4fc835
+     1  eec5ad98-8080-425f-922a-dabf3de3f69a
+     1  c30ecea0-11ef-4ef9-b02e-6af81e6e65c0
+     1  05f5cfe2-4733-4950-a6bb-07aad01a3a84
+     1  d61ca365-5af4-4486-998b-9db4734c6ca3
+     1  SYSTEM\CurrentControlSet\Services\%ws
+     1  SYSTEM\CurrentControlSet\Services\EventLog\%ws
+     1  SYSTEM\CurrentControlSet\%ws\%ws
+     1  SYSTEM\Setup\BuildUpdate
+     1  SYSTEM\CurrentControlSet\Control\ProductOptions
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Component Based Servicing
+     1  SYSTEM\CurrentControlSet\Control\GroupOrderList
+     1  bf1a281b-ad7b-4476-ac95-f47682990ce7
+     1  System\CurrentControlSet\Hardware Profiles\Current
+     1  System\CurrentControlSet\Hardware Profiles
+     1  System\CurrentControlSet\Control\DeviceClasses
+     1  SYSTEM\CURRENTCONTROLSET\HARDWARE PROFILES\CURRENT
+     1  System\CurrentControlSet\Control\DeviceContainers\%s
+     1  System\CurrentControlSet\Control\DevicePanels\%s
+     1  System\WindowManagementConversation
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\PLM
+     1  Software\Policies\Microsoft\Windows\AdvertisingInfo
+     1  F6151BD3-458B-4C93-9088-9F6A37F9EE97
+     1  Hardware\Description\System\BIOS
+     1  Software\Microsoft\Windows\CurrentVersion\SharedPC
+     1  6296CE48-18F7-47B6-848A-7E8E56FADD6F
+     1  Software\Microsoft\XAML
+     1  Software\Microsoft\Windows\CurrentVersion\Authentication\LogonUI\Notifications\BackgroundCapability
+     1  System\HolographicKeyboardAndCursorConversation
+     1  SOFTWARE\Microsoft\Windows\Windows Error Reporting
+     1  Software\Microsoft\WindowsRuntime\ActivatableClassId\Windows.Internal.UI.StartScreen.JumpListBrokered
+     1  Software\Microsoft\Shell\CShellUseCoreShell
+     1  0407d24e-53de-4c9a-9ba1-9ced54641188
+     1  E6F07B5F-EE97-4a90-B076-33F57BF4EAA7
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced\PackageActivate
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\AppModel\StateRepository
+     1  System\Setup\Status
+     1  Software\Microsoft\Windows\CurrentVersion\Appx\PackageVolumes
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\PackageRepository
+     1  Software\Microsoft\Windows\CurrentVersion\Appx
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\AppX\AppxAllUserStore\DownlevelInstalled
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\AppX\AppxAllUserStore\Staged
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\AppX\AppxAllUserStore\Upgrade
+     1  9104db00-b51f-4774-a4bb-f3f68c556cb6
+     1  Software\Policies\Microsoft\Windows\Appx
+     1  Software\Microsoft\Windows\CurrentVersion\Appx\PurgeList
+     1  Software\Microsoft\Windows\CurrentVersion\AppModel\StateRepositoryStatus
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Appx
+     1  Software\Microsoft\Windows\Dwm
+     1  System\CompositionEngine
+     1  http://www.w3.org/2001/XMLSchema-instance"
+     1  18A8B5B2-9D2F-4DB2-8307-196B5CC0CE6B
+     1  9DE6F12F-0CB2-45E3-BAF1-FB0978255646
+     1  22624CAC-FE50-451E-9261-E7F22AAB93EC
+     1  5F72496A-514E-45FD-BF6C-21D75296EB78
+     1  63C7DCCD-B53C-4A01-A9E3-30F6C38D793E
+     1  8F5A098F-FE98-46EB-B2F6-859078D5E2F7
+     1  E1236381-9522-4BB0-B0AB-AEF2CAB1205F
+     1  10C4200A-0E69-40EA-8153-5F6ABB003C08
+     1  E6B77E90-C966-4BC5-A29B-3EF9B2ADFFD1
+     1  D2F983A5-5880-4964-B98F-67319C3625C4
+     1  6E71D560-6E08-49E6-BF04-F94C85B54355
+     1  3BE690E1-0665-430A-8F6D-89DDD4857989
+     1  AB0BCAAD-7CC5-4CDA-A544-F858E7FF5B8D
+     1  8AEE3B6E-E9A4-40B1-96EC-042F74EB8DCC
+     1  0E7910B7-47A1-4EA8-AC71-63BD4126BF30
+     1  59723693-A1CD-43FC-B4EC-CB48BDACF030
+     1  73A8CA94-C105-4027-90FE-648F9D7B00ED
+     1  9BD0B321-F521-46FA-9B06-0A5E6B0461C8
+     1  A0B2DCF2-CBA3-4534-8EE2-D12D26ABB17B
+     1  852EA32A-1D7A-49CC-8166-77B9DAEFBF7D
+     1  9E248A91-7917-4105-BD0D-31E4965EC06E
+     1  CCF7A2DD-43C3-4C6F-AB68-AF441163D0A0
+     1  097A5E89-584D-4C58-B374-F31A68CA381D
+     1  F83A0FCD-6D48-4714-8A38-D06D376AA7A0
+     1  CECAF199-3F16-46C9-9F81-2905C16E0042
+     1  8FFCB6B3-B3FF-401A-AD20-A5390AAA62B7
+     1  A9C0CE5E-9A1A-47C9-82B6-538C880FDFF0
+     1  8E412EFC-5B34-4C46-9BB4-71F7290EFE3F
+     1  SOFTWARE\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall\
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\
+     1  Software\Policies\Microsoft\Windows\Personalization
+     1  Software\Microsoft\Windows\CurrentVersion\ImmersiveShell
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\Accent
+     1  Software\Microsoft\Windows\CurrentVersion\Themes\History\Colors
+     1  Software\Microsoft\Windows\CurrentVersion\Themes\History
+     1  Software\Microsoft\Windows\CurrentVersion\Themes
+     1  Software\Microsoft\Windows\CurrentVersion\Policies\System
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Themes\Accents
+     1  Software\Microsoft\Wisp\Touch
+     1  Software\Microsoft\Shell\LogicalResolution
+     1  Software\Microsoft\DirectX\UserGpuPreferences
+     1  SYSTEM\CurrentControlSet\Control\GraphicsDrivers
+     1  System\CurrentControlSet\Control\Power\User\Default\PowerSchemes
+     1  System\CurrentControlSet\Control\Power\PowerSettings
+     1  System\CurrentControlSet\Control\Power\User\PowerSchemes
+     1  6c09d81c-c86f-4bb4-b8b6-92d537f4f980
+     1  SYSTEM\CurrentControlSet\Control\CI\Developer\DeveloperUnlock
+     1  SYSTEM\CurrentControlSet\Control\CI\Developer\DeveloperUnlockCertificates
+     1  SYSTEM\CurrentControlSet\Control\SecureBoot\State
+     1  System\CurrentControlSet\Control\CI\Policy
+     1  Software\Microsoft\Windows\CurrentVersion\BitLocker\Overrides
+     1  Software\Microsoft\CTF\SortOrder\AssemblyItem
+     1  Software\Microsoft\CTF\SortOrder\Language
+     1  SOFTWARE\Microsoft\CTF\Assemblies
+     1  Software\Microsoft\CTF\LayoutIcon
+     1  Software\Microsoft\CTF\DirectSwitchHotkeys
+     1  Software\Microsoft\CTF\HiddenDummyLayouts
+     1  SYSTEM\CurrentControlSet\Control\Keyboard Layouts
+     1  SOFTWARE\Microsoft\CTF\Compartment
+     1  SOFTWARE\Microsoft\CTF\Compatibility\
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\OOBE
+     1  System\RemoteInputProfiles
+     1  SOFTWARE\Microsoft\CTF\
+     1  SOFTWARE\Microsoft\CTF\TIP\
+     1  Software\Microsoft\CTF\RemoteSession
+     1  SOFTWARE\Microsoft\CTF\TIP\{78CB5B0E-26ED-4FCC-854C-77E8F3D1AA80}\Category\Category\{534C48C1-0607-4098-A521-4FC899C73E90}
+     1  78CB5B0E-26ED-4FCC-854C-77E8F3D1AA80
+     1  534C48C1-0607-4098-A521-4FC899C73E90
+     1  Software\Microsoft\IME\15.0\IMEJP\MSIME
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+     1  SOFTWARE\Microsoft\CTF\LangBar\
+     1  SOFTWARE\Microsoft\CTF\Modern
+     1  Software\Microsoft\CTF\KnownNotForCtfmon
+     1  Software\Microsoft\CTF\TIP\%s\LanguageProfile\0x0000%04x\%s
+     1  SOFTWARE\Classes\CLSID\%s\InProcServer32
+     1  SOFTWARE\Classes\CLSID\%s\LocalServer32
+     1  DFFDE213-8CB4-46a9-90EB-3DA843AF66F9
+     1  958DA730-EDB5-43CE-8A56-776CCC5AB7E1
+     1  03b5835f-f03c-411b-9ce2-aa23e1171e36
+     1  B115690A-EA02-48D5-A231-E3578D2FDF80
+     1  C2CB2CF0-AF47-413E-9780-8BC3A3C16068
+     1  81EA0A17-AA39-455B-BA20-EA79A8F98966
+     1  531FDEBF-9B4C-4A43-A2AA-960E8FCDC732
+     1  A028AE76-01B1-46C2-99C4-ACD9858AE02F
+     1  E429B25A-E5D3-4D1F-9BE3-0C608477E3A1
+     1  4BDF9F03-C7D3-11D4-B2AB-0080C882687E
+     1  81d4e9c9-1d3b-41bc-9e6c-4b40bf79e35e
+     1  6a498709-e00b-4c45-a018-8f9e4081ae40
+     1  6024B45F-5C54-11D4-B921-0080C882687E
+     1  Software\Microsoft\Input\TSF\Tsf3Override
+     1  Software\Policies\Microsoft\InputMethod\Settings\JPN
+     1  Software\Policies\Microsoft\InputMethod\Settings\CHT
+     1  Software\Policies\Microsoft\InputMethod\Settings\CHS
+     1  Software\Policies\Microsoft\InputMethod\Settings\KOR
+     1  SOFTWARE\Microsoft\CTF\CUAS\DefaultCompositionWindow
+     1  SOFTWARE\Microsoft\CTF\CUAS
+     1  SOFTWARE\Microsoft\CTF\KnownClasses
+     1  Software\Microsoft\InputMethod\CandidateWindow\CHS\1
+     1  Software\Microsoft\InputMethod\CandidateWindow\CHS\2
+     1  SOFTWARE\Classes\Interface
+     1  SOFTWARE\Classes\MIME\Database\Content Type
+     1  SOFTWARE\Classes\AppID
+     1  SOFTWARE\Microsoft\COM3\SelfReg\CLSID
+     1  SOFTWARE\Microsoft\COM3\SelfReg\Interface
+     1  Software\Classes\CLSID\%s\InprocServer32
+     1  Software\Classes\CLSID\%s
+     1  Software\Microsoft\COM3\Applications
+     1  Software\Microsoft\COM+ EE
+     1  15b0bb4c-0f7d-11D1-b21f-00C04Fb9473f
+     1  07D26616-6136-11D1-8C9C-00C04FC3261D
+     1  819469D2-D0CF-11d1-8E0B-00C04FC2E0C7
+     1  31430c59-bed1-11D1-8De8-00C04FC2E0C7
+     1  D5C66BE1-C209-11d1-8DEC-00C04FC2E0C7
+     1  B4B3AECB-DFD6-11d1-9DAA-00805F85CFE3
+     1  A9397D66-3ED3-11D1-8D99-00C04FC2E0C7
+     1  Software\Microsoft\COM3\Debug
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\SharedDlls
+     1  HKLM\%ws
+     1  Software\Microsoft\Windows\CurrentVersion\Device Installer
+     1  Software\Policies\Microsoft\Windows\DeviceInstall
+     1  CE163B38-1AEC-47AF-854D-FC90ABD6951C
+     1  e5b3b5ac-9725-4f78-963f-03dfb1d828c7
+     1  5622d7d6-531b-4e76-be48-0059d38339c4
+     1  System\CurrentControlSet\Control\Wmi\Security
+     1  System\CurrentControlSet\Control\GroupOrderList
+     1  Software\Microsoft\Windows\CurrentVersion\RunOnce
+     1  software\Policies\microsoft\windows\PnpLockdown
+     1  Software\Microsoft\EmbeddedNT\Security
+     1  System\LastKnownGoodRecovery\LastGood
+     1  Software\Microsoft\Windows\Shell
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts
+     1  Software\Microsoft\Windows\Shell\MuiCache
+     1  Software\classes
+     1  Software\Classes\Applications\%s
+     1  Software\Classes\Applications
+     1  Software\Clients\%s
+     1  Software\Clients\%s\%s
+     1  SOFTWARE\Microsoft\Internet Explorer
+     1  Software\Microsoft\Windows NT\Current Version
+     1  SOFTWARE\Microsoft\Internet Explorer\Registration
+     1  Software\Microsoft\Internet Explorer\TypedURLs
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\AutoComplete
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\LowRegistry\DontShowMeThisDialogAgain
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\DontShowMeThisDialogAgain
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\DeskView
+     1  http://www.w3.org/XML/1998/namespace
+     1  http://www.w3.org/2001/XMLSchema"                %s                elementFormDefault="qualified" >        <xsd:element name="%
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\ShellCompatibility\Objects\%s
+     1  Software\Microsoft\Windows\CurrentVersion\QfePolicyDefinitions\%s\%s
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\ShellCompatibility\Applications\%s
+     1  System\CurrentControlSet\Control\Hvsi
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\FCM\Impolite
+     1  Software\Policies\Microsoft\Windows
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\FileInUseResolver
+     1  System\WPA\ApplianceServer
+     1  Software\Classes\Interface\{00020400-0000-0000-C000-000000000046}
+     1  00020400-0000-0000-C000-000000000046
+     1  Software\Classes\Interface
+     1  SOFTWARE\Microsoft\Ole\Extensions
+     1  Software\Classes\Interface\%s\TypeLib
+     1  Software\Classes\Interface\%s\Forward
+     1  Software\Microsoft\OLE\AppCompat\OLELinkConversionFromOLESTREAMToIStorage
+     1  5f54ce7d-5b79-4175-8584-cb65313a0e98
+     1  Software\Classes\TypeLib\%s
+     1  Software\Microsoft\OLE2\UnknownUserType
+     1  Software\Microsoft\OLE2\DefaultIconLabel
+     1  Software\Microsoft\OLE1\UnregisteredVerb
+     1  9D320138-89FF-4E6B-9316-3A1A0708D77F
+     1  2D905E07-FC38-4b89-83E1-931D3630937F
+     1  Software\Microsoft\Windows NT\CurrentVersion\MiniDumpAuxiliaryDlls
+     1  Software\Microsoft\Windows NT\CurrentVersion\KnownManagedDebuggingDlls
+     1  Software\Microsoft\Windows NT\CurrentVersion\KnownFunctionTableDlls
+     1  SOFTWARE\Wow6432Node\Microsoft\Windows Kits\Ceip
+     1  SOFTWARE\Microsoft\Windows Kits\Ceip
+     1  Software\Microsoft\VisualStudio\MSPDB
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Hotfix
+     1  Software\Microsoft\windows\CurrentVersion\Internet Settings
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings
+     1  SYSTEM\CurrentControlSet\Services\Dnscache\Parameters\dnscache
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\WinHttp
+     1  F932B6C7-3A20-46A0-B8A0-8894AA421973
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\Connections
+     1  SOFTWARE\Policies\Microsoft\Windows\CurrentVersion\Internet Settings
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppContainer\Mappings
+     1  SOFTWARE\Policies\Microsoft\Windows
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\PolicyExtensions
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\
+     1  SOFTWARE\Policies\Microsoft\Windows\
+     1  SYSTEM\CurrentControlSet\Services\NlaSvc\Parameters\Internet
+     1  F241A81C-FFA1-4CDB-83B9-F2000E3A2EA8
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\WinHttp\Passport Test
+     1  D00AA0AC-5A6E-4001-B586-E4B72BECDC19
+     1  https://%s:%hu
+     1  http://%s/%s
+     1  ABD802E8-FFCC-40D2-A5F1-F04B1D12CBC8
+     1  abe2869f-9b47-4cd9-a358-c22904dba7f7
+     1  SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters
+     1  SYSTEM\CurrentControlSet\Services\Netlogon\Parameters
+     1  System\CurrentControlSet\Control\IDConfigDB
+     1  System\CurrentControlSet\Control\LSA\AccessProviders
+     1  Software\Microsoft\RemoteRegistryClient
+     1  System\CurrentControlSet\Control\Srp\GP\
+     1  Software\Microsoft\Windows\CurrentVersion\Group Policy\Appmgmt
+     1  Software\Microsoft\Windows NT\CurrentVersion\Diagnostics
+     1  8c7daf44-b6dc-11d1-9a4c-0020af6e7c57
+     1  System\CurrentControlSet\Control\SrpExtensionConfig
+     1  HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SystemRoot%
+     1  HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\ProgramFilesDir%
+     1  765294BA-60BC-48B8-92E9-89FD77769D91
+     1  System\CurrentControlSet\Services\
+     1  \\.\WMIDataDevice
+     1  SYSTEM\CurrentControlSet\Control\Lsa
+     1  1BD51F8C-8CFC-4708-A88D-5690DE4D5C16
+     1  36BBB745-0999-4FD8-A538-4D4D84E4BD09
+     1  963F9E1B-197A-4664-B7D1-BCF5443A528D
+     1  FE10D39B-A7F1-412c-83BA-D00788532ABB
+     1  SOFTWARE\Wow6432Node
+     1  SOFTWARE\Classes\Wow6432Node
+     1  https://016f8d5d58b74dbcab7a5d04126d4baa@sentry.exbo.net/65

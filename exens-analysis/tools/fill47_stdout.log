@@ -1,0 +1,11 @@
+fill47 watcher start 04:21:29 duration 180s
+debug_privilege=True
+[04:21:29] attach pid 15736
+[04:21:29] {'t': 'hooked', 'fn': 'fill4_entry_3977d0', 'rva': '0x3977d0', 'addr': '0x7ff7b6ed77d0', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:21:29] {'t': 'hooked', 'fn': 'fill4_entry_4213d0', 'rva': '0x4213d0', 'addr': '0x7ff7b6f613d0', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:21:29] {'t': 'hooked', 'fn': 'fill5_pred_48e6eb', 'rva': '0x48e6eb', 'addr': '0x7ff7b6fce6eb', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:21:29] {'t': 'hooked', 'fn': 'fill6_pred_5a3d80', 'rva': '0x5a3d80', 'addr': '0x7ff7b70e3d80', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:21:29] {'t': 'hooked', 'fn': 'fill7_entry_3feb70', 'rva': '0x3feb70', 'addr': '0x7ff7b6f3eb70', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:21:29] {'t': 'readyFill47'}
+[04:21:29] hooked pid 15736
+fill47 watcher done

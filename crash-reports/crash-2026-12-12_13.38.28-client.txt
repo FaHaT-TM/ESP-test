@@ -1,0 +1,26 @@
+[Error Report]
+Time (Local): 2026-12-12 13:38:28 GMT+07:00
+Time (UTC): 2026-12-12 06:38:28 UTC
+Distributor: EXBO
+
+[Initializing game]
+missing assets/containers.l (pass --loose-assets to read a development asset tree)
+   0: stalzoner.exe+0x144de3f
+   1: stalzoner.exe+0x2d2e93e
+   2: stalzoner.exe+0xdb2526
+   3: stalzoner.exe+0x2d07dfc
+   4: stalzoner.exe+0x3d09760
+   5: stalzoner.exe+0x2ee399c
+
+
+[Last Exceptions]
+
+
+[Game Details]
+
+[System Details]
+Operating System: windows (x86_64)
+Rust Client: 0.1.0 9a99f8fc
+Rust Client Symbols: stalzoner.exe sr_client.pdb 49D30DB5DC8C416B950F1CAEB09C8CD61
+Session Recording: 2026-12-12_13.38.27-20148.srsession
+Log File: client-0.log

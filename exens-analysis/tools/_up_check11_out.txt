@@ -1,0 +1,75 @@
+
+-- aligned to 0x3a44a8 start=0x3a44a8 --
+ 0x3a44a8:	je 0x3a4584                          0f 84 d6 00 00 00 <==
+ 0x3a44ae:	cmp ecx, 1                           83 f9 01
+ 0x3a44b1:	je 0x3a44c1                          74 0e
+ 0x3a44b3:	test rbx, rbx                        48 85 db
+ 0x3a44b6:	je 0x3a45fe                          0f 84 42 01 00 00
+ 0x3a44bc:	jmp 0x3a45a9                         e9 e8 00 00 00
+ 0x3a44c1:	mov rcx, qword ptr [rdi + 0x20]      48 8b 4f 20
+
+-- aligned to 0x3a4681 start=0x3a4681 --
+ 0x3a4681:	mov r12, qword ptr [rsp + 0x38]      4c 8b 64 24 38 <==
+ 0x3a4686:	mov rcx, rax                         48 8b c8
+ 0x3a4689:	mov rdx, r12                         49 8b d4
+ 0x3a468c:	call rbx                             ff d3
+ 0x3a468e:	mov qword ptr [rdi + 0x30], rax      48 89 47 30
+ 0x3a4692:	test rax, rax                        48 85 c0
+ 0x3a4695:	jne 0x3a475e                         0f 85 c3 00 00 00
+ 0x3a469b:	call 0x3d0130                        e8 90 ba 02 00
+
+-- aligned to 0x5419f2 start=0x5419f2 --
+ 0x5419f2:	lea r8, [rip + 0x201f4f]             4c 8d 05 4f 1f 20 00 <==
+ 0x5419f9:	mov r9d, dword ptr [rdi + 0xb4]      44 8b 8f b4 00 00 00
+ 0x541a00:	mov edx, 0xac                        ba ac 00 00 00
+ 0x541a05:	mov ecx, 0x39                        b9 39 00 00 00
+ 0x541a0a:	mov dword ptr [rsp + 0x20], eax      89 44 24 20
+
+-- aligned to 0x541ba4 start=0x541ba4 --
+ 0x541ba4:	lea r9, [rip + 0x201dcd]             4c 8d 0d cd 1d 20 00 <==
+ 0x541bab:	call 0x543790                        e8 e0 1b 00 00
+ 0x541bb0:	test eax, eax                        85 c0
+ 0x541bb2:	je 0x54197a                          0f 84 c2 fd ff ff
+ 0x541bb8:	mov eax, 1                           b8 01 00 00 00
+ 0x541bbd:	jmp 0x54197c                         e9 ba fd ff ff
+
+-- aligned to 0x406713 start=0x406713 --
+ 0x406713:	jne 0x40674e                         75 39 <==
+ 0x406715:	call 0x3d0130                        e8 16 9a fc ff
+ 0x40671a:	lea r8, [rip + 0x296257]             4c 8d 05 57 62 29 00
+ 0x406721:	mov edx, 0x249                       ba 49 02 00 00
+ 0x406726:	lea rcx, [rip + 0x295f13]            48 8d 0d 13 5f 29 00
+ 0x40672d:	call 0x3d0250                        e8 1e 9b fc ff
+
+=== exact LEA rip to stub starts / entries ===
+ lea ->0x743900 from ['0x541a5d', '0x541a5c']
+ lea ->0x743948 from ['0x5419f3', '0x5419f2']
+ lea ->0x7439b0 from ['0x541d8b', '0x541d8a']
+done lea
+
+=== table dump qwords 0x743880..0x743a30 (only in-image VAs + small ints) ===
+ 0x7438c8: int 116
+ 0x7438f8: int 0
+ 0x743988: int 0
+ 0x7439d0: int 114
+ 0x7439d8: int 0
+ 0x7439e0: int 1
+ 0x7439e8: VA->RVA 0x544fd0
+ 0x7439f0: int 27
+ 0x7439f8: VA->RVA 0x545040
+ 0x743a00: int 3
+ 0x743a08: VA->RVA 0x5452c0
+ 0x743a10: int 30
+ 0x743a18: VA->RVA 0x545040
+ 0x743a20: int 5
+ 0x743a28: VA->RVA 0x5457d0
+
+strings 0x743880..0x7439e8:
+  b'PSS saltlen can only be specified if PSS padding has been specified first'
+  b'Cannot use autodetected salt length'
+  b'Should be more than %d, but would be set to match digest size (%d)'
+  b'Should be more than %d, but would be set to %d'
+  b'RSA Sign Set Ctx'
+  b'rsa_sigalg_signverify_init'
+  b'rsa_sigalg_set_ctx_params_decoder'
+done

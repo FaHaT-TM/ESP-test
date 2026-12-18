@@ -1,0 +1,8 @@
+base 0xd70000  size 86016
+disksnapshot.exe
+dmclient.exe
+dstokenclean.exe
+lpremove.exe
+ngentask.exe
+ucpdmgr.exe
+

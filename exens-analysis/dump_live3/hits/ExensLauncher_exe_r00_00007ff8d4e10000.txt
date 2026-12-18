@@ -1,0 +1,9 @@
+base 0x7ff8d4e10000  size 81920
+
+D3DKMTCheckMultiPlaneOverlaySupport3
+D3DKMTCreateOverlay
+D3DKMTDestroyOverlay
+D3DKMTFlipOverlay
+D3DKMTGetOverlayState
+D3DKMTPresentMultiPlaneOverlay3
+D3DKMTUpdateOverlay

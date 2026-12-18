@@ -1,0 +1,597 @@
+== ExensService.exe ==
+64.exe
+applicationframehost.exe
+audiodg.exe
+brave.exe
+bun.exe
+centtb.exe
+chost.exe
+cmd.exe
+comppkgsrv.exe
+conhost.exe
+csrss.exe
+csrstub.exe
+dax3api.exe
+discord-nowcast.exe
+discord.exe
+discordsystemhelper.exe
+disksnapshot.exe
+dllhost.exe
+dmclient.exe
+dsrhost.exe
+dstokenclean.exe
+dxgkrnl.sys
+eartrumpet.exe
+easyanticheat_eos.exe
+ebroker.exe
+eeracontrol.exe
+emhelper.exe
+er.exe
+eriencehost.exe
+everything.exe
+excel.exe
+exenslauncher.exe
+exensservice.exe
+explorer.exe
+fnhotkeycapslknumlk.exe
+fnhotkeyutility.exe
+freebuff.exe
+gamebar.exe
+gameoverlayui64.exe
+gtray.exe
+hh.exe
+ipoverusbsvc.exe
+lenovoutilityservice.exe
+lightshot.exe
+lper.exe
+lpremove.exe
+lsass.exe
+mhelper.exe
+microsoft.photos.exe
+microsoftedge.exe
+microsoftedgebchost.exe
+microsoftedgecp.exe
+microsoftedgedevtools.exe
+microsoftedgeupdate.exe
+mousocoreworker.exe
+ngentask.exe
+ntosext.sys
+ntvdm.exe
+nvcontainer.exe
+nvdisplay.container.exe
+nvsphelper64.exe
+officeclicktorun.exe
+oker.exe
+overlay.exe
+pacjsworker.exe
+powershell.exe
+prevhost.exe
+python.exe
+ramehost.exe
+regorganizer.exe
+rganizer.exe
+riesggez.exe
+roker.exe
+rtkauduservice64.exe
+runtimebroker.exe
+rv.exe
+scrnsave.exe
+searchapp.exe
+searchfilterhost.exe
+searchindexer.exe
+searchprotocolhost.exe
+searchui.exe
+services.exe
+shellexperiencehost.exe
+sihost.exe
+smss.exe
+smsvchost.exe
+sppsvc.exe
+st.exe
+stalzoner.exe
+stalzonew.exe
+start_protected_game.exe
+startmenuexperiencehost.exe
+startupcheckingservice.exe
+steam.exe
+steamservice.exe
+steamwebhelper.exe
+steelseriesengine.exe
+steelseriesgg.exe
+steelseriesggez.exe
+steelseriesmoments.exe
+steelseriesprism.exe
+svchost.exe
+taskhostw.exe
+textinputhost.exe
+translucenttb.exe
+ttb.exe
+ucpdmgr.exe
+un.exe
+unsecapp.exe
+useroobebroker.exe
+vgtray.exe
+voutilityservice.exe
+werfault.exe
+werfaultsecure.exe
+werkernel.sys
+winhlp32.exe
+winlogon.exe
+winword.exe
+ws2ifsl.sys
+wwahost.exe
+yourphone.exe
+ystemhelper.exe
+
+== ExensService.exe: drivers ==
+*       *       +       +      *+                                      SYSTEM\CurrentControlSet\Services\NetBT\Parameters      NodeType        DhcpNodeType    ScopeId DhcpScopeId     EnableProxy     EnableDns       \ D e v i c e \
+0 2 x - % 0 2 x % 0 2 x % 0 2 x % 0 2 x % 0 2 x % 0 2 x                 SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   1 2 7 . 0 . 0 .
+CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+O  I      |. ?  H       x   %  `F  v  t >\ p i p e \ e p m a p p e r     System\CurrentControlSet\Services\Rpc   Bind    Linkage pM                  p                                                    ]          + H`
+P a r s e E r r o r     1.3.6.1.4.1.311.2.1.22  1.3.6.1.4.1.311.2.1.21  SYSTEM\CurrentControlSet\Services\KDC   CRLValidityExtensionPeriod      N T A u t h     r o o t         K e y P i n E r r o r   K e y P i n W a r n i n g       Error:
+SP_getservbyport  5  6/ 0NCRJ  (GNULL Hostent ptr.             ~7    6? qSystem\CurrentControlSet\Services\Winsock\Parameters    AcceptExBufferTableSize  }6         _H   }6         _H   }6         _H  WSHEnumProtocols        h o s t n a m e
+SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   1 2 7 . 0 . 0 . 1   \ \                 S Y S T E M \ C u r r e n t C o n t r o l S e t
+SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   l o c a l h o s t       1 2 7 . 0 . 0 . 1   \ \                         S Y S T E M \ C
+WinSock 2.0     %08X-%08X       Ws2_32SpinCount Ws2_32NumHandleBuckets  System\CurrentControlSet\Services\Winsock2\Parameters   System\CurrentControlSet\Services\WinSock2\Parameters   PermittedLspCategories  A p p F u l l P a t h
+\Registry\Machine\System\CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+\Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+eleteSurface  D EngFindResource E EngFreeModule F EngGetCurrentCodePage G EngGetDriverName  H EngGetPrinterDataFileName I EngLoadModule J EngMultiByteToUnicodeN  K EngMultiByteToWideChar  L EngQueryEMFInfo M EngQueryLocalTime N EngReleaseSe
+hore EngDeleteSurface EngFindResource EngFreeModule EngGetCurrentCodePage EngGetDriverName EngGetPrinterDataFileName EngLoadModule EngMultiByteToUnicodeN EngMultiByteToWideChar EngQueryEMFInfo EngQueryLocalTime EngReleaseSemaphore EngUnicod
+lW       I_CryptNetSetUrlCacheFlushInfo  I_CryptNetGetHostNameFromUrl    SYSTEM\CurrentControlSet\Services\crypt32       DebugFlags      . c r t                 C a l l _ C r y p t S v c _ A D D _ T H I R D _ P A R T Y _ R O O T     H y g i
+n c a c n _ s p x       \ P I P E \ I n i t S h u t d o w n             SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   l o c a l h o s
+n k I p x   N w l n k S p x   A p p l e T a l k   I s o T p   P s c h e d       \Registry\Machine\System\CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters
+nction   CallbackFreeFunction    1.3.6.1.4.1.311.10.4.1  MSTESTROOT      System\CurrentControlSet\Services\WinTrust\TrustProviders       $ActionIDs  $DLL        WinTrustProviderClientInitialize        \ S t r i n g F i l e I n f o \ 0 4 0 9
+o n s   NdrOleInitializeExtension       2+ j   K      ~9 T  HMEN nro    System\CurrentControlSet\Services\Rpc\Linkage   \ R P C   C o n t r o l \ D S E C
+ow64Process2 api-ms-win-core-wow64-l1-1-1.IsWow64Process2 K32EmptyWorkingSet K32EnumDeviceDrivers K32EnumPageFilesA K32EnumPageFilesW K32EnumProcessModules K32EnumProcessModulesEx K32EnumProcesses K32GetDeviceDriverBaseNameA K32GetDeviceDri
+q    r    s    t      I   @I    I    I    M    Q         A l i a s       System\CurrentControlSet\Services                  H        2     @ D  A        H           p      H      0 0H    $      G                  (     <       p (    H
+sForWsWatch    K32GetWsChanges   K32GetWsChangesEx   K32GetMappedFileNameW   K32EnumDeviceDrivers    K32GetDeviceDriverBaseNameW   K32GetDeviceDriverFileNameW   K32GetProcessMemoryInfo   K32GetPerformanceInfo   K32EnumPageFilesW   K32GetPro
+seSurface EngFillPath EngFindResource EngFreeModule EngGetCurrentCodePage EngGetDriverName EngGetPrinterDataFileName EngGradientFill EngLineTo EngLoadModule EngLockSurface EngMarkBandingSurface EngMultiByteToUnicodeN EngMultiByteToWideChar
+umHandleBuckets  System\CurrentControlSet\Services\Winsock2\Parameters   System\CurrentControlSet\Services\WinSock2\Parameters   PermittedLspCategories  A p p F u l l P a t h           % S y s t e m R o o t % \ s y s t e m 3 2 \ m s w s o c
+ws2_32\src\event.cpp     minio\sockets\winsock2\ws2_32\src\getproto.cpp  System\CurrentControlSet\Services\Tcpip\Parameters      DataBasePath    DRIVERS\ETC\    \       protocol    #           _CLUSTER_NETWORK_NAME_  _ C L U S T E R _ N E T
+x   A p p l e T a l k   I s o T p   P s c h e d       \Registry\Machine\System\CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\
+
+== stalzoner.exe ==
+
+
+== stalzoner.exe: drivers ==
+
+
+== stalzone.exe ==
+
+
+== stalzone.exe: drivers ==
+
+
+== ExensLauncher.exe ==
+0.1.0e.exe
+00e.exe
+07bash.exe
+abcmm.exe
+acad.exe
+app.exe
+applicationframehost.exe
+audiodg.exeexer.exe
+autorun.exe
+awesomium_process.exe
+backgroundtaskhost.exe
+backgroundtransferhost.exe
+basesdk.dllner.exe
+bash.exe
+brave.exe
+brave.exe.container.exe
+brave.exe.exe
+brave.exe.exe.exe
+brave.exe.execehost.exe
+brave.exe.exer.exe
+brave.exe.exerun.exe
+brave.execher.exest.exe
+brave.execktorun.exe
+brave.exeedgeupdate.exe
+brave.exeelper.exe
+brave.exeelper.exe.exe
+brave.exeelper.exee.exe
+brave.exeelper.exet.exe
+brave.exeer.exeiner.exe
+brave.exeerlay.exe
+brave.exeesengine.exe
+brave.exeesgg.exe
+brave.exeesprism.exe
+brave.exeessonar.exe
+brave.exeexeecehost.exe
+brave.exeexeer.exe
+brave.exeexeer.exest.exe
+brave.exeexen.exe
+brave.exeexexeainer.exe
+brave.exeg.exe
+brave.exeg.exeelper.exe
+brave.exeg.exemehost.exe
+brave.exeg.exepdate.exe
+brave.exeice.exe
+brave.exeice.exes.exe
+brave.exeice.exexest.exe
+brave.exelityservice.exe
+brave.exenttb.exe
+brave.exeoker.exe
+brave.exeoker.exeost.exe
+brave.exeonframehost.exe
+brave.exeowcast.exe
+brave.exerieee64.exe
+brave.exerieer.exe
+brave.exeriencehost.exe
+brave.exerier.exeer.exe
+brave.exeroker.exer.exe
+brave.exervice64.exe
+brave.exest.exe
+brave.exestemhelper.exe
+brave.exesvc.exeost.exe
+brave.exet.exe
+brave.exet.exe.exe
+brave.exetected_game.exe
+brave.exeterhost.exe
+brave.exetocolhost.exe
+brave.exev.exe64.exe
+brave.exeworker.exe
+brave.exexe.exe
+brave.exexe4.exe
+brave.exexeeer.exee.exe
+brave.exexeeeupdate.exe
+brave.exexeeker.exe.exe
+brave.exexeemhelper.exe
+brave.exexeer.exe
+brave.exexeer.exeost.exe
+brave.exexeexe.exe
+brave.exexefity.exe
+brave.exexegeupdate.exe
+brave.exexegt.exe
+brave.exexeker.exeme.exe
+brave.exexelay.exe
+brave.exexeper.exe
+brave.exexerker.exe
+brave.exexeslknumlk.exe
+brave.exexesonar.exe
+brave.exexetorun.exe
+brave.exexetxe.exe
+brave.exexexe.exe
+brave.exexexee64.exe
+brave.exexexeez.exe
+brave.exexexegine.exe
+ccvideoplayer.exe
+cefsharp.browsersubprocess.exe
+chsime.exe
+cmd.exe
+coherentui_host.exe
+conhost.execolhost.exe
+conhost.exeeer.exe
+conhost.exeehost.exe
+conhost.exegr.exelk.exe
+container32bitcompatmodeentry.exe
+core.exe
+coreldrw.exe
+csrss.exe
+csrss.exeer.exeiner.exe
+csrstub.exe
+dad9.exe
+dax3api.exe
+dax3api.exeice64.exe
+dax3api.exeoetainer.exe
+dax3api.exeot.exe
+devenv.exe
+discord-nowcast.exe
+discordsystemhelper.exe
+dllhost.exe
+dllhost.exeer.exe
+dllhost.exeper.exe
+dllhst3g.exe
+dmc-devilmaycry.exe
+drvinst.exe
+dsrhost.exeemhelper.exe
+dwm.exe
+dxgkrnl.sys
+dxgusewarprenderingentry.exe
+eartrumpet.exe
+eartrumpet.exeexelk.exe
+easyanticheat_eos.exe
+easyanticheat_eos_setup.exe
+eeracontrol.exe
+everything.exe
+everything.exeelper.exe
+everything.exepdate.exe
+excel.exe
+exens_launcher.exe
+exenslauncher.exe
+exenslauncher.exet.exe
+exensservice.exe
+explorer.exe
+explorer.exeerun.exe
+explorer.exeexehost.exe
+falloutnv.exe
+filehistory.exe
+filler51.exe
+fmservice64.exeost.exe
+fnhotkeycapslknumlk.exe
+fnhotkeyutility.exe
+fontdrvhost.exe
+fontdrvhost.exeost.exe
+freebuff.exe
+freebuff.exeer.exe
+freebuff.exeeupdate.exe
+freebuff.exen.exe
+freebuff.exer.exe
+freebuff.exer.exeer.exe
+freebuff.exexeelper.exe
+game.exe
+geforceexperienceservice.exe
+gfexperience.exe
+gfexperienceservice32.exe
+gfexperienceservice64.exe
+guidgen.exe
+helper.exe
+hh.exe
+hotdog4.exe
+hvsirdpclient.exe
+icardagt.exe
+ice.exe
+iexplore.exe
+ileaf6.exe
+installerdetectionsetuplayer.exe
+ipoverusbsvc.exe
+java.exe
+javaw.exe
+javaws.exe
+kompas.exe
+launchgfexperience.exe
+lenovoutilityservice.exe
+lightshot.exe
+lightshot.exeism.exe.exe
+lightshot.exeupdate.exe
+link2ea.exe
+localservice.exe
+lockapp.exe
+logonui.exe
+lpp_broker.exe
+lsass.exe
+lsass.exelityservice.exe
+lseriesggez.exe.exe
+matlab.exe
+mfpmp.exe
+microsoftedge.exe
+microsoftedgebchost.exe
+microsoftedgecp.exe
+microsoftedgedevtools.exe
+microsoftedgeupdate.exe
+mousocoreworker.exe
+mousocoreworker.exe.exe
+msmoney.exe
+mstsc.exe
+ner.exe
+notepad.exe
+ntosext.sys
+ntoskrnl.exe
+ntvdm.exe
+nvbackend.exe
+nvcontainer.exe
+nvcontainer.exe.exe
+nvcontainer.exe_game.exe
+nvcontainer.exeos.exe
+nvdisplay.container.exe
+nvnetworkservice.exe
+nvngx_update.exe
+nvosc.exe
+nvremixbridge.exe
+nvscpapisvr.exe
+nvsphelper.exe
+nvsphelper64.exe
+nvstreamer.exe
+nvstreamnetworkservice.exe
+nvstreamservice.exe
+nvstreamsvc.exe
+nvstreamuseragent.exe
+nvvsvc.exe
+nvxdsync.exe
+oblivion.exe
+officeclicktorun.exe
+overlay.exe
+overlay.exe.exe
+overlay.exece.exe
+pcaui.exe
+pdexplo.exe
+pdxwin32.exe
+pfim80.exe
+photoshop.exe
+planetcoaster.exe
+powerpnt.exe
+powershell.exe
+pp70.exe
+pp80.exe
+ppishell.exe
+prevhost.exe
+prevhost.exee_eos.exe
+processcapturer.exe
+prwin70.exe
+prwin8.exe
+prwin9.exe
+ps80.exe
+qfinder.exe
+qpw.exe
+rdpshell.exe
+regorganizer.exe
+rnaapp.exe
+rtkauduservice64.exe
+rundll32.exe
+runonce.exe
+runtimebroker.exe
+runtimebroker.exeame.exe
+runtimebroker.exee.exe
+rvcontrolsvc.exe
+rvcontrolsvc.exest.exe
+s_setup.exe
+scardsvr.exe
+scrnsave.exe
+searchapp.exetainer.exe
+searchfilterhost.exe
+searchprotocolhost.exe
+searchui.exe
+seclogon.exe
+services.exe
+services.exeer.exer.exe
+setup.exe
+shellexperiencehost.exe
+sihost.exeec.exe
+sihost.exeeice64.exe
+sitebuilder.exe
+sizemgr.exe
+sleep.exeexer.exe
+smartctr.exe
+smss.exe
+smsvchost.exe.exe
+smsvchost.exer.exe
+soffice.exe
+spelunky.exe
+spoolsv.exe
+sppsvc.exe
+sqlwriter.exe
+st.exe
+stalzoner.exe
+stalzoner.execehost.exe
+stalzoner.exeed_game.exe
+stalzoner.exeexeate.exe
+stalzoner.exeknumlk.exe
+stalzonew.exe
+start_protecngine.exe
+start_protected_game.exe
+startmenuexperiencehost.exe
+startupcheckingservice.exe
+steam.exe
+steam.exestemhelper.exe
+steam.exexefncehost.exe
+steam.exexeper.exe
+steamerrorreporter.exe
+steamwebhelper.exe
+steelseriesggez.exe
+steelseriesmoments.exe
+steelseriessonar.exe.exe
+svchost.exe
+svchost.exe.exe
+svchost.exe.exe1xer.exe
+svchost.exe.exen.exe
+svchost.exe.exer.exe
+svchost.exe4.exener.exe
+svchost.exec.exegame.exe
+svchost.exec.exener.exe
+svchost.exee.exe
+svchost.exee.exe.exe
+svchost.exee.exevice.exe
+svchost.exeeer.exe
+svchost.exeeexen.exe
+svchost.exeemhelper.exe
+svchost.exeencehost.exe
+svchost.exeentainer.exe
+svchost.exeeorun.exe
+svchost.exeer.exe
+svchost.exegg.exe
+svchost.exelay.exe
+svchost.exeo.exegame.exe
+svchost.exeon.exe
+svchost.exeontainer.exe
+svchost.exeper.exe
+svchost.exeper.exee.exe
+svchost.exeper.exeme.exe
+svchost.exer.exe
+svchost.exerhost.exe
+svchost.exerker.exe
+svchost.exest.exeer.exe
+svchost.exetorun.exe
+svchost.exexe.exes.exe
+svchost.exexe_eos.exe
+svchost.exexecehost.exe
+svchost.exexer.exe
+svchost.exexetainer.exe
+tame.exe
+taskhostw.exe.exe
+taskhostw.exeservice.exe
+tesv.exe
+textinputhost.exeer.exe
+translucenttb.exexe.exe
+ua80.exe
+ue32.exe
+unitycrashhandler64.exe
+unsecapp.exe
+unsecapp.exehost.exe
+unsecapp.exemhelper.exe
+unsecapp.exeorun.exe
+useroobebroker.exe
+useroobebroker.exer.exe
+vconsole2.exe
+virtualmidisynth.exe
+vrcompositor.exe
+vrdashboard.exe
+vrmonitor.exe
+vrserver.exe
+vrstartup.exe
+werfault.exe
+werfaultsecure.exe
+werkernel.sys
+winhlp32.exe
+wininit.exeehost.exe
+wininit.exeontainer.exe
+winword.exe
+winws.exe
+winws.exect.exehost.exe
+wlanext.exe.exe
+wlanext.exexexeehost.exe
+wmiprvse.exe
+wmiprvse.exe.exe
+wmiprvse.exeer.exe
+wmiprvse.exeexe4.exe
+wowreg32.exe
+wpwin7.exe
+wpwin8.exe
+wpwin9.exe
+ws2ifsl.sys
+wwahost.exe
+x64launcher.exe
+x86launcher.exe
+youdaodict.exe
+yourphone.exe
+yourphone.execehost.exe
+zstartapp.exe
+
+== ExensLauncher.exe: drivers ==
+*       *       +       +      *+                                      SYSTEM\CurrentControlSet\Services\NetBT\Parameters      NodeType        DhcpNodeType    ScopeId DhcpScopeId     EnableProxy     EnableDns       \ D e v i c e \
+0 2 x - % 0 2 x % 0 2 x % 0 2 x % 0 2 x % 0 2 x % 0 2 x                 SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   1 2 7 . 0 . 0 .
+CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+Locale IsValidLocaleName IsValidNLSVersion IsWow64Process K32EmptyWorkingSet K32EnumDeviceDrivers K32EnumPageFilesA K32EnumPageFilesW K32EnumProcesses K32EnumProcessModules K32EnumProcessModulesEx K32GetDeviceDriverBaseNameA K32GetDeviceDri
+O  I      |. ?  H       x   %  `F  v  t >\ p i p e \ e p m a p p e r     System\CurrentControlSet\Services\Rpc   Bind    Linkage pM                  p                                                    ]          + H`
+P a r s e E r r o r     1.3.6.1.4.1.311.2.1.22  1.3.6.1.4.1.311.2.1.21  SYSTEM\CurrentControlSet\Services\KDC   CRLValidityExtensionPeriod      N T A u t h     r o o t         K e y P i n E r r o r   K e y P i n W a r n i n g       Error:
+PSAPI.DLL EmptyWorkingSet EnumDeviceDrivers EnumPageFilesA EnumPageFilesW EnumProcessModules EnumProcessModulesEx EnumProcesses GetDeviceDriverBaseNameA GetDeviceDriverBaseNameW GetDevic
+QAI (CHECKDRIVERUPDATESTATUS)   LoadUMD QAI (UMDRIVERNAME)      Driver update in progress.      OpenAdapter10   Failed to retrieve OpenAdapter10_2      Failed to retrieve OpenAdapter10        D 3 D D r i v e
+RtlCaptureContext   RtlLookupFunctionEntry  + RtlVirtualUnwind  ntdll.dll   K32EnumDeviceDrivers    K32GetDeviceDriverFileNameW   K32GetModuleFileNameExW   K32GetWsChangesEx   K32EmptyWorkingSet    K32GetProcessImageFileNameW   K32QueryWor
+SP_getservbyport  5  6/ 0NCRJ  (GNULL Hostent ptr.             ~7    6? qSystem\CurrentControlSet\Services\Winsock\Parameters    AcceptExBufferTableSize  }6         _H   }6         _H   }6         _H  WSHEnumProtocols        h o s t n a m e
+SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   1 2 7 . 0 . 0 . 1   \ \                 S Y S T E M \ C u r r e n t C o n t r o l S e t
+SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   l o c a l h o s t       1 2 7 . 0 . 0 . 1   \ \                         S Y S T E M \ C
+WinSock 2.0     %08X-%08X       Ws2_32SpinCount Ws2_32NumHandleBuckets  System\CurrentControlSet\Services\Winsock2\Parameters   System\CurrentControlSet\Services\WinSock2\Parameters   PermittedLspCategories  A p p F u l l P a t h
+\ M i c r o s o f t \ C r y p t o g r a p h y \ T V O   DebugFlags      SYSTEM\CurrentControlSet\Services\crypt32       CRYPT_DEBUG_FORCE_FREE_LIBRARY          IPHLPAPI.DLL    WLDAP32.dll     CRYPTBASE.dll   WINHTTP.dll
+\Registry\Machine\System\CurrentControlSet\Control\Video\{B3235053-6C82-11F0-98A5-806E6F6E6963}\0000                                 \\.\DISPLAY2
+\Registry\Machine\System\CurrentControlSet\Control\Video\{B3235053-6C82-11F0-98A5-806E6F6E6963}\0001                                 \\.\DISPLAY3
+\Registry\Machine\System\CurrentControlSet\Control\Video\{B3235053-6C82-11F0-98A5-806E6F6E6963}\0002                                 \\.\DISPLAY4
+\Registry\Machine\System\CurrentControlSet\Control\Video\{B3235053-6C82-11F0-98A5-806E6F6E6963}\0003
+\Registry\Machine\System\CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+\Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+eleteSurface  D EngFindResource E EngFreeModule F EngGetCurrentCodePage G EngGetDriverName  H EngGetPrinterDataFileName I EngLoadModule J EngMultiByteToUnicodeN  K EngMultiByteToWideChar  L EngQueryEMFInfo M EngQueryLocalTime N EngReleaseSe
+hore EngDeleteSurface EngFindResource EngFreeModule EngGetCurrentCodePage EngGetDriverName EngGetPrinterDataFileName EngLoadModule EngMultiByteToUnicodeN EngMultiByteToWideChar EngQueryEMFInfo EngQueryLocalTime EngReleaseSemaphore EngUnicod
+lW       I_CryptNetSetUrlCacheFlushInfo  I_CryptNetGetHostNameFromUrl    SYSTEM\CurrentControlSet\Services\crypt32       DebugFlags      . c r t                 C a l l _ C r y p t S v c _ A D D _ T H I R D _ P A R T Y _ R O O T     H y g i
+n c a c n _ s p x       \ P I P E \ I n i t S h u t d o w n             SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   l o c a l h o s
+n k I p x   N w l n k S p x   A p p l e T a l k   I s o T p   P s c h e d       \Registry\Machine\System\CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters
+nction   CallbackFreeFunction    1.3.6.1.4.1.311.10.4.1  MSTESTROOT      System\CurrentControlSet\Services\WinTrust\TrustProviders       $ActionIDs  $DLL        WinTrustProviderClientInitialize        \ S t r i n g F i l e I n f o \ 0 4 0 9
+o n s   NdrOleInitializeExtension       2+ j   K      ~9 T  HMEN nro    System\CurrentControlSet\Services\Rpc\Linkage   \ R P C   C o n t r o l \ D S E C
+oreCopyW DriverStoreDeleteW DriverStoreDriverPackageResolveCallbackW DriverStoreEnumDeviceDriversW DriverStoreEnumNodesW DriverStoreEnumObjectsW DriverStoreEnumRelatedDriversW DriverStoreEnumW DriverStoreFindW DriverStoreGetObjectPropertyKe
+ow64Process2 api-ms-win-core-wow64-l1-1-1.IsWow64Process2 K32EmptyWorkingSet K32EnumDeviceDrivers K32EnumPageFilesA K32EnumPageFilesW K32EnumProcessModules K32EnumProcessModulesEx K32EnumProcesses K32GetDeviceDriverBaseNameA K32GetDeviceDri
+q    r    s    t      I   @I    I    I    M    Q         A l i a s       System\CurrentControlSet\Services                  H        2     @ D  A        H           p      H      0 0H    $      G                  (     <       p (    H
+sForWsWatch    K32GetWsChanges   K32GetWsChangesEx   K32GetMappedFileNameW   K32EnumDeviceDrivers    K32GetDeviceDriverBaseNameW   K32GetDeviceDriverFileNameW   K32GetProcessMemoryInfo   K32GetPerformanceInfo   K32EnumPageFilesW   K32GetPro
+seSurface EngFillPath EngFindResource EngFreeModule EngGetCurrentCodePage EngGetDriverName EngGetPrinterDataFileName EngGradientFill EngLineTo EngLoadModule EngLockSurface EngMarkBandingSurface EngMultiByteToUnicodeN EngMultiByteToWideChar
+umHandleBuckets  System\CurrentControlSet\Services\Winsock2\Parameters   System\CurrentControlSet\Services\WinSock2\Parameters   PermittedLspCategories  A p p F u l l P a t h           % S y s t e m R o o t % \ s y s t e m 3 2 \ m s w s o c
+ws2_32\src\event.cpp     minio\sockets\winsock2\ws2_32\src\getproto.cpp  System\CurrentControlSet\Services\Tcpip\Parameters      DataBasePath    DRIVERS\ETC\    \       protocol    #           _CLUSTER_NETWORK_NAME_  _ C L U S T E R _ N E T
+x   A p p l e T a l k   I s o T p   P s c h e d       \Registry\Machine\System\CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\
+

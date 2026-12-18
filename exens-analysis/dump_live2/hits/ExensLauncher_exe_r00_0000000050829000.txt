@@ -1,0 +1,36 @@
+base 0x50829000  size 622592
+bash.exe
+brave.exe.exe
+brave.exest.exe
+conhost.execolhost.exe
+dllhost.exeper.exe
+easyanticheat_eos_setup.exe
+fnhotkeycapslknumlk.exe
+ice.exe
+mousocoreworker.exe
+nvcontainer.exe_game.exe
+nvcontainer.exeos.exe
+overlay.exe
+overlay.exece.exe
+prevhost.exee_eos.exe
+rtkauduservice64.exe
+runtimebroker.exe
+s_setup.exe
+searchapp.exetainer.exe
+searchfilterhost.exe
+searchprotocolhost.exe
+services.exe
+stalzoner.execehost.exe
+stalzoner.exeed_game.exe
+svchost.exeler.exe
+svchost.exeontainer.exe
+textinputhost.exeer.exe
+unsecapp.exehost.exe
+wininit.exee.exe
+wmiprvse.exeer.exe
+2026-12-12T10:51:53.157008300+07:00o.stalcraft.game.clantournament.packe:0
+NVIDIA Overlay.exe
+NVIDIA Overlay.exece.exe
+NVIDIA Overlay.exexe
+NVIDIA Overlay.exexeexe
+gameoverlayui64.exee

@@ -1,0 +1,448 @@
+[2026-12-12T13:37:43.105690+07:00] INFO: System theme: None
+[2026-12-12T13:37:43.106718200+07:00] INFO: Window attributes for id `Id(
+    1,
+)`: WindowAttributes {
+    inner_size: Some(
+        Logical(
+            LogicalSize {
+                width: 680.0,
+                height: 378.0,
+            },
+        ),
+    ),
+    min_inner_size: None,
+    max_inner_size: None,
+    position: Some(
+        Physical(
+            PhysicalPosition {
+                x: 500,
+                y: 336,
+            },
+        ),
+    ),
+    resizable: false,
+    enabled_buttons: WindowButtons(
+        CLOSE | MINIMIZE,
+    ),
+    title: "EXENS Launcher",
+    maximized: false,
+    visible: false,
+    transparent: false,
+    blur: false,
+    decorations: false,
+    window_icon: Some(
+        RaiiIcon {
+            handle: 154011057,
+        },
+    ),
+    preferred_theme: None,
+    resize_increments: None,
+    content_protected: false,
+    window_level: Normal,
+    active: true,
+    cursor: Icon(
+        Default,
+    ),
+    parent_window: None,
+    fullscreen: None,
+    platform_specific: PlatformSpecificWindowAttributes {
+        owner: None,
+        menu: None,
+        taskbar_icon: None,
+        no_redirection_bitmap: false,
+        drag_and_drop: true,
+        skip_taskbar: false,
+        class_name: "Window Class",
+        decoration_shadow: false,
+        backdrop_type: Auto,
+        clip_children: true,
+        border_color: None,
+        title_background_color: None,
+        title_text_color: None,
+        corner_preference: None,
+    },
+}
+[2026-12-12T13:37:43.314434200+07:00] INFO: Settings {
+    present_mode: AutoVsync,
+    backends: Backends(
+        GL,
+    ),
+    default_font: Font {
+        family: SansSerif,
+        weight: Normal,
+        stretch: Normal,
+        style: Normal,
+    },
+    default_text_size: Pixels(
+        16.0,
+    ),
+    antialiasing: Some(
+        MSAAx4,
+    ),
+}
+[2026-12-12T13:37:43.314700300+07:00] INFO: Available adapters: [
+    AdapterInfo {
+        name: "NVIDIA GeForce GTX 1650/PCIe/SSE2",
+        vendor: 4318,
+        device: 0,
+        device_type: Other,
+        driver: "",
+        driver_info: "4.6.0 NVIDIA 610.74",
+        backend: Gl,
+    },
+]
+[2026-12-12T13:37:43.314862400+07:00] INFO: Selected: AdapterInfo {
+    name: "NVIDIA GeForce GTX 1650/PCIe/SSE2",
+    vendor: 4318,
+    device: 0,
+    device_type: Other,
+    driver: "",
+    driver_info: "4.6.0 NVIDIA 610.74",
+    backend: Gl,
+}
+[2026-12-12T13:37:43.314885700+07:00] INFO: Available formats: Copied {
+    it: Iter(
+        [
+            Rgba8UnormSrgb,
+            Bgra8UnormSrgb,
+            Rgba8Unorm,
+            Bgra8Unorm,
+            Rgba16Float,
+        ],
+    ),
+}
+[2026-12-12T13:37:43.314901200+07:00] INFO: Available alpha modes: [
+    Opaque,
+]
+[2026-12-12T13:37:43.314910100+07:00] INFO: Selected format: Rgba8Unorm with alpha mode: Auto
+[2026-12-12T13:37:43.397456300+07:00] WARN: Failed to load a font face 0 from 'C:\Users\1vvv1\AppData\Local\Microsoft\Windows\Fonts\sampaux3.ttf' cause font doesn't have a family name.
+[2026-12-12T13:37:43.430230100+07:00] WARN: Failed to load a font face 0 from 'C:\Users\1vvv1\AppData\Local\Microsoft\Windows\Fonts\sampaux3.ttf' cause font doesn't have a family name.
+[2026-12-12T13:37:58.297284300+07:00] INFO: Render backend selected: DirectX 12, region: auto
+[2026-12-12T13:37:58.297872100+07:00] INFO: Obtaining realm info...
+[2026-12-12T13:37:58.303947+07:00] DEBUG: starting new connection: https://stalzone.com/
+[2026-12-12T13:37:58.563061600+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:58.564350200+07:00] INFO: Realm info obtained.
+[2026-12-12T13:37:58.564432+07:00] INFO: Fetching native build manifest /native_client.json from 12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net, sc-exens.cdn77.exbo.net
+[2026-12-12T13:37:58.564464700+07:00] INFO: Starting /native_client.json attempt 1 from domain '12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net' (reason=initial)
+[2026-12-12T13:37:58.564612800+07:00] DEBUG: starting new connection: https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/
+[2026-12-12T13:37:59.205070300+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.205266600+07:00] INFO: Selected /native_client.json domain '12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net' (attempt 1)
+[2026-12-12T13:37:59.205464100+07:00] INFO: Native build manifest lists 52 files, executable 'stalzone_rust/stalzoner.exe'
+[2026-12-12T13:37:59.209479900+07:00] INFO: Native files to download: EasyAntiCheat/Certificates/base.bin, EasyAntiCheat/Certificates/base.cer, EasyAntiCheat/Certificates/runtime.conf, EasyAntiCheat/EasyAntiCheat_EOS_Setup.exe, EasyAntiCheat/Licenses/Apache-2.0.txt, EasyAntiCheat/Licenses/Licenses.txt, EasyAntiCheat/Licenses/MIT.txt, EasyAntiCheat/Localization/ar_sa.cfg, EasyAntiCheat/Localization/cs_cz.cfg, EasyAntiCheat/Localization/de_de.cfg, EasyAntiCheat/Localization/en_us.cfg, EasyAntiCheat/Localization/es_es.cfg, EasyAntiCheat/Localization/fr_fr.cfg, EasyAntiCheat/Localization/id_id.cfg, EasyAntiCheat/Localization/it_it.cfg, EasyAntiCheat/Localization/ja_ja.cfg, EasyAntiCheat/Localization/ko_kr.cfg, EasyAntiCheat/Localization/nl_nl.cfg, EasyAntiCheat/Localization/pl_pl.cfg, EasyAntiCheat/Localization/pt_br.cfg, EasyAntiCheat/Localization/ru_ru.cfg, EasyAntiCheat/Localization/th_th.cfg, EasyAntiCheat/Localization/tr_tr.cfg, EasyAntiCheat/Localization/vi_vn.cfg, EasyAntiCheat/Localization/zh_cn.cfg, EasyAntiCheat/Localization/zh_tw.cfg, EasyAntiCheat/Settings.json, EasyAntiCheat/SplashScreen.png, stalzone_rust/EOSSDK-Win64-Shipping.dll, stalzone_rust/avcodec-58.dll, stalzone_rust/avformat-58.dll, stalzone_rust/avutil-56.dll, stalzone_rust/dxcompiler.dll, stalzone_rust/dxil.dll, stalzone_rust/fmod.dll, stalzone_rust/fmodstudio.dll, stalzone_rust/glfw3_64.dll, stalzone_rust/slug_c.dll, stalzone_rust/speak_client.dll, stalzone_rust/stalzoner.exe, stalzone_rust/steam_api64.dll, stalzone_rust/stove/BaseSDK.dll, stalzone_rust/stove/GameSupportSDK.dll, stalzone_rust/stove/IAPSDK.dll, stalzone_rust/stove/LogSDK.dll, stalzone_rust/stove/OwnershipSDK.dll, stalzone_rust/stove/PCBangSDK.dll, stalzone_rust/stove/StoveC.dll, stalzone_rust/stove/WebView2Loader.dll, stalzone_rust/swresample-3.dll, stalzone_rust/swscale-5.dll, start_protected_game.exe
+[2026-12-12T13:37:59.213578100+07:00] INFO: Native download needs 236368418 bytes, 214070882304 bytes free
+[2026-12-12T13:37:59.219103100+07:00] DEBUG: starting new connection: https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/
+[2026-12-12T13:37:59.219174200+07:00] DEBUG: starting new connection: https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/
+[2026-12-12T13:37:59.219222900+07:00] DEBUG: starting new connection: https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/
+[2026-12-12T13:37:59.219555600+07:00] DEBUG: starting new connection: https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/
+[2026-12-12T13:37:59.263249700+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.265820900+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.265922300+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.325247400+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.346604600+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.346649700+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.363969400+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.365528300+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.365589500+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.372029200+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.372101600+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.373559900+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.373616500+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.380813200+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.382407100+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.383254400+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.383292800+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.387301500+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.394528300+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.394612500+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.394655700+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.398325700+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.402197200+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.403174600+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.404106200+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.409407900+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.410548200+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.410595+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.443392100+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.613970300+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.639276100+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:37:59.639324200+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:00.365013800+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:01.331626+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:01.894886800+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:02.551690200+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:03.059347500+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:03.576148800+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:03.990700200+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:05.856445800+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:07.411855600+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:07.697769700+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:09.177458600+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:10.263920200+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:11.964075700+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:13.324392300+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:13.526938800+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:13.591029300+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:13.991196600+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:14.014510400+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:14.232069500+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:14.292058800+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:21.663073200+07:00] INFO: Starting /update.json attempt 1 from domain '12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net' (reason=initial)
+[2026-12-12T13:38:21.663165400+07:00] DEBUG: starting new connection: https://12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net/
+[2026-12-12T13:38:21.686499900+07:00] INFO: Window attributes for id `Id(
+    2,
+)`: WindowAttributes {
+    inner_size: Some(
+        Logical(
+            LogicalSize {
+                width: 740.0,
+                height: 450.0,
+            },
+        ),
+    ),
+    min_inner_size: None,
+    max_inner_size: None,
+    position: Some(
+        Physical(
+            PhysicalPosition {
+                x: 470,
+                y: 300,
+            },
+        ),
+    ),
+    resizable: false,
+    enabled_buttons: WindowButtons(
+        CLOSE | MINIMIZE,
+    ),
+    title: "EXENS Launcher",
+    maximized: false,
+    visible: false,
+    transparent: false,
+    blur: false,
+    decorations: false,
+    window_icon: Some(
+        RaiiIcon {
+            handle: 12388821,
+        },
+    ),
+    preferred_theme: None,
+    resize_increments: None,
+    content_protected: false,
+    window_level: Normal,
+    active: true,
+    cursor: Icon(
+        Default,
+    ),
+    parent_window: None,
+    fullscreen: None,
+    platform_specific: PlatformSpecificWindowAttributes {
+        owner: None,
+        menu: None,
+        taskbar_icon: None,
+        no_redirection_bitmap: false,
+        drag_and_drop: true,
+        skip_taskbar: false,
+        class_name: "Window Class",
+        decoration_shadow: false,
+        backdrop_type: Auto,
+        clip_children: true,
+        border_color: None,
+        title_background_color: None,
+        title_text_color: None,
+        corner_preference: None,
+    },
+}
+[2026-12-12T13:38:21.715263200+07:00] INFO: Settings {
+    present_mode: AutoVsync,
+    backends: Backends(
+        GL,
+    ),
+    default_font: Font {
+        family: SansSerif,
+        weight: Normal,
+        stretch: Normal,
+        style: Normal,
+    },
+    default_text_size: Pixels(
+        16.0,
+    ),
+    antialiasing: Some(
+        MSAAx4,
+    ),
+}
+[2026-12-12T13:38:21.715514300+07:00] INFO: Available adapters: [
+    AdapterInfo {
+        name: "NVIDIA GeForce GTX 1650/PCIe/SSE2",
+        vendor: 4318,
+        device: 0,
+        device_type: Other,
+        driver: "",
+        driver_info: "4.6.0 NVIDIA 610.74",
+        backend: Gl,
+    },
+]
+[2026-12-12T13:38:21.715671400+07:00] INFO: Selected: AdapterInfo {
+    name: "NVIDIA GeForce GTX 1650/PCIe/SSE2",
+    vendor: 4318,
+    device: 0,
+    device_type: Other,
+    driver: "",
+    driver_info: "4.6.0 NVIDIA 610.74",
+    backend: Gl,
+}
+[2026-12-12T13:38:21.715690800+07:00] INFO: Available formats: Copied {
+    it: Iter(
+        [
+            Rgba8UnormSrgb,
+            Bgra8UnormSrgb,
+            Rgba8Unorm,
+            Bgra8Unorm,
+            Rgba16Float,
+        ],
+    ),
+}
+[2026-12-12T13:38:21.715702600+07:00] INFO: Available alpha modes: [
+    Opaque,
+]
+[2026-12-12T13:38:21.715711700+07:00] INFO: Selected format: Rgba8Unorm with alpha mode: Auto
+[2026-12-12T13:38:21.828480500+07:00] TRACE: shouldn't retry!
+[2026-12-12T13:38:21.828583200+07:00] INFO: Selected /update.json domain '12d8333a-ecfe-4e46-8cda-022675468cc9.selcdn.net' (attempt 1)
+[2026-12-12T13:38:21.829570400+07:00] INFO: Group: kick.
+[2026-12-12T13:38:21.829595400+07:00] INFO: Stopping service...
+[2026-12-12T13:38:21.829892900+07:00] INFO: Stopping service exens...
+[2026-12-12T13:38:21.829943700+07:00] WARN: Failed to stop service. It's already stopped.
+[2026-12-12T13:38:21.830018+07:00] INFO: Service stopped.
+[2026-12-12T13:38:21.830037200+07:00] INFO: Fetching update info
+[2026-12-12T13:38:21.830340600+07:00] INFO: Calculating hashes for existing files
+[2026-12-12T13:38:21.890934100+07:00] INFO: All files are up to date
+[2026-12-12T13:38:21.891549700+07:00] INFO: Ensuring service is running. Current status: SERVICE_STATUS_CURRENT_STATE(1)
+[2026-12-12T13:38:21.891568700+07:00] INFO: Starting service...
+[2026-12-12T13:38:24.753105800+07:00] INFO: Service started
+[2026-12-12T13:38:24.754407500+07:00] WARN: Launch argument '--username' was not provided, native client starts without it
+[2026-12-12T13:38:24.754422200+07:00] WARN: Launch argument '--session' was not provided, native client starts without it
+[2026-12-12T13:38:24.754431800+07:00] WARN: Launch argument '--gameDir' was not provided, native client starts without it
+[2026-12-12T13:38:24.754439700+07:00] WARN: Launch argument '--assetsDir' was not provided, native client starts without it
+[2026-12-12T13:38:24.759400600+07:00] INFO: Easy Anti-Cheat service is already installed and up to date for product bed02187768e44afb05319f40660d9fa
+[2026-12-12T13:38:24.763789700+07:00] INFO: Waiting for protected game window for executables: ["stalzoner.exe"]
+[2026-12-12T13:38:24.763837700+07:00] INFO: Launching native game via Easy Anti-Cheat bootstrapper: C:\Users\1vvv1\Documents\.freebuff\start_protected_game.exe --graphics-api dx12
+[2026-12-12T13:38:26.913819+07:00] INFO: Protected game process detected (bootstrapper pid 12804, game pids [20148]), waiting for game window...
+[2026-12-12T13:38:28.616957300+07:00] INFO: Protected game window appeared (bootstrapper pid 12804, pid=20148 exe='stalzoner.exe' hwnd=0x680ab2 class='Window Class' title='STALZONE' size=1680x1050), hiding launcher.
+[2026-12-12T13:38:28.642548700+07:00] INFO: Waiting for process 12804 to finish
+[2026-12-12T13:38:30.915572400+07:00] INFO: Opened process successfully.
+[2026-12-12T13:38:30.915600400+07:00] INFO: Process 12804 finished with status: 4294967295
+[2026-12-12T13:38:30.916861+07:00] INFO: Window attributes for id `Id(
+    3,
+)`: WindowAttributes {
+    inner_size: Some(
+        Logical(
+            LogicalSize {
+                width: 609.0,
+                height: 303.0,
+            },
+        ),
+    ),
+    min_inner_size: None,
+    max_inner_size: None,
+    position: Some(
+        Physical(
+            PhysicalPosition {
+                x: 536,
+                y: 374,
+            },
+        ),
+    ),
+    resizable: false,
+    enabled_buttons: WindowButtons(
+        CLOSE | MINIMIZE,
+    ),
+    title: "EXENS Crash",
+    maximized: false,
+    visible: false,
+    transparent: false,
+    blur: false,
+    decorations: false,
+    window_icon: Some(
+        RaiiIcon {
+            handle: 386140257,
+        },
+    ),
+    preferred_theme: None,
+    resize_increments: None,
+    content_protected: false,
+    window_level: Normal,
+    active: true,
+    cursor: Icon(
+        Default,
+    ),
+    parent_window: None,
+    fullscreen: None,
+    platform_specific: PlatformSpecificWindowAttributes {
+        owner: None,
+        menu: None,
+        taskbar_icon: None,
+        no_redirection_bitmap: false,
+        drag_and_drop: true,
+        skip_taskbar: false,
+        class_name: "Window Class",
+        decoration_shadow: false,
+        backdrop_type: Auto,
+        clip_children: true,
+        border_color: None,
+        title_background_color: None,
+        title_text_color: None,
+        corner_preference: None,
+    },
+}
+[2026-12-12T13:38:30.935396100+07:00] INFO: Settings {
+    present_mode: AutoVsync,
+    backends: Backends(
+        GL,
+    ),
+    default_font: Font {
+        family: SansSerif,
+        weight: Normal,
+        stretch: Normal,
+        style: Normal,
+    },
+    default_text_size: Pixels(
+        16.0,
+    ),
+    antialiasing: Some(
+        MSAAx4,
+    ),
+}
+[2026-12-12T13:38:30.935573300+07:00] INFO: Available adapters: [
+    AdapterInfo {
+        name: "NVIDIA GeForce GTX 1650/PCIe/SSE2",
+        vendor: 4318,
+        device: 0,
+        device_type: Other,
+        driver: "",
+        driver_info: "4.6.0 NVIDIA 610.74",
+        backend: Gl,
+    },
+]
+[2026-12-12T13:38:30.935671800+07:00] INFO: Selected: AdapterInfo {
+    name: "NVIDIA GeForce GTX 1650/PCIe/SSE2",
+    vendor: 4318,
+    device: 0,
+    device_type: Other,
+    driver: "",
+    driver_info: "4.6.0 NVIDIA 610.74",
+    backend: Gl,
+}
+[2026-12-12T13:38:30.935691300+07:00] INFO: Available formats: Copied {
+    it: Iter(
+        [
+            Rgba8UnormSrgb,
+            Bgra8UnormSrgb,
+            Rgba8Unorm,
+            Bgra8Unorm,
+            Rgba16Float,
+        ],
+    ),
+}
+[2026-12-12T13:38:30.935703200+07:00] INFO: Available alpha modes: [
+    Opaque,
+]
+[2026-12-12T13:38:30.935712+07:00] INFO: Selected format: Rgba8Unorm with alpha mode: Auto
+[2026-12-12T13:38:31.000849200+07:00] WARN: Failed to load a font face 0 from 'C:\Users\1vvv1\AppData\Local\Microsoft\Windows\Fonts\sampaux3.ttf' cause font doesn't have a family name.

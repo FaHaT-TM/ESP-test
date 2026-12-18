@@ -1,0 +1,93 @@
+image: C:\Users\1vvv1\Documents\.freebuff\exens-analysis\dump_live5\image_pe.exe
+image base: 7ff6cd4b0000
+language: x86:LE:64:default
+
+##############################################################################
+# 1. anchored sites (offsets/signatures.json)
+##############################################################################
+
+==============================================================================
+target derivewrap_38f360  rva=0x38f360  va=7ff6cd83f360
+  function: none (code not located)
+  xrefs to site: none
+  -- disassembly --
+
+==============================================================================
+target inner_derive_399070  rva=0x399070  va=7ff6cd849070
+  function: none (code not located)
+  xrefs to site: none
+  -- disassembly --
+
+==============================================================================
+target site48ce_before_call_rax  rva=0x3a48ce  va=7ff6cd8548ce
+  function: none (code not located)
+  xrefs to site: none
+  -- disassembly --
+
+==============================================================================
+target site48e1_after_call_rax  rva=0x3a48e1  va=7ff6cd8548e1
+  function: none (code not located)
+  xrefs to site: none
+  -- disassembly --
+
+==============================================================================
+target site4771_before_3fba90_setup  rva=0x3a4771  va=7ff6cd854771
+  function: none (code not located)
+  xrefs to site: none
+  -- disassembly --
+
+==============================================================================
+target site4789_after_3fba90  rva=0x3a4789  va=7ff6cd854789
+  function: none (code not located)
+  xrefs to site: none
+  -- disassembly --
+
+==============================================================================
+target site4681_before_call_rbx  rva=0x3a4681  va=7ff6cd854681
+  function: none (code not located)
+  xrefs to site: none
+  -- disassembly --
+
+==============================================================================
+target site4695_after_call_rbx  rva=0x3a4695  va=7ff6cd854695
+  function: none (code not located)
+  xrefs to site: none
+  -- disassembly --
+
+==============================================================================
+target site734_before_final_call  rva=0x38f734  va=7ff6cd83f734
+  function: none (code not located)
+  xrefs to site: none
+  -- disassembly --
+
+==============================================================================
+target evp_param_3fba90  rva=0x3fba90  va=7ff6cd8aba90
+  function: none (code not located)
+  xrefs to site: none
+  -- disassembly --
+
+==============================================================================
+target method_544fd0  rva=0x544fd0  va=7ff6cd9f4fd0
+  function: none (code not located)
+  xrefs to site: none
+  -- disassembly --
+
+##############################################################################
+# 2. string references (pipe name, packet markers, driver list)
+##############################################################################
+
+pattern 'exens_service'
+  hits: 0
+  functions touching pattern: 0
+
+pattern 'PacketBC'
+  hits: 0
+  functions touching pattern: 0
+
+pattern '\\Driver\\'
+  hits: 0
+  functions touching pattern: 0
+
+pattern '\\Device\\NamedPipe'
+  hits: 0
+  functions touching pattern: 0

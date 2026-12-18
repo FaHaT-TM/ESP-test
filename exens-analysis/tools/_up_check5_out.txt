@@ -1,0 +1,126 @@
+exc RVA=0x1cc2f60 size=0x5103c n=27653
+exc off in pe file=0x1cb9760
+valid recs=27652 / 27652
+ containing 0x3a44a8: [('0x3a4200', '0x3a4b2b', '0x791d54')]
+ containing 0x3a4584: [('0x3a4200', '0x3a4b2b', '0x791d54')]
+ containing 0x3a45e3: [('0x3a4200', '0x3a4b2b', '0x791d54')]
+ containing 0x4066d0: [('0x4066d0', '0x40674e', '0x79cbcc')]
+ containing 0x4067dc: [('0x40674e', '0x406ddb', '0x79cbe8')]
+ containing 0x406ae0: [('0x40674e', '0x406ddb', '0x79cbe8')]
+ containing 0x544fd0: [('0x544fd0', '0x545034', '0x7b9cc4')]
+ containing 0x404b40: [('0x404b40', '0x404b61', '0x79c9d0')]
+ containing 0x404b5c: [('0x404b40', '0x404b61', '0x79c9d0')]
+ containing 0x405720: [('0x405720', '0x405741', '0x79cb64')]
+
+neighbours of 0x3a44a8:
+  begin=0x3a4182 end=0x3a41a1 unwind=0x791d3c size=31
+  begin=0x3a41b0 end=0x3a41f3 unwind=0x791d4c size=67
+  begin=0x3a4200 end=0x3a4b2b unwind=0x791d54 size=2347
+  begin=0x3a4b30 end=0x3a4b44 unwind=0x791d74 size=20
+  begin=0x3a4b50 end=0x3a4b64 unwind=0x791d7c size=20
+  begin=0x3a4b70 end=0x3a4b84 unwind=0x791d84 size=20
+
+neighbours of 0x544fd0:
+  begin=0x544cf0 end=0x544e95 unwind=0x7b9a94 size=421
+  begin=0x544ea0 end=0x544fc5 unwind=0x7b9aa4 size=293
+  begin=0x544fd0 end=0x545034 unwind=0x7b9cc4 size=100
+  begin=0x545040 end=0x5450b4 unwind=0x7b9cd0 size=116
+  begin=0x5450c0 end=0x545134 unwind=0x7b9cdc size=116
+  begin=0x545140 end=0x5451b4 unwind=0x7b9ce8 size=116
+
+--- refs (VA qword / RVA dword in image.bin) to stub starts & entries ---
+entry containing 0x3a44a8 = 0x3a4200
+ target 0x404b40: qwordVA=[] dwordRVA=['0x1ce9a20']
+ target 0x404b70: qwordVA=[] dwordRVA=['0x1ce9a2c']
+ target 0x404ba0: qwordVA=[] dwordRVA=['0x1ce9a38']
+ target 0x404eb0: qwordVA=[] dwordRVA=['0x1ce9a5c']
+ target 0x4051c0: qwordVA=[] dwordRVA=['0x1ce9ab0']
+ target 0x4051f0: qwordVA=[] dwordRVA=['0x1ce9abc']
+ target 0x405220: qwordVA=[] dwordRVA=['0x1ce9ac8']
+ target 0x405420: qwordVA=[] dwordRVA=['0x1ce9af8']
+ target 0x405720: qwordVA=[] dwordRVA=['0x1ce9b4c']
+ target 0x405750: qwordVA=[] dwordRVA=['0x1ce9b58']
+ target 0x405780: qwordVA=[] dwordRVA=['0x1ce9b64']
+ target 0x3a4200: qwordVA=[] dwordRVA=['0x1ce2bb0']
+ target 0x7439b0: qwordVA=[] dwordRVA=[]
+ target 0x743900: qwordVA=[] dwordRVA=[]
+
+--- E8/E9 to stub starts / entry_3a ---
+ op0xe8 ->0x3a4200 from ['0x3a357c', '0x3a35c9', '0x3a3c50', '0x3a3c9c']
+ op0xe8 ->0x404b40 from ['0x3a4a7f', '0x48d355', '0x48d4f1']
+ op0xe8 ->0x4051c0 from ['0x3a4a3d', '0x48d667', '0x48d7ec']
+
+--- context around pdata slot 0x1ce9a20 (dword RVA refs to stubs 0x404b40..) ---
+ off 0x1ce9a20:
+   +0x1ce9a00 triple? begin=0x404a94 end=0x79c9b8 unwind=0x404aa0  bytes=944a4000b8c97900a04a4000
+   +0x1ce9a0c triple? begin=0x404ae6 end=0x79c9c0 unwind=0x404af0  bytes=e64a4000c0c97900f04a4000
+   +0x1ce9a18 triple? begin=0x404b36 end=0x79c9c8 unwind=0x404b40  bytes=364b4000c8c97900404b4000
+   +0x1ce9a24 triple? begin=0x404b61 end=0x79c9d0 unwind=0x404b70  bytes=614b4000d0c97900704b4000
+   +0x1ce9a30 triple? begin=0x404b91 end=0x79c9d8 unwind=0x404ba0  bytes=914b4000d8c97900a04b4000
+   +0x1ce9a3c triple? begin=0x404bbf end=0x79c9e0 unwind=0x404bc0  bytes=bf4b4000e0c97900c04b4000
+   +0x1ce9a48 triple? begin=0x404dbe end=0x79c9e8 unwind=0x404dbe  bytes=be4d4000e8c97900be4d4000
+   +0x1ce9a54 triple? begin=0x404ea5 end=0x79c9f8 unwind=0x404eb0  bytes=a54e4000f8c97900b04e4000
+   +0x1ce9a60 triple? begin=0x404ecf end=0x79ca10 unwind=0x404ed0  bytes=cf4e400010ca7900d04e4000
+ off 0x1ce9ab0:
+   +0x1ce9a90 triple? begin=0x4050cc end=0x79ca54 unwind=0x4050cc  bytes=cc50400054ca7900cc504000
+   +0x1ce9a9c triple? begin=0x405145 end=0x79ca5c unwind=0x405145  bytes=455140005cca790045514000
+   +0x1ce9aa8 triple? begin=0x4051b5 end=0x79ca74 unwind=0x4051c0  bytes=b551400074ca7900c0514000
+   +0x1ce9ab4 triple? begin=0x4051e1 end=0x79ca90 unwind=0x4051f0  bytes=e151400090ca7900f0514000
+   +0x1ce9ac0 triple? begin=0x405211 end=0x79ca98 unwind=0x405220  bytes=1152400098ca790020524000
+   +0x1ce9acc triple? begin=0x40523f end=0x79caa0 unwind=0x405240  bytes=3f524000a0ca790040524000
+   +0x1ce9ad8 triple? begin=0x40532d end=0x79caa8 unwind=0x40532d  bytes=2d534000a8ca79002d534000
+   +0x1ce9ae4 triple? begin=0x4053a6 end=0x79cab0 unwind=0x4053a6  bytes=a6534000b0ca7900a6534000
+   +0x1ce9af0 triple? begin=0x405413 end=0x79cac8 unwind=0x405420  bytes=13544000c8ca790020544000
+ off 0x1ce9b4c:
+   +0x1ce9b2c triple? begin=0x40563c end=0x79cb28 unwind=0x40563c  bytes=3c56400028cb79003c564000
+   +0x1ce9b38 triple? begin=0x4056b5 end=0x79cb30 unwind=0x4056b5  bytes=b556400030cb7900b5564000
+   +0x1ce9b44 triple? begin=0x405718 end=0x79cb48 unwind=0x405720  bytes=1857400048cb790020574000
+   +0x1ce9b50 triple? begin=0x405741 end=0x79cb64 unwind=0x405750  bytes=4157400064cb790050574000
+   +0x1ce9b5c triple? begin=0x405771 end=0x79cb6c unwind=0x405780  bytes=715740006ccb790080574000
+   +0x1ce9b68 triple? begin=0x40579f end=0x79cb74 unwind=0x4057a0  bytes=9f57400074cb7900a0574000
+   +0x1ce9b74 triple? begin=0x405995 end=0x79cb7c unwind=0x405995  bytes=955940007ccb790095594000
+   +0x1ce9b80 triple? begin=0x405a7f end=0x79cb8c unwind=0x405a90  bytes=7f5a40008ccb7900905a4000
+   +0x1ce9b8c triple? begin=0x405ad6 end=0x79cba4 unwind=0x405ae0  bytes=d65a4000a4cb7900e05a4000
+
+--- disasm entry 0x3a4200 first 40 ins ---
+ 0x3a4200:	push rbp                       40 55
+ 0x3a4202:	push rbx                       53
+ 0x3a4203:	push rsi                       56
+ 0x3a4204:	push rdi                       57
+ 0x3a4205:	push r12                       41 54
+ 0x3a4207:	push r13                       41 55
+ 0x3a4209:	push r14                       41 56
+ 0x3a420b:	push r15                       41 57
+ 0x3a420d:	lea rbp, [rsp - 7]             48 8d 6c 24 f9
+ 0x3a4212:	mov eax, 0xf8                  b8 f8 00 00 00
+ 0x3a4217:	call 0x3c94b0                  e8 94 52 02 00
+ 0x3a421c:	sub rsp, rax                   48 2b e0
+ 0x3a421f:	mov rax, qword ptr [rip + 0x493f1a] 48 8b 05 1a 3f 49 00
+ 0x3a4226:	xor rax, rsp                   48 33 c4
+ 0x3a4229:	mov qword ptr [rbp - 0x11], rax 48 89 45 ef
+ 0x3a422d:	mov rax, qword ptr [rbp + 0x77] 48 8b 45 77
+ 0x3a4231:	xor edi, edi                   33 ff
+ 0x3a4233:	mov rbx, qword ptr [rbp + 0x6f] 48 8b 5d 6f
+ 0x3a4237:	xorps xmm0, xmm0               0f 57 c0
+ 0x3a423a:	mov qword ptr [rsp + 0x38], rax 48 89 44 24 38
+ 0x3a423f:	mov r15, r9                    4d 8b f9
+ 0x3a4242:	mov rax, qword ptr [rbp + 0x7f] 48 8b 45 7f
+ 0x3a4246:	mov r13, r8                    4d 8b e8
+ 0x3a4249:	mov qword ptr [rsp + 0x70], rax 48 89 44 24 70
+ 0x3a424e:	mov rsi, rcx                   48 8b f1
+ 0x3a4251:	mov rax, qword ptr [rbp + 0x87] 48 8b 85 87 00 00 00
+ 0x3a4258:	mov r14d, edi                  44 8b f7
+ 0x3a425b:	mov qword ptr [rsp + 0x48], rax 48 89 44 24 48
+ 0x3a4260:	mov r12d, edi                  44 8b e7
+ 0x3a4263:	mov eax, dword ptr [rbp + 0x8f] 8b 85 8f 00 00 00
+ 0x3a4269:	mov dword ptr [rsp + 0x30], eax 89 44 24 30
+ 0x3a426d:	mov rax, qword ptr [rbp + 0x97] 48 8b 85 97 00 00 00
+ 0x3a4274:	mov qword ptr [rsp + 0x58], rax 48 89 44 24 58
+ 0x3a4279:	xor eax, eax                   33 c0
+ 0x3a427b:	mov qword ptr [rbp - 0x20], rax 48 89 45 e0
+ 0x3a427f:	mov dword ptr [rbp - 0x18], eax 89 45 e8
+ 0x3a4282:	mov word ptr [rbp - 0x14], ax  66 89 45 ec
+ 0x3a4286:	mov byte ptr [rbp - 0x12], al  88 45 ee
+ 0x3a4289:	mov qword ptr [rsp + 0x60], r8 4c 89 44 24 60
+ 0x3a428e:	mov qword ptr [rsp + 0x68], rdx 48 89 54 24 68
+done

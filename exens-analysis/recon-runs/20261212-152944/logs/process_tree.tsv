@@ -1,0 +1,222 @@
+﻿0	0	System Idle Process	
+4	0	System	
+148	4	Registry	
+576	4	smss.exe	
+956	652	csrss.exe	
+620	652	wininit.exe	
+1004	628	csrss.exe	
+1044	620	services.exe	
+1052	620	lsass.exe	C:\Windows\system32\lsass.exe
+1164	1044	svchost.exe	C:\Windows\system32\svchost.exe
+1180	620	fontdrvhost.exe	C:\Windows\system32\fontdrvhost.exe
+1240	1044	svchost.exe	C:\Windows\system32\svchost.exe
+1280	1044	svchost.exe	C:\Windows\system32\svchost.exe
+1336	628	winlogon.exe	C:\Windows\system32\winlogon.exe
+1396	1336	fontdrvhost.exe	C:\Windows\system32\fontdrvhost.exe
+1496	1044	svchost.exe	C:\Windows\system32\svchost.exe
+1492	1044	svchost.exe	C:\Windows\system32\svchost.exe
+1508	1044	svchost.exe	C:\Windows\System32\svchost.exe
+1512	1044	svchost.exe	C:\Windows\system32\svchost.exe
+1596	1044	svchost.exe	C:\Windows\System32\svchost.exe
+1604	1044	svchost.exe	C:\Windows\system32\svchost.exe
+1700	1044	svchost.exe	C:\Windows\system32\svchost.exe
+1744	1044	svchost.exe	C:\Windows\System32\svchost.exe
+1804	1336	dwm.exe	C:\Windows\system32\dwm.exe
+2016	1044	svchost.exe	C:\Windows\system32\svchost.exe
+2024	1044	svchost.exe	C:\Windows\system32\svchost.exe
+1008	1044	svchost.exe	C:\Windows\system32\svchost.exe
+948	1044	svchost.exe	C:\Windows\system32\svchost.exe
+1952	1044	svchost.exe	C:\Windows\system32\svchost.exe
+2184	1044	svchost.exe	C:\Windows\System32\svchost.exe
+2276	1044	svchost.exe	C:\Windows\System32\svchost.exe
+2448	1044	svchost.exe	C:\Windows\system32\svchost.exe
+2468	1044	svchost.exe	C:\Windows\system32\svchost.exe
+2476	1044	WUDFHost.exe	C:\Windows\System32\WUDFHost.exe
+2532	1044	svchost.exe	C:\Windows\system32\svchost.exe
+2676	1044	svchost.exe	C:\Windows\system32\svchost.exe
+2728	1044	svchost.exe	C:\Windows\system32\svchost.exe
+2736	1044	NVDisplay.Container.exe	C:\Windows\System32\DriverStore\FileRepository\nvlti.inf_amd64_589a9074e93699ad\Display.NvContainer\NVDisplay.Container.exe
+2744	1044	svchost.exe	C:\Windows\system32\svchost.exe
+3028	1044	svchost.exe	C:\Windows\System32\svchost.exe
+2164	2736	NVDisplay.Container.exe	C:\Windows\System32\DriverStore\FileRepository\nvlti.inf_amd64_589a9074e93699ad\Display.NvContainer\NVDisplay.Container.exe
+3192	1044	svchost.exe	
+3396	1044	svchost.exe	C:\Windows\System32\svchost.exe
+3544	1044	svchost.exe	C:\Windows\system32\svchost.exe
+3572	1044	svchost.exe	C:\Windows\System32\svchost.exe
+3580	1044	svchost.exe	C:\Windows\system32\svchost.exe
+3648	1044	svchost.exe	C:\Windows\system32\svchost.exe
+3760	1044	svchost.exe	C:\Windows\system32\svchost.exe
+3784	1044	svchost.exe	C:\Windows\System32\svchost.exe
+3824	1044	svchost.exe	C:\Windows\system32\svchost.exe
+4112	3760	wlanext.exe	C:\Windows\system32\WLANExt.exe
+4120	1044	svchost.exe	C:\Windows\system32\svchost.exe
+4128	1044	svchost.exe	C:\Windows\system32\svchost.exe
+4136	1044	svchost.exe	C:\Windows\system32\svchost.exe
+4148	1044	svchost.exe	C:\Windows\system32\svchost.exe
+4156	1044	DAX3API.exe	C:\Windows\System32\DriverStore\FileRepository\dax3_swc_aposvc.inf_amd64_fe9531bca29258f3\DAX3API.exe
+4164	1044	svchost.exe	C:\Windows\System32\svchost.exe
+4172	1044	IpOverUsbSvc.exe	C:\Program Files (x86)\Common Files\Microsoft Shared\Phone Tools\CoreCon\11.0\bin\IpOverUsbSvc.exe
+4180	1044	FMService64.exe	C:\Windows\System32\FMService64.exe
+4188	1044	LenovoUtilityService.exe	C:\Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_fa50a878363b0cec\LenovoUtilityService.exe
+4196	1044	svchost.exe	C:\Windows\System32\svchost.exe
+4204	1044	RtkAudUService64.exe	C:\Windows\System32\RtkAudUService64.exe
+4212	1044	nvcontainer.exe	C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+4220	1044	sqlwriter.exe	C:\Program Files\Microsoft SQL Server\90\Shared\sqlwriter.exe
+4232	1044	svchost.exe	C:\Windows\System32\svchost.exe
+4244	1044	svchost.exe	C:\Windows\system32\svchost.exe
+4252	1044	RvControlSvc.exe	C:\Program Files (x86)\Radmin VPN\RvControlSvc.exe
+4260	1044	SMSvcHost.exe	C:\Windows\Microsoft.NET\Framework64\v4.0.30319\SMSvcHost.exe
+4288	1044	OfficeClickToRun.exe	C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeClickToRun.exe
+4924	1044	SMSvcHost.exe	C:\Windows\Microsoft.NET\Framework64\v3.0\Windows Communication Foundation\SMSvcHost.exe
+4948	1044	winws.exe	D:\Dowland\zapret-discord-youtube-1.10.3\zapret-discord-youtube-1.10.3\bin\winws.exe
+4340	4112	conhost.exe	C:\Windows\system32\conhost.exe
+5500	1044	svchost.exe	C:\Windows\system32\svchost.exe
+5664	1952	sihost.exe	C:\Windows\system32\sihost.exe
+5696	1044	svchost.exe	C:\Windows\system32\svchost.exe
+5704	1044	svchost.exe	C:\Windows\system32\svchost.exe
+5784	1044	svchost.exe	C:\Windows\system32\svchost.exe
+5920	948	taskhostw.exe	C:\Windows\system32\taskhostw.exe
+5976	948	RegOrganizer.exe	C:\Program Files\Reg Organizer\RegOrganizer.exe
+6228	6200	explorer.exe	C:\Windows\Explorer.EXE
+6356	4156	DAX3API.exe	C:\Windows\System32\DriverStore\FileRepository\DAX3_S~1.INF\DAX3API.exe
+6504	1164	unsecapp.exe	C:\Windows\system32\wbem\unsecapp.exe
+6584	1164	WmiPrvSE.exe	C:\Windows\system32\wbem\wmiprvse.exe
+7088	1044	SearchIndexer.exe	C:\Windows\system32\SearchIndexer.exe
+6332	4212	nvcontainer.exe	C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+1156	4212	nvcontainer.exe	C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+1480	4212	nvcontainer.exe	C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+7436	4156	DSRHost.exe	C:\ProgramData\Dolby\DAX3\RADARHOST\DSRHost.exe
+7488	1164	unsecapp.exe	C:\Windows\system32\wbem\unsecapp.exe
+2328	1044	svchost.exe	C:\Windows\system32\svchost.exe
+7664	4212	nvsphelper64.exe	C:\Program Files\NVIDIA Corporation\NVIDIA App\ShadowPlay\nvsphelper64.exe
+5900	1156	NVIDIA Overlay.exe	C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe
+7696	1044	svchost.exe	C:\Windows\System32\svchost.exe
+8668	1164	TextInputHost.exe	C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe
+8676	1164	StartMenuExperienceHost.exe	C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe
+8960	1044	svchost.exe	C:\Windows\system32\svchost.exe
+9092	1164	MoUsoCoreWorker.exe	C:\Windows\System32\mousocoreworker.exe
+6112	1164	RuntimeBroker.exe	C:\Windows\System32\RuntimeBroker.exe
+8264	5900	NVIDIA Overlay.exe	C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe
+8820	5900	NVIDIA Overlay.exe	C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe
+9232	5900	NVIDIA Overlay.exe	C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe
+9256	1164	SearchApp.exe	C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe
+9624	1164	RuntimeBroker.exe	C:\Windows\System32\RuntimeBroker.exe
+9832	5900	NVIDIA Overlay.exe	C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe
+10328	3396	audiodg.exe	C:\Windows\system32\AUDIODG.EXE
+11116	1164	RuntimeBroker.exe	C:\Windows\System32\RuntimeBroker.exe
+10820	1164	LockApp.exe	C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe
+11476	1164	RuntimeBroker.exe	C:\Windows\System32\RuntimeBroker.exe
+11600	4188	FnHotkeyCapsLKNumLK.exe	C:\Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_fa50a878363b0cec\FnHotkeyCapsLKNumLK.exe
+11624	4188	FnHotkeyUtility.exe	C:\Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_fa50a878363b0cec\FnHotkeyUtility.exe
+12000	1164	dllhost.exe	C:\Windows\system32\DllHost.exe
+11772	6228	RtkAudUService64.exe	C:\Windows\System32\RtkAudUService64.exe
+12092	1044	svchost.exe	C:\Windows\system32\svchost.exe
+12224	6228	SteelSeriesGGEZ.exe	C:\Program Files\SteelSeries\GG\SteelSeriesGGEZ.exe
+11088	1044	svchost.exe	C:\Windows\system32\svchost.exe
+5568	12224	SteelSeriesGG.exe	C:\Program Files\SteelSeries\GG\SteelSeriesGG.exe
+11916	12224	SteelSeriesEngine.exe	C:\Program Files\SteelSeries\GG\apps\engine\SteelSeriesEngine.exe
+10808	12224	SteelSeriesMoments.exe	C:\Program Files\SteelSeries\GG\apps\moments\SteelSeriesMoments.exe
+11716	12224	SteelSeriesSonar.exe	C:\Program Files\SteelSeries\GG\apps\sonar\SteelSeriesSonar.exe
+11544	11716	conhost.exe	C:\Windows\system32\conhost.exe
+12632	6228	TranslucentTB.exe	C:\Program Files\WindowsApps\28017CharlesMilette.TranslucentTB_2025.1.0.0_x64__v826wp6bftszj\TranslucentTB.exe
+13424	11916	SteelSeriesPrism.exe	C:\Program Files\SteelSeries\GG\apps\engine\prism\SteelSeriesPrism.exe
+13912	1164	RuntimeBroker.exe	C:\Windows\System32\RuntimeBroker.exe
+14316	6228	EarTrumpet.exe	C:\Program Files\WindowsApps\40459File-New-Project.EarTrumpet_2.3.0.0_x86__1sdd7yawvg6ne\EarTrumpet\EarTrumpet.exe
+2296	14216	Lightshot.exe	C:\Program Files (x86)\Skillbrains\lightshot\5.5.0.7\Lightshot.exe
+12172	948	taskhostw.exe	C:\Windows\system32\taskhostw.exe
+13784	948	discord-nowcast.exe	D:\Dowland\discord-nowcast.exe
+8992	948	MicrosoftEdgeUpdate.exe	C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe
+3620	1164	YourPhone.exe	C:\Program Files\WindowsApps\Microsoft.YourPhone_1.21071.104.0_x64__8wekyb3d8bbwe\YourPhone.exe
+4308	1712	MusNotifyIcon.exe	C:\Windows\system32\MusNotifyIcon.exe
+4392	1164	RuntimeBroker.exe	C:\Windows\System32\RuntimeBroker.exe
+9136	9420	Discord.exe	C:\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\Discord.exe
+9640	9136	Discord.exe	C:\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\Discord.exe
+9656	9136	Discord.exe	C:\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\Discord.exe
+4852	9136	Discord.exe	C:\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\Discord.exe
+14356	9136	Discord.exe	C:\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\Discord.exe
+15300	9136	Discord.exe	C:\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\Discord.exe
+15776	1164	CompPkgSrv.exe	C:\Windows\System32\CompPkgSrv.exe
+15020	16236	DiscordSystemHelper.exe	\\?\C:\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\modules\discord_utils-1\discord_utils\DiscordSystemHelper.exe
+15536	8052	DiscordSystemHelper.exe	\\?\C:\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\modules\discord_utils-1\discord_utils\DiscordSystemHelper.exe
+12692	1044	svchost.exe	C:\Windows\system32\svchost.exe
+15640	1044	StartupCheckingService.exe	C:\Program Files\Reg Organizer\StartupCheckingService.exe
+6564	1044	svchost.exe	C:\Windows\System32\svchost.exe
+8636	1164	GameBar.exe	C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_2.34.28001.0_x64__8wekyb3d8bbwe\GameBar.exe
+8908	948	vgtray.exe	C:\Program Files\Riot Vanguard\vgtray.exe
+15112	1164	UserOOBEBroker.exe	C:\Windows\System32\oobe\UserOOBEBroker.exe
+6632	1164	dllhost.exe	C:\Windows\system32\DllHost.exe
+1884	1164	ApplicationFrameHost.exe	C:\Windows\system32\ApplicationFrameHost.exe
+10668	1044	svchost.exe	C:\Windows\system32\svchost.exe
+16532	1044	svchost.exe	C:\Windows\system32\svchost.exe
+10872	1044	svchost.exe	C:\Windows\System32\svchost.exe
+11136	1044	svchost.exe	C:\Windows\System32\svchost.exe
+15200	1044	svchost.exe	C:\Windows\system32\svchost.exe
+2316	6228	Freebuff.exe	C:\Users\1vvv1\AppData\Local\Programs\@codebufffreebuff-desktop\Freebuff.exe
+14040	2316	Freebuff.exe	C:\Users\1vvv1\AppData\Local\Programs\@codebufffreebuff-desktop\Freebuff.exe
+17496	2316	Freebuff.exe	C:\Users\1vvv1\AppData\Local\Programs\@codebufffreebuff-desktop\Freebuff.exe
+19656	2316	Freebuff.exe	C:\Users\1vvv1\AppData\Local\Programs\@codebufffreebuff-desktop\Freebuff.exe
+19840	2316	Freebuff.exe	C:\Users\1vvv1\AppData\Local\Programs\@codebufffreebuff-desktop\Freebuff.exe
+19476	2316	Freebuff.exe	C:\Users\1vvv1\AppData\Local\Programs\@codebufffreebuff-desktop\Freebuff.exe
+6276	1164	ShellExperienceHost.exe	C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe
+8620	1164	RuntimeBroker.exe	C:\Windows\System32\RuntimeBroker.exe
+6604	5664	Everything.exe	D:\Everything\Everything.exe
+20980	6604	Everything.exe	D:\Everything\Everything.exe
+14536	12464	steam.exe	C:\Program Files (x86)\Steam\steam.exe
+18624	14536	steamwebhelper.exe	C:\Program Files (x86)\Steam\bin\cef\cef.win64\steamwebhelper.exe
+21080	1044	steamservice.exe	C:\Program Files (x86)\Common Files\Steam\SteamService.exe
+15724	18624	steamwebhelper.exe	C:\Program Files (x86)\Steam\bin\cef\cef.win64\steamwebhelper.exe
+10924	18624	steamwebhelper.exe	C:\Program Files (x86)\Steam\bin\cef\cef.win64\steamwebhelper.exe
+19596	18624	steamwebhelper.exe	C:\Program Files (x86)\Steam\bin\cef\cef.win64\steamwebhelper.exe
+19052	18624	steamwebhelper.exe	C:\Program Files (x86)\Steam\bin\cef\cef.win64\steamwebhelper.exe
+9016	2316	bun.exe	C:\Users\1vvv1\AppData\Local\Programs\@codebufffreebuff-desktop\resources\bun\bun.exe
+2092	9016	conhost.exe	C:\Windows\system32\conhost.exe
+21152	18624	steamwebhelper.exe	C:\Program Files (x86)\Steam\bin\cef\cef.win64\steamwebhelper.exe
+20008	18624	steamwebhelper.exe	C:\Program Files (x86)\Steam\bin\cef\cef.win64\steamwebhelper.exe
+12528	1164	prevhost.exe	C:\Windows\SysWOW64\prevhost.exe
+20400	1164	Microsoft.Photos.exe	C:\Program Files\WindowsApps\Microsoft.Windows.Photos_2019.19071.12548.0_x64__8wekyb3d8bbwe\Microsoft.Photos.exe
+6436	1164	RuntimeBroker.exe	C:\Windows\System32\RuntimeBroker.exe
+3976	1044	WUDFHost.exe	C:\Windows\System32\WUDFHost.exe
+11212	14536	ExensLauncher.exe	D:\SteamLibrary\steamapps\common\STALZONE\bin_global\win64\java\bin\ExensLauncher.exe
+18156	1044	ExensService.exe	C:\Program Files\Exens\ExensService.exe
+18068	11212	start_protected_game.exe	D:\SteamLibrary\steamapps\common\STALZONE\start_protected_game.exe
+10572	1044	EasyAntiCheat_EOS.exe	C:\Program Files (x86)\EasyAntiCheat_EOS\EasyAntiCheat_EOS.exe
+11956	18068	stalzoner.exe	
+7860	14536	gameoverlayui64.exe	C:\Program Files (x86)\Steam\gameoverlayui64.exe
+4840	6228	RvRvpnGui.exe	C:\Program Files (x86)\Radmin VPN\RvRvpnGui.exe
+840	6228	RivaTuner.exe	C:\Program Files (x86)\RivaTuner v2.24 MSI Master Overclocking Arena 2009 edition\RivaTuner.exe
+21060	18224	java.exe	C:\Users\1vvv1\AppData\Roaming\.tlauncher\starter\jre_default\jre-21.0.11-windows-x64\bin\java.exe
+21456	21060	conhost.exe	C:\Windows\system32\conhost.exe
+13884	21060	javaw.exe	C:\Users\1vvv1\AppData\Roaming\.minecraft\runtime\java-runtime-delta\windows\java-runtime-delta\bin\javaw.exe
+14124	3308	javaw.exe	C:\Users\1vvv1\AppData\Roaming\.minecraft\runtime\java-runtime-delta\windows\java-runtime-delta\bin\javaw.exe
+9768	7088	SearchProtocolHost.exe	C:\Windows\system32\SearchProtocolHost.exe
+1356	7088	SearchFilterHost.exe	C:\Windows\system32\SearchFilterHost.exe
+15648	6228	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+11180	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+9760	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+21448	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+17500	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+19716	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+17648	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+13012	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+21088	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+15876	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+12064	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+17472	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+19272	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+12800	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+10456	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+5756	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+1308	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+18280	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+20808	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+1796	15648	brave.exe	C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+16748	1164	WmiPrvSE.exe	C:\Windows\system32\wbem\wmiprvse.exe
+18608	1044	svchost.exe	C:\Windows\system32\svchost.exe
+20096	1044	svchost.exe	C:\Windows\system32\svchost.exe
+21100	1044	svchost.exe	C:\Windows\system32\svchost.exe
+18660	9016	bash.exe	C:\Users\1vvv1\AppData\Local\Programs\@codebufffreebuff-desktop\resources\git\bin\bash.exe
+17984	18660	conhost.exe	C:\Windows\system32\conhost.exe
+15356	18660	bash.exe	C:\Users\1vvv1\AppData\Local\Programs\@codebufffreebuff-desktop\resources\git\bin\..\usr\bin\bash.exe
+12872	15356	powershell.exe	C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+14544	12872	powershell.exe	C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+13448	14544	conhost.exe	C:\Windows\system32\conhost.exe

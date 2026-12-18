@@ -1,0 +1,3 @@
+base 0x7ff8d4e10000  size 81920
+eleteSurface  D EngFindResource E EngFreeModule F EngGetCurrentCodePage G EngGetDriverName  H EngGetPrinterDataFileName I EngLoadModule J EngMultiByteToUnicodeN  K EngMultiByteToWideChar  L EngQueryEMFInfo M EngQueryLocalTime N EngReleaseSe
+seSurface EngFillPath EngFindResource EngFreeModule EngGetCurrentCodePage EngGetDriverName EngGetPrinterDataFileName EngGradientFill EngLineTo EngLoadModule EngLockSurface EngMarkBandingSurface EngMultiByteToUnicodeN EngMultiByteToWideChar

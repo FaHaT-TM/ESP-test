@@ -1,0 +1,5 @@
+base 0x7ff8a1604000  size 8192
+nvsphelper.exe
+nvxdsync.exe
+setup.exe
+OVERLAY.

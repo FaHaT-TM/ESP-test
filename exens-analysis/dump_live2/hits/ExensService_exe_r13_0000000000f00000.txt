@@ -1,0 +1,15 @@
+base 0xf00000  size 536576
+ebroker.exe
+host.exe
+ipoverusbsvc.exe
+nvsphelper64.exe
+officeclicktorun.exe
+oker.exe
+ramehost.exe
+rganizer.exe
+sgg.exe
+startupcheckingservice.exe
+translucenttb.exe
+winws.exe
+wlanext.exe
+C:\Program Files (x86)\Steam\gameoverlayui64.exe

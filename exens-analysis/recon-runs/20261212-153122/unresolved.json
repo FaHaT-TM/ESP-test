@@ -1,0 +1,15 @@
+﻿[
+    {
+        "reason":  "game module list unavailable read-only (EAC err=5): EnumProcessModulesEx failed err=5",
+        "pid":  11956,
+        "item":  "game_modules",
+        "stage":  "S3",
+        "at":  "2026-12-12T15:31:29.7180742+07:00"
+    },
+    {
+        "reason":  "no exens/anticheat-titled window and no visible titled window on game/service/launcher pids",
+        "item":  "popup_not_found",
+        "stage":  "S6",
+        "at":  "2026-12-12T15:31:31.6375901+07:00"
+    }
+]

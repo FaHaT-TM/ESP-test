@@ -1,0 +1,5 @@
+OpenProcess handle: 588 err: 0
+frida sees: [(19280, 'ExensLauncher.exe'), (10600, 'ExensService.exe')]
+attach ok
+modules msg: ["{'type': 'send', 'payload': 'ExensService.exe,ntdll.dll,KERNEL32.DLL,KERNELBASE.dll,ADVAPI32.dll,msvcrt.dll,sechost.dll,RPCRT4.dll,bcrypt.dll,GDI32.dll,win32u.dll,gdi32full.dll,USERENV.dll,VERSION.dll,msvcp_win.dll,WTSAPI32.dll,ucrtbase.dll,USER32.dll,WINHTTP.dll,dbghelp.dll,WS2_32.dll,WINTRUST.dll,CRYPT32.dll,dwmapi.dll,IPHLPAPI.DLL,combase.dll,MSASN1.dll,CRYPTBASE.DLL,bcryptPrimitives.dll,mswsock.dll,WINNSI.DLL,NSI.dll,dhcpcsvc6.DLL,dhcpcsvc.DLL,dbgcore.DLL,kernel.appcore.dll,CRYPTSP.dll,rsaenh.dll,SHLWAPI.dll,LZ32.dll,Cabinet.dll,WININET.dll,DNSAPI.dll,PSAPI.DLL,SHELL32.dll,ole32.dll,WINMM.dll'}"]
+exit=0

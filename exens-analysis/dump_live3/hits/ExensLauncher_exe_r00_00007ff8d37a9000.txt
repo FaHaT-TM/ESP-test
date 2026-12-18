@@ -1,0 +1,4 @@
+base 0x7ff8d37a9000  size 45056
+scardsvr.exe
+seclogon.exe
+

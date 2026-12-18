@@ -1,0 +1,163 @@
+#pragma once
+#include <cstdint>
+#include <xmmintrin.h>
+
+// Source: crates\sr-client\src\features\actors\animation\params.rs
+namespace stalzoner_sdk::sr_client_features_actors_animation_params {
+
+struct FeaturesActorsAnimationParams {
+    uint8_t pad_00[0x1]; // +0x0
+    uint32_t f_1; // +0x1
+    uint8_t pad_01[0x3]; // +0x5
+    double f_8; // +0x8
+    uint64_t f_10; // +0x10
+    uint64_t f_18; // +0x18
+    uint64_t f_20; // +0x20
+    uint64_t f_28; // +0x28
+    uint64_t f_30; // +0x30
+    uint64_t f_38; // +0x38
+    uint64_t f_40; // +0x40
+    uint8_t pad_02[0x8]; // +0x48
+    uint64_t f_50; // +0x50
+    uint64_t f_58; // +0x58
+    float f_60; // +0x60
+    float f_64; // +0x64
+    float f_68; // +0x68
+    uint8_t pad_03[0x4]; // +0x6c
+    float f_70; // +0x70
+    float f_74; // +0x74
+    uint64_t f_78; // +0x78
+    float f_80; // +0x80
+    float f_84; // +0x84
+    uint64_t f_88; // +0x88
+    uint64_t f_90; // +0x90
+    float f_98; // +0x98
+    uint32_t f_9c; // +0x9c
+    float f_a0; // +0xa0
+    vec128 f_a4; // +0xa4
+    float f_b4; // +0xb4
+    uint64_t f_b8; // +0xb8
+    uint64_t f_c0; // +0xc0
+    uint64_t f_c8; // +0xc8
+    vec128 f_d0; // +0xd0
+    vec128 f_e0; // +0xe0
+    float f_f0; // +0xf0
+    float f_f4; // +0xf4
+    float f_f8; // +0xf8
+    float f_fc; // +0xfc
+    float f_100; // +0x100
+    uint8_t pad_04[0xc]; // +0x104
+    vec128 f_110; // +0x110
+    uint8_t pad_05[0x20]; // +0x120
+    uint64_t f_140; // +0x140
+    uint64_t f_148; // +0x148
+    float f_150; // +0x150
+    float f_154; // +0x154
+    float f_158; // +0x158
+    float f_15c; // +0x15c
+    uint8_t pad_06[0x4]; // +0x160
+    float f_164; // +0x164
+    float f_168; // +0x168
+    float f_16c; // +0x16c
+    uint32_t f_170; // +0x170
+    uint8_t pad_07[0x4c]; // +0x174
+    double f_1c0; // +0x1c0
+    vec128 f_1c8; // +0x1c8
+    uint8_t pad_08[0x1]; // +0x1d8
+    uint8_t f_1d9; // +0x1d9
+    uint8_t pad_09[0xf]; // +0x1da
+    uint32_t f_1e9; // +0x1e9
+    uint8_t f_1ed; // +0x1ed
+    uint8_t pad_10[0x2]; // +0x1ee
+    uint8_t f_1f0; // +0x1f0
+    uint8_t pad_11[0xa]; // +0x1f1
+    uint8_t f_1fb; // +0x1fb
+    uint8_t f_1fc; // +0x1fc
+    uint8_t f_1fd; // +0x1fd
+    uint8_t f_1fe; // +0x1fe
+    uint8_t pad_12[0x3]; // +0x1ff
+    uint8_t f_202; // +0x202
+    uint8_t pad_13[0x1d]; // +0x203
+    uint64_t f_220; // +0x220
+    uint8_t pad_14[0x28]; // +0x228
+    uint64_t f_250; // +0x250
+    uint8_t pad_15[0x78]; // +0x258
+    vec128 f_2d0; // +0x2d0
+    double f_2e0; // +0x2e0
+    float f_2e8; // +0x2e8
+    uint8_t pad_16[0x1c]; // +0x2ec
+    double f_308; // +0x308
+    float f_310; // +0x310
+    float f_314; // +0x314
+    float f_318; // +0x318
+    uint8_t pad_17[0x4]; // +0x31c
+    double f_320; // +0x320
+    float f_328; // +0x328
+    float f_32c; // +0x32c
+    float f_330; // +0x330
+    uint8_t pad_18[0x44]; // +0x334
+    float f_378; // +0x378
+    uint8_t pad_19[0x14]; // +0x37c
+    float f_390; // +0x390
+    uint8_t pad_20[0xd]; // +0x394
+    uint8_t f_3a1; // +0x3a1
+    uint8_t pad_21[0x6]; // +0x3a2
+    double f_3a8; // +0x3a8
+    float f_3b0; // +0x3b0
+    float f_3b4; // +0x3b4
+    float f_3b8; // +0x3b8
+    uint8_t pad_22[0x4]; // +0x3bc
+    double f_3c0; // +0x3c0
+    float f_3c8; // +0x3c8
+    float f_3cc; // +0x3cc
+    float f_3d0; // +0x3d0
+    uint8_t pad_23[0x4]; // +0x3d4
+    uint8_t f_3d8; // +0x3d8
+    uint8_t pad_24[0x4f]; // +0x3d9
+    double f_428; // +0x428
+    uint8_t pad_25[0x10]; // +0x430
+    vec128 f_440; // +0x440
+    double f_450; // +0x450
+    float f_458; // +0x458
+    float f_45c; // +0x45c
+    float f_460; // +0x460
+    uint8_t pad_26[0x4]; // +0x464
+    float f_468; // +0x468
+    float f_46c; // +0x46c
+    uint8_t pad_27[0x10]; // +0x470
+    double f_480; // +0x480
+    uint8_t pad_28[0x10]; // +0x488
+    vec128 f_498; // +0x498
+    double f_4a8; // +0x4a8
+    float f_4b0; // +0x4b0
+    float f_4b4; // +0x4b4
+    float f_4b8; // +0x4b8
+    uint8_t pad_29[0x4]; // +0x4bc
+    float f_4c0; // +0x4c0
+    float f_4c4; // +0x4c4
+    uint8_t pad_30[0x68]; // +0x4c8
+    vec128 f_530; // +0x530
+    uint64_t f_540; // +0x540
+    uint64_t f_548; // +0x548
+    uint8_t f_550; // +0x550
+    uint8_t pad_31[0x3]; // +0x551
+    uint32_t f_554; // +0x554
+    uint8_t pad_32[0x15]; // +0x558
+    uint8_t f_56d; // +0x56d
+    uint8_t pad_33[0x1]; // +0x56e
+    uint8_t f_56f; // +0x56f
+    uint8_t pad_34[0xb0]; // +0x570
+    uint64_t f_620; // +0x620
+    uint64_t f_628; // +0x628
+    uint8_t pad_35[0x8]; // +0x630
+    uint64_t f_638; // +0x638
+    uint64_t f_640; // +0x640
+    uint8_t pad_36[0x180]; // +0x648
+    uint64_t f_7c8; // +0x7c8
+};
+
+// Functions
+constexpr uint32_t fn_e3fe20 = 0xe3fe20u; // size=20034 AOB: 41 57 41 56 41 55 41 54 56 57 55 53 48 81 EC 58 01 00 00 44 0F 29 BC 24 40 01 00 00 44 0F 29 B4
+constexpr uint32_t fn_33981a0 = 0x33981a0u; // size=7215 AOB: 41 57 41 56 41 55 41 54 56 57 55 53 48 83 EC 58 0F 29 74 24 40 4D 89 C1 49 89 D2 48 89 CB 0F B6
+
+} // namespace stalzoner_sdk::sr_client_features_actors_animation_params

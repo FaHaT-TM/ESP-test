@@ -1,0 +1,4 @@
+base 0x7ff8ca1f7000  size 106496
+
+<description>Windows Debuggers and Tools</description>
+name="Microsoft.Windows.DebuggersAndTools"

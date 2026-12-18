@@ -1,0 +1,69 @@
+source exens-analysis/dump_live5
+files 436
+
+== driver_link (0) ==
+
+== driver_request (8) ==
+r0176_0000000006590000.bin +0x23ce8  ListDrivers
+r0176_0000000006590000.bin +0x23ce8  PacketBCListDrivers
+r0176_0000000006590000.bin +0x23ce8  PacketCBListDriversResponse
+r0176_0000000006590000.bin +0x2866c  PacketBCListDrivers
+r0176_0000000006590000.bin +0x2866c  PacketCBListDriversResponse
+r0183_00000000066e0000.bin +0x2b994  PacketCBListDriversResponse
+r0183_00000000066e0000.bin +0x2b9dc  PacketBCListDrivers
+r0183_00000000066e0000.bin +0x2ba24  ListDrivers
+
+== enum_call (40) ==
+r0047_0000000000601000.bin +0xe728  NtQuerySystemInformation
+r0148_0000000004007000.bin +0x2b538  NtQuerySystemInformation
+r0199_0000000103157000.bin +0x2b538  NtQuerySystemInformation
+r0209_0000000180021000.bin +0xe728  NtQuerySystemInformation
+r0332_00007ff8a98f3000.bin +0x2948  NtQuerySystemInformation
+r0332_00007ff8a98f3000.bin +0x42d8  NtQuerySystemInformation
+r0332_00007ff8a98f3000.bin +0x80f0  NtQuerySystemInformation
+r0359_00007ff8ca176000.bin +0x387e8  NtQuerySystemInformation
+r0406_00007ff8d19d9000.bin +0x65ee  NtQuerySystemInformation
+r0425_00007ff8d31aa000.bin +0x1860  NtQuerySystemInformation
+r0443_00007ff8d36ed000.bin +0x4edc  NtQuerySystemInformation
+r0486_00007ff8d4042000.bin +0xe22e0  NtQuerySystemInformation
+r0486_00007ff8d4042000.bin +0x103dc0  EnumDeviceDrivers
+r0486_00007ff8d4042000.bin +0x12d768  SetupDiEnumDeviceInfo
+r0486_00007ff8d4042000.bin +0x1741b9  EnumDeviceDrivers
+r0486_00007ff8d4042000.bin +0x177c8e  EnumDeviceDrivers
+r0486_00007ff8d4042000.bin +0x17e7be  NtQuerySystemInformation
+r0486_00007ff8d4042000.bin +0x181bf0  NtQuerySystemInformation
+r0492_00007ff8d42b5000.bin +0x4ea2a  NtQuerySystemInformation
+r0504_00007ff8d45ed000.bin +0x37342  NtQuerySystemInformation
+r0510_00007ff8d4691000.bin +0x17b60  NtQuerySystemInformation
+r0522_00007ff8d4a9d000.bin +0x284aa  NtQuerySystemInformation
+r0537_00007ff8d4d8b000.bin +0x3638c  NtQuerySystemInformation
+r0552_00007ff8d4ec2000.bin +0x1e96e  NtQuerySystemInformation
+r0558_00007ff8d55bc000.bin +0x724d8  NtQuerySystemInformation
+r0558_00007ff8d55bc000.bin +0x14fa32  NtQuerySystemInformation
+r0558_00007ff8d55bc000.bin +0x14fb10  NtQuerySystemInformation
+r0564_00007ff8d5782000.bin +0x7b0  EnumDeviceDrivers
+r0564_00007ff8d5782000.bin +0xc5e  EnumDeviceDrivers
+r0576_00007ff8d5e5a000.bin +0xc2eea  NtQuerySystemInformation
+r0576_00007ff8d5e5a000.bin +0xc4da0  NtQuerySystemInformation
+r0582_00007ff8d60d2000.bin +0x24f31  EnumDeviceDrivers
+r0582_00007ff8d60d2000.bin +0x2c6c8  NtQuerySystemInformation
+r0582_00007ff8d60d2000.bin +0x32e14  EnumDeviceDrivers
+r0588_00007ff8d6208000.bin +0x10ab0  NtQuerySystemInformation
+r0588_00007ff8d6208000.bin +0x284e6  NtQuerySystemInformation
+r0609_00007ff8d64ed000.bin +0x2e730  NtQuerySystemInformation
+r0609_00007ff8d64ed000.bin +0x313d8  NtQuerySystemInformation
+r0618_00007ff8d67ed000.bin +0x3dc4e  NtQuerySystemInformation
+r0618_00007ff8d67ed000.bin +0x3dc67  NtQuerySystemInformation
+
+== sys_name (7) ==
+r0004_0000000000030000.bin +0x1097c  dxgkrnl.sys
+r0004_0000000000030000.bin +0x14dfc  ntosext.sys
+r0004_0000000000030000.bin +0x14eb4  werkernel.sys
+r0338_00007ff8b777f000.bin +0x62846  tf.sys
+r0558_00007ff8d55bc000.bin +0xb36b8  pagefile.sys
+r0558_00007ff8d55bc000.bin +0xb3768  hiberfil.sys
+r0596_00007ff8d62e5000.bin +0x3bd0  ws2ifsl.sys
+
+== driver_object (0) ==
+
+== services_key (0) ==

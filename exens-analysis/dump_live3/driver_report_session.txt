@@ -1,0 +1,47 @@
+source dump_live3/session
+files 303
+
+== driver_link (0) ==
+
+== driver_request (0) ==
+
+== enum_call (29) ==
+r0223_00007ff8a98f3000.bin +0x2948  NtQuerySystemInformation
+r0223_00007ff8a98f3000.bin +0x42d8  NtQuerySystemInformation
+r0223_00007ff8a98f3000.bin +0x80f0  NtQuerySystemInformation
+r0229_00007ff8ca176000.bin +0x387e8  NtQuerySystemInformation
+r0275_00007ff8d19d9000.bin +0x65ee  NtQuerySystemInformation
+r0293_00007ff8d31aa000.bin +0x1860  NtQuerySystemInformation
+r0305_00007ff8d36ed000.bin +0x4edc  NtQuerySystemInformation
+r0348_00007ff8d4042000.bin +0xe22e0  NtQuerySystemInformation
+r0348_00007ff8d4042000.bin +0x103dc0  EnumDeviceDrivers
+r0348_00007ff8d4042000.bin +0x12d768  SetupDiEnumDeviceInfo
+r0348_00007ff8d4042000.bin +0x1741b9  EnumDeviceDrivers
+r0348_00007ff8d4042000.bin +0x177c8e  EnumDeviceDrivers
+r0348_00007ff8d4042000.bin +0x17e7be  NtQuerySystemInformation
+r0348_00007ff8d4042000.bin +0x181bf0  NtQuerySystemInformation
+r0354_00007ff8d42b5000.bin +0x4ea2a  NtQuerySystemInformation
+r0366_00007ff8d45ed000.bin +0x37342  NtQuerySystemInformation
+r0372_00007ff8d4691000.bin +0x17b60  NtQuerySystemInformation
+r0384_00007ff8d4a9d000.bin +0x284aa  NtQuerySystemInformation
+r0398_00007ff8d4d8b000.bin +0x3638c  NtQuerySystemInformation
+r0412_00007ff8d4ec2000.bin +0x1e96e  NtQuerySystemInformation
+r0424_00007ff8d5e5a000.bin +0xc2eea  NtQuerySystemInformation
+r0424_00007ff8d5e5a000.bin +0xc4da0  NtQuerySystemInformation
+r0430_00007ff8d60d2000.bin +0x24f31  EnumDeviceDrivers
+r0430_00007ff8d60d2000.bin +0x2c6c8  NtQuerySystemInformation
+r0430_00007ff8d60d2000.bin +0x32e14  EnumDeviceDrivers
+r0436_00007ff8d6208000.bin +0x10ab0  NtQuerySystemInformation
+r0436_00007ff8d6208000.bin +0x284e6  NtQuerySystemInformation
+r0450_00007ff8d67ed000.bin +0x3dc4e  NtQuerySystemInformation
+r0450_00007ff8d67ed000.bin +0x3dc67  NtQuerySystemInformation
+
+== sys_name (4) ==
+r0004_0000000000030000.bin +0x1097c  dxgkrnl.sys
+r0004_0000000000030000.bin +0x14dfc  ntosext.sys
+r0004_0000000000030000.bin +0x14eb4  werkernel.sys
+r0444_00007ff8d62e5000.bin +0x3bd0  ws2ifsl.sys
+
+== driver_object (0) ==
+
+== services_key (0) ==

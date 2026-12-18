@@ -1,0 +1,9 @@
+﻿
+probe3 start
+game mask=0x1000 handle=2796 err=203
+  zero region at 0x0 r=
+game mask=0x1000 regions=1 images=0
+service mask=0x1000 handle=2796 err=203
+  zero region at 0x0 r=
+service mask=0x1000 regions=1 images=0
+probe3 end

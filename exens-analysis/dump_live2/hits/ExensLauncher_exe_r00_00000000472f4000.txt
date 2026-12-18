@@ -1,0 +1,3 @@
+base 0x472f4000  size 32768
+smss.exe
+

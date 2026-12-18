@@ -1,0 +1,191 @@
+#pragma once
+#include <cstdint>
+#include <xmmintrin.h>
+
+// Source: crates\sr-client\src\world\mod.rs
+namespace stalzoner_sdk::sr_client_world_mod {
+
+struct WorldMod {
+    uint8_t pad_00[0x1]; // +0x0
+    uint32_t f_1; // +0x1
+    uint8_t pad_01[0x3]; // +0x5
+    uint64_t f_8; // +0x8
+    uint64_t f_10; // +0x10
+    uint64_t f_18; // +0x18
+    uint64_t f_20; // +0x20
+    uint64_t f_28; // +0x28
+    uint64_t f_30; // +0x30
+    uint64_t f_38; // +0x38
+    uint64_t f_40; // +0x40
+    uint8_t pad_02[0x10]; // +0x48
+    uint64_t f_58; // +0x58
+    uint32_t f_60; // +0x60
+    uint8_t f_64; // +0x64
+    uint8_t f_65; // +0x65
+    uint8_t pad_03[0xa]; // +0x66
+    vec128 f_70; // +0x70
+    uint8_t pad_04[0x8]; // +0x80
+    vec128 f_88; // +0x88
+    uint8_t pad_05[0x8]; // +0x98
+    vec128 f_a0; // +0xa0
+    uint8_t pad_06[0x8]; // +0xb0
+    vec128 f_b8; // +0xb8
+    uint8_t pad_07[0x14]; // +0xc8
+    vec128 f_dc; // +0xdc
+    vec128 f_ec; // +0xec
+    vec128 f_fc; // +0xfc
+    vec128 f_10c; // +0x10c
+    uint32_t f_11c; // +0x11c
+    uint64_t f_120; // +0x120
+    uint64_t f_128; // +0x128
+    vec128 f_130; // +0x130
+    uint64_t f_140; // +0x140
+    uint8_t pad_08[0x8]; // +0x148
+    uint64_t f_150; // +0x150
+    uint64_t f_158; // +0x158
+    uint64_t f_160; // +0x160
+    uint8_t pad_09[0x8]; // +0x168
+    vec128 f_170; // +0x170
+    uint64_t f_180; // +0x180
+    uint64_t f_188; // +0x188
+    uint64_t f_190; // +0x190
+    uint64_t f_198; // +0x198
+    uint64_t f_1a0; // +0x1a0
+    uint64_t f_1a8; // +0x1a8
+    vec128 f_1b0; // +0x1b0
+    vec128 f_1c0; // +0x1c0
+    uint64_t f_1d0; // +0x1d0
+    uint64_t f_1d8; // +0x1d8
+    vec128 f_1e0; // +0x1e0
+    uint8_t pad_10[0x10]; // +0x1f0
+    vec128 f_200; // +0x200
+    uint64_t f_210; // +0x210
+    vec128 f_218; // +0x218
+    uint8_t pad_11[0x11]; // +0x228
+    vec128 f_239; // +0x239
+    vec128 f_249; // +0x249
+    uint8_t pad_12[0x7]; // +0x259
+    uint64_t f_260; // +0x260
+    uint64_t f_268; // +0x268
+    uint8_t pad_13[0x14]; // +0x270
+    vec128 f_284; // +0x284
+    uint8_t pad_14[0x2284]; // +0x294
+    uint64_t f_2518; // +0x2518
+    uint8_t pad_15[0x490]; // +0x2520
+    vec128 f_29b0; // +0x29b0
+    uint8_t pad_16[0x8]; // +0x29c0
+    vec128 f_29c8; // +0x29c8
+    uint8_t pad_17[0x8]; // +0x29d8
+    vec128 f_29e0; // +0x29e0
+    uint8_t pad_18[0x110]; // +0x29f0
+    vec128 f_2b00; // +0x2b00
+    uint8_t pad_19[0x8]; // +0x2b10
+    vec128 f_2b18; // +0x2b18
+    uint8_t pad_20[0x8]; // +0x2b28
+    vec128 f_2b30; // +0x2b30
+    uint8_t pad_21[0x8]; // +0x2b40
+    vec128 f_2b48; // +0x2b48
+    uint8_t pad_22[0x8]; // +0x2b58
+    vec128 f_2b60; // +0x2b60
+    uint8_t pad_23[0x8]; // +0x2b70
+    vec128 f_2b78; // +0x2b78
+    uint8_t pad_24[0x8]; // +0x2b88
+    vec128 f_2b90; // +0x2b90
+    uint8_t pad_25[0x8]; // +0x2ba0
+    vec128 f_2ba8; // +0x2ba8
+    uint8_t pad_26[0x8]; // +0x2bb8
+    vec128 f_2bc0; // +0x2bc0
+    uint8_t pad_27[0x8]; // +0x2bd0
+    vec128 f_2bd8; // +0x2bd8
+    uint8_t pad_28[0x8]; // +0x2be8
+    vec128 f_2bf0; // +0x2bf0
+    uint8_t pad_29[0x8]; // +0x2c00
+    vec128 f_2c08; // +0x2c08
+    uint8_t pad_30[0x8]; // +0x2c18
+    vec128 f_2c20; // +0x2c20
+    uint8_t pad_31[0x10]; // +0x2c30
+    vec128 f_2c40; // +0x2c40
+    uint8_t pad_32[0x8]; // +0x2c50
+    vec128 f_2c58; // +0x2c58
+    uint8_t pad_33[0x8]; // +0x2c68
+    uint64_t f_2c70; // +0x2c70
+    uint8_t pad_34[0xa7]; // +0x2c78
+    vec128 f_2d1f; // +0x2d1f
+    vec128 f_2d2f; // +0x2d2f
+    vec128 f_2d3f; // +0x2d3f
+    vec128 f_2d4f; // +0x2d4f
+    vec128 f_2d5f; // +0x2d5f
+    vec128 f_2d6f; // +0x2d6f
+    uint8_t f_2d7f; // +0x2d7f
+    vec128 f_2d80; // +0x2d80
+    uint8_t pad_35[0x2]; // +0x2d90
+    vec128 f_2d92; // +0x2d92
+    vec128 f_2da2; // +0x2da2
+    uint8_t pad_36[0xa]; // +0x2db2
+    double f_2dbc; // +0x2dbc
+    uint8_t pad_37[0x8]; // +0x2dc4
+    double f_2dcc; // +0x2dcc
+    uint8_t pad_38[0x4]; // +0x2dd4
+    vec128 f_2dd8; // +0x2dd8
+    uint32_t f_2de8; // +0x2de8
+    vec128 f_2dec; // +0x2dec
+    vec128 f_2dfc; // +0x2dfc
+    uint8_t pad_39[0xc]; // +0x2e0c
+    vec128 f_2e18; // +0x2e18
+    uint8_t pad_40[0x1]; // +0x2e28
+    uint32_t f_2e29; // +0x2e29
+    uint8_t f_2e2d; // +0x2e2d
+    uint8_t pad_41[0x1]; // +0x2e2e
+    uint32_t f_2e2f; // +0x2e2f
+    uint8_t f_2e33; // +0x2e33
+    uint8_t pad_42[0x1]; // +0x2e34
+    uint32_t f_2e35; // +0x2e35
+    uint32_t f_2e39; // +0x2e39
+    uint8_t pad_43[0x873]; // +0x2e3d
+    vec128 f_36b0; // +0x36b0
+    uint8_t pad_44[0x28]; // +0x36c0
+    uint64_t f_36e8; // +0x36e8
+    uint8_t pad_45[0x18]; // +0x36f0
+    vec128 f_3708; // +0x3708
+    uint8_t pad_46[0x10]; // +0x3718
+    vec128 f_3728; // +0x3728
+    uint8_t pad_47[0x10]; // +0x3738
+    vec128 f_3748; // +0x3748
+    uint8_t pad_48[0x180]; // +0x3758
+    vec128 f_38d8; // +0x38d8
+    vec128 f_38e8; // +0x38e8
+    uint64_t f_38f8; // +0x38f8
+    uint64_t f_3900; // +0x3900
+    vec128 f_3908; // +0x3908
+    vec128 f_3918; // +0x3918
+    vec128 f_3928; // +0x3928
+    vec128 f_3938; // +0x3938
+    vec128 f_3948; // +0x3948
+    vec128 f_3958; // +0x3958
+    uint64_t f_3968; // +0x3968
+    uint64_t f_3970; // +0x3970
+    vec128 f_3978; // +0x3978
+    vec128 f_3988; // +0x3988
+    uint64_t f_3998; // +0x3998
+    uint64_t f_39a0; // +0x39a0
+    vec128 f_39a8; // +0x39a8
+    vec128 f_39b8; // +0x39b8
+    uint64_t f_39c8; // +0x39c8
+    uint64_t f_39d0; // +0x39d0
+    uint64_t f_39d8; // +0x39d8
+    uint8_t pad_49[0x30]; // +0x39e0
+    vec128 f_3a10; // +0x3a10
+    uint8_t pad_50[0x18]; // +0x3a20
+    vec128 f_3a38; // +0x3a38
+    uint8_t pad_51[0x8]; // +0x3a48
+    vec128 f_3a50; // +0x3a50
+};
+
+// Functions
+constexpr uint32_t fn_a43180 = 0xa43180u; // size=7632 AOB: 41 57 41 56 41 55 41 54 56 57 55 53 B8 C8 14 00 00 E8 ?? ?? ?? ?? 48 29 C4 66 0F 7F BC 24 B0 14
+constexpr uint32_t fn_a44f50 = 0xa44f50u; // size=4513 AOB: 41 57 41 56 41 55 41 54 56 57 55 53 B8 48 2A 00 00 E8 ?? ?? ?? ?? 48 29 C4 44 0F 29 84 24 30 2A
+constexpr uint32_t fn_cd56e0 = 0xcd56e0u; // size=162 AOB: 56 48 83 EC 70 48 89 CE 48 8D 15 ?? ?? ?? ?? 48 8D 4C 24 30 41 B8 38 00 00 00 E8 ?? ?? ?? ?? 48
+constexpr uint32_t fn_cd5790 = 0xcd5790u; // size=162 AOB: 56 48 83 EC 70 48 89 CE 48 8D 15 ?? ?? ?? ?? 48 8D 4C 24 30 41 B8 38 00 00 00 E8 ?? ?? ?? ?? 48
+constexpr uint32_t fn_cd5840 = 0xcd5840u; // size=162 AOB: 56 48 83 EC 70 48 89 CE 48 8D 15 ?? ?? ?? ?? 48 8D 4C 24 30 41 B8 38 00 00 00 E8 ?? ?? ?? ?? 48
+
+} // namespace stalzoner_sdk::sr_client_world_mod

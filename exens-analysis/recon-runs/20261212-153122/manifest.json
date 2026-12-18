@@ -1,0 +1,37 @@
+﻿{
+    "run_stamp":  "20261212-153122",
+    "created_at":  "2026-12-12T15:31:28.8585873+07:00",
+    "appid":  "1818450",
+    "name":  "STALZONE",
+    "buildid":  "27301183",
+    "installdir":  "STALZONE",
+    "install_path":  "D:\\SteamLibrary\\steamapps\\common\\STALZONE",
+    "game":  {
+                 "pid":  11956,
+                 "exe":  null,
+                 "parent_pid":  18068,
+                 "start":  "2026-12-12T15:03:06.3286231+07:00"
+             },
+    "service":  {
+                    "pid":  18156,
+                    "exe":  "C:\\Program Files\\Exens\\ExensService.exe",
+                    "parent_pid":  1044
+                },
+    "steam_pids":  [
+                       14536,
+                       18624,
+                       15724,
+                       10924,
+                       19596,
+                       19052,
+                       21152,
+                       20008
+                   ],
+    "launcher_pids":  [
+                          11212
+                      ],
+    "free_gb_c":  198.8,
+    "signtool":  "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\signtool.exe",
+    "host":  "DESKTOP-5UR8C7N",
+    "arch":  "x64"
+}

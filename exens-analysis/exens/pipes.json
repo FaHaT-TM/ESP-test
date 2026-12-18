@@ -1,0 +1,46 @@
+{
+ "pipe": {
+  "name": "\\Device\\NamedPipe\\exens_service",
+  "handle": "0x390",
+  "name_bytes": 62,
+  "how": "NtQueryObject, ObjectNameInformation (class 1)",
+  "source": "DYNAMIC.md step 9, pipe_name_check.log"
+ },
+ "not_a_pipe": {
+  "offset": "0x278",
+  "what": "C:\\Program Files\\Exens\\logs\\service.log",
+  "source": "DYNAMIC.md step 9"
+ },
+ "handshake": {
+  "public_key_hex": "fe27a4f45a29bec16bd5d198781e066fc350e783b62a0c5b60aa271e3e7e3c1c0",
+  "spki_prefix_hex": "302a300506032b656e032100",
+  "frames": [
+   {
+    "n": 1,
+    "len": 63,
+    "kind": "SPKI Ed25519, 12-byte prefix + 32-byte key"
+   },
+   {
+    "n": 2,
+    "len": 35,
+    "kind": "unknown"
+   },
+   {
+    "n": 3,
+    "len": 107,
+    "kind": "unknown"
+   },
+   {
+    "n": 4,
+    "len": 117,
+    "kind": "unknown"
+   }
+  ],
+  "source": "DYNAMIC.md steps 9 and 14, pipe write hook log"
+ },
+ "unverified": [
+  "plaintext of frames 2-4",
+  "whether 0x38f360 is the only key exchange path (one call seen)",
+  "session key derivation inputs (no salt/info confirmed)"
+ ]
+}

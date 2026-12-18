@@ -1,0 +1,17 @@
+base 0x7ff8ca176000  size 393216
+
+Consider cleaning your cache* directory. (<debugger install directory>\sym)
+Microsoft.Windows.DebuggingTools.DebuggerEngine
+Non-Relocatable overlay
+Please consider cleaning your cache* directory. (<debugger install directory>\sym)
+Please consider cleaning your cache* directory. (<debugger install directory>\sym).
+Please consider copying the file to your cache* directory. (<debugger install directory>\sym)
+Searching for symbols using debugger-provided data.
+The debugger SYMSRV client could not find a UNC store specified
+The debugger SYMSRV client failed accessing an UNC path. This could be
+The debugger SYMSRV client failed accessing an UNC store.
+The debugger failed allocating memory for internal structures.
+The debugger failed reading the PE image header for the module.
+The debugger failed while allocating memory for internal structures.
+Unable to release the symbol server resources (please try later or restart the debugger)
+debugger

@@ -1,0 +1,9 @@
+base 0x7ff8cefa3000  size 491520
+
+CoreUI SessionManager - DisableOverlayMode
+CoreUI SessionManager - EnableOverlayMode (AUMID=%1; backstacksize=%2)
+CoreUI SessionManager - SetOverlayMaximized from %1 to %2
+NSSMSetOverlayMaximized
+Overlay
+RequestShowStandardSystemOverlays
+ViewManager - RequestShowStandardSystemOverlays (viewId=%1)

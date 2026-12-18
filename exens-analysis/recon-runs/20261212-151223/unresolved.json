@@ -1,0 +1,76 @@
+﻿[
+    {
+        "reason":  "game module list unavailable read-only (EAC err=5): EnumProcessModulesEx failed err=5",
+        "pid":  11956,
+        "item":  "game_modules",
+        "stage":  "S3",
+        "at":  "2026-12-12T15:12:33.6198497+07:00"
+    },
+    {
+        "reason":  "baseline.tsv is empty after write.",
+        "stage":  "S4",
+        "at":  "2026-12-12T15:14:02.5318267+07:00"
+    },
+    {
+        "reason":  "System.Object[]",
+        "pid":  18156,
+        "item":  "threads_service",
+        "stage":  "S5",
+        "at":  "2026-12-12T15:14:42.4965183+07:00"
+    },
+    {
+        "reason":  "baseline.tsv already exists: C:\\Users\\1vvv1\\Documents\\.freebuff\\exens-analysis\\recon-runs\\20261212-151223\\handles\\baseline.tsv. S4 is one-time; refusing to overwrite.",
+        "stage":  "S4",
+        "at":  "2026-12-12T15:15:08.7268843+07:00"
+    },
+    {
+        "reason":  "PrintWindow capture failed; popup.txt is still recorded",
+        "item":  "popup_png_missing",
+        "stage":  "S6",
+        "at":  "2026-12-12T15:16:19.1474018+07:00"
+    },
+    {
+        "reason":  "System.Object[]",
+        "pid":  18156,
+        "item":  "threads_service",
+        "stage":  "S5",
+        "at":  "2026-12-12T15:20:47.5343936+07:00"
+    },
+    {
+        "reason":  "System.Object[]",
+        "pid":  11956,
+        "item":  "threads_game",
+        "stage":  "S5",
+        "at":  "2026-12-12T15:20:47.7862982+07:00"
+    },
+    {
+        "reason":  "no exens/anticheat-titled window and no visible titled window on game/service/launcher pids",
+        "item":  "popup_not_found",
+        "stage":  "S6",
+        "at":  "2026-12-12T15:20:49.2831944+07:00"
+    },
+    {
+        "reason":  "no exens/anticheat-titled window and no visible titled window on game/service/launcher pids",
+        "item":  "popup_not_found",
+        "stage":  "S6",
+        "at":  "2026-12-12T15:21:56.9681297+07:00"
+    },
+    {
+        "reason":  "no exens/anticheat-titled window and no visible titled window on game/service/launcher pids",
+        "item":  "popup_not_found",
+        "stage":  "S6",
+        "at":  "2026-12-12T15:22:40.6868622+07:00"
+    },
+    {
+        "reason":  "no exens/anticheat-titled window and no visible titled window on game/service/launcher pids",
+        "item":  "popup_not_found",
+        "stage":  "S6",
+        "at":  "2026-12-12T15:22:57.9270012+07:00"
+    },
+    {
+        "reason":  "no exens/anticheat-titled window and no visible titled window on game/service/launcher pids",
+        "item":  "popup_not_found",
+        "stage":  "S6",
+        "at":  "2026-12-12T15:23:21.1036011+07:00"
+    }
+]

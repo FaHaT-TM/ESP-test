@@ -1,0 +1,26 @@
+﻿
+probe2 start
+--- game pid=11956 ---
+handle ok
+EnumProcessModulesEx ok=False needed=0 err=5 count=0
+tasklist head:
+  
+  Имя образа                     PID Модули                                      
+  ========================= ======== ============================================
+  stalzoner.exe                11956 Н/Д                                         
+--- service pid=18156 ---
+handle ok
+EnumProcessModulesEx ok=True needed=376 err=299 count=47
+  mod0 base=0x7FF6CD4B0000 name=C:\Program Files\Exens\ExensService.exe len=39
+  mod1 base=0x7FF8D66D0000 name=C:\Windows\SYSTEM32\ntdll.dll len=29
+  mod2 base=0x7FF8D6050000 name=C:\Windows\System32\KERNEL32.DLL len=32
+  mod3 base=0x7FF8D3F10000 name=C:\Windows\System32\KERNELBASE.dll len=34
+  mod4 base=0x7FF8D4D20000 name=C:\Windows\System32\ADVAPI32.dll len=32
+tasklist head:
+  
+  Имя образа                     PID Модули                                      
+  ========================= ======== ============================================
+  ExensService.exe             18156 ntdll.dll, KERNEL32.DLL, KERNELBASE.dll,    
+                                     ADVAPI32.dll, msvcrt.dll, sechost.dll,      
+                                     RPCRT4.dll, bcrypt.dll, GDI32.dll,          
+probe2 end

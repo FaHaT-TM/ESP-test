@@ -1,0 +1,70 @@
+pid 10600  base 0x7ff6cd4b0000  module 30519296  C:\Program Files\Exens\ExensService.exe
+image 30519296 bytes, rebuilt PE 30473728 bytes
+saved 302 regions
+baseline scan; start the game now
+[   6s] no new names
+[  14s] no new names
+[  22s] no new names
+[  30s] no new names
+[  37s] no new names
+[  45s] no new names
+[  53s] no new names
+[  61s] no new names
+[  69s] no new names
+[  77s] no new names
+[  84s] no new names
+[  92s] no new names
+[ 100s] no new names
+[ 108s] no new names
+  audiodg.exe comppkgsrv.exe lightshot.exe microsoft.photos.exe nvdisplay.container.exe python.exe smsvchost.exe st.exe stalzoner.exe steamservice.exe steelseriesengine.exe
+  win: Program Files\WindowsApps\Microsoft.XboxGamingOverlay_2.34.28001.0_x64__8wekyb3d8bbwe\GameBar.exe | \Device\HarddiskVolume4\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe
+full dump of ExensService.exe -> C:\Users\1vvv1\Documents\.freebuff\exens-analysis\dump_live3\session
+  discord-nowcast.exe microsoftedgeupdate.exe rtkauduservice64.exe searchindexer.exe steelseriesmoments.exe steelseriesprism.exe taskhostw.exe vgtray.exe
+  win: C:\Program Files (x86)\Steam\gameoverlayui64.exe | Program Files (x86)\Steam\gameoverlayui64.exe | gameoverlayui64.exe
+  bun.exe
+[ 116s] ExensService.exe 0x570000: +11 names; ExensService.exe 0xf00000: +8 names; ExensService.exe 0xf6c000: +1 names
+[ 124s] no new names
+  startmenuexperiencehost.exe voutilityservice.exe
+  win: p\CEF\NVIDIA Overlay.exe
+  ebroker.exe gtray.exe mousocoreworker.exe ramehost.exe roker.exe steam.exe textinputhost.exe unsecapp.exe
+[ 132s] ExensService.exe 0x570000: +2 names; ExensService.exe 0xf00000: +8 names
+[ 139s] no new names
+[ 147s] no new names
+[ 155s] no new names
+[ 163s] no new names
+[ 170s] no new names
+  centtb.exe
+[ 178s] ExensService.exe 0xf00000: +1 names
+[ 186s] no new names
+[ 194s] no new names
+[ 201s] no new names
+[ 209s] no new names
+[ 217s] no new names
+[ 224s] no new names
+[ 232s] no new names
+[ 240s] no new names
+[ 247s] no new names
+[ 255s] no new names
+[ 263s] no new names
+[ 270s] no new names
+[ 278s] no new names
+[ 286s] no new names
+[ 294s] no new names
+[ 302s] no new names
+[ 309s] no new names
+[ 317s] no new names
+[ 325s] no new names
+[ 333s] no new names
+[ 340s] no new names
+[ 348s] no new names
+[ 356s] no new names
+[ 364s] no new names
+[ 372s] no new names
+[ 379s] no new names
+[ 387s] no new names
+[ 395s] no new names
+[ 403s] no new names
+[ 410s] no new names
+[ 418s] no new names
+[ 426s] no new names
+hits 98, driver regions 30, summary C:\Users\1vvv1\Documents\.freebuff\exens-analysis\dump_live3\summary.txt

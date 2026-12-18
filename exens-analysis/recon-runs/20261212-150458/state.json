@@ -1,0 +1,11 @@
+﻿{
+    "stage":  "S2",
+    "status":  "PASS",
+    "at":  "2026-12-12T15:05:04.4910850+07:00",
+    "gate":  {
+                 "S1":  "PASS",
+                 "S2":  "PASS"
+             },
+    "root":  "C:\\Users\\1vvv1\\Documents\\.freebuff\\exens-analysis\\recon-runs\\20261212-150458",
+    "failures":  0
+}

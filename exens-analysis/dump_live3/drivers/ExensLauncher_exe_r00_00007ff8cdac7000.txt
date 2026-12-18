@@ -1,0 +1,2 @@
+base 0x7ff8cdac7000  size 438272
+QAI (CHECKDRIVERUPDATESTATUS)   LoadUMD QAI (UMDRIVERNAME)      Driver update in progress.      OpenAdapter10   Failed to retrieve OpenAdapter10_2      Failed to retrieve OpenAdapter10        D 3 D D r i v e

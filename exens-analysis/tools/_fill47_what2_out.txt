@@ -1,0 +1,73 @@
+
+== 0x3977d0 LEA ==
+
+== 0x4213d0 LEA ==
+  0x421427 lea r8, [rip + 0x27f51a] -> 0x6a0948 'ASN1_item_sign_ex'
+  0x421433 lea rcx, [rip + 0x27f4d6] -> 0x6a0910 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\asn1\\a_sign.c'
+
+== 0x48e6eb LEA ==
+  0x48e705 lea r8, [rip + 0x231244] -> 0x6bf950 'PKCS7_SIGNER_INFO_sign'
+  0x48e711 lea rcx, [rip + 0x231190] -> 0x6bf8a8 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\pkcs7\\pk7_doit.c'
+  0x48e73a lea rdx, [rip + 0x231167] -> 0x6bf8a8 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\pkcs7\\pk7_doit.c'
+
+== 0x5a3d80 LEA ==
+
+== 0x3feb70 LEA ==
+  0x3feb9a lea rdx, [rsp + 0x38] -> 0x3864402c None
+  0x3feba5 lea rcx, [rsp + 0x30] -> 0x30643837 None
+  0x3febed lea r8, [rip + 0x29d4a4] -> 0x69c098 'ecd_item_verify'
+  0x3febf9 lea rcx, [rip + 0x29d370] -> 0x69bf70 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\ec\\ecx_meth.c'
+
+== 0x3a4200 LEA ==
+  0x3a420d lea rbp, [rsp - 7] -> 0x-6a15161 None
+  0x3a438a lea r8, [rip + 0x2cdef7] -> 0x672288 'do_sigver_init'
+  0x3a4396 lea rcx, [rip + 0x2cdeab] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a43e9 lea r8, [rip + 0x2cde98] -> 0x672288 'do_sigver_init'
+  0x3a43f5 lea rcx, [rip + 0x2cde4c] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a443a lea r8, [rip + 0x2cde47] -> 0x672288 'do_sigver_init'
+  0x3a4446 lea rcx, [rip + 0x2cddfb] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a4538 lea r8, [rip + 0x2cdd49] -> 0x672288 'do_sigver_init'
+  0x3a4544 lea rcx, [rip + 0x2cdcfd] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a45d4 lea r8, [rbp - 0x69] -> 0x-68802cdc None
+  0x3a4625 lea r8, [rip + 0x2cdc5c] -> 0x672288 'do_sigver_init'
+  0x3a4631 lea rcx, [rip + 0x2cdc10] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a46a0 lea r8, [rip + 0x2cdbe1] -> 0x672288 'do_sigver_init'
+  0x3a46ac lea rcx, [rip + 0x2cdb95] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a46ec lea rdx, [rip + 0x2cdb8d] -> 0x672280 'UNDEF'
+  0x3a473c lea rdx, [rip + 0x2cdb3d] -> 0x672280 'UNDEF'
+  0x3a4776 lea r8, [rbp - 0x61] -> 0x-60802b3a None
+  0x3a478d lea rdx, [rip + 0x2cdaec] -> 0x672280 'UNDEF'
+  0x3a4794 lea rcx, [rbp - 0x61] -> 0x-60782b20 None
+  0x3a47a9 lea r15, [rbp - 0x61] -> 0x-60482b07 None
+  0x3a47ed lea rsi, [rip + 0x2c285a] -> 0x66704e None
+  0x3a481b lea r8, [rip + 0x2cda66] -> 0x672288 'do_sigver_init'
+  0x3a4827 lea rcx, [rip + 0x2cda1a] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a4833 lea r8, [rip + 0x2cda5e] -> 0x672298 '%s digest_verify_init:%s'
+  0x3a4862 lea r8, [rip + 0x2cda1f] -> 0x672288 'do_sigver_init'
+  0x3a486e lea rcx, [rip + 0x2cd9d3] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a48a5 lea r8, [rip + 0x2cd9dc] -> 0x672288 'do_sigver_init'
+  0x3a48b1 lea rcx, [rip + 0x2cd990] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a48bd lea r8, [rip + 0x2cd9f4] -> 0x6722b8 '%s digest_sign_init:%s'
+  0x3a48fe lea r8, [rip + 0x2cd983] -> 0x672288 'do_sigver_init'
+  0x3a490a lea rcx, [rip + 0x2cd937] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a492d lea r8, [rip + 0x2cd954] -> 0x672288 'do_sigver_init'
+  0x3a4939 lea rcx, [rip + 0x2cd908] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a494a lea rax, [rip + 0x2cd947] -> 0x672298 '%s digest_verify_init:%s'
+  0x3a4951 lea r8, [rip + 0x2cd960] -> 0x6722b8 '%s digest_sign_init:%s'
+  0x3a499d lea rdx, [rbp - 0x71] -> 0x-70702917 None
+  0x3a49c7 lea r8, [rip + 0x2cd8ba] -> 0x672288 'do_sigver_init'
+  0x3a49d3 lea rcx, [rip + 0x2cd86e] -> 0x672248 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\m_sigver.c'
+  0x3a4a2a lea rax, [rip - 0x881] -> 0x3a41b0 '¸('
+  0x3a4a6c lea rax, [rip - 0x8c3] -> 0x3a41b0 '¸('
+
+== wrapper caller bodies LEA strings (first 3 each) ==
+0x3977d0: (none)
+0x48e774: (none)
+0x5a3de4: (none)
+0x420f60: 'ASN1_item_sign_ex'@0x420fc7; 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\asn1\\a_sign.c'@0x420fd3
+0x4213d0: 'ASN1_item_sign_ex'@0x421427; 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\asn1\\a_sign.c'@0x421433
+0x3feb70: 'ecd_item_verify'@0x3febed; 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\ec\\ecx_meth.c'@0x3febf9
+0x5d3853: 'SHA2-256'@0x5d386c; 'SCT_CTX_verify'@0x5d38c5; 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\ct\\ct_vfy.c'@0x5d38d1
+0x3a24a0: 'evp_md_init_internal'@0x3a2529; 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\digest.c'@0x3a2535
+0x421fad: 'ASN1_item_verify_ctx'@0x42200b; 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\asn1\\a_verify.c'@0x422017; 'ASN1_item_verify_ctx'@0x42204d
+0x478b20: 'ossl_rsa_pss_to_ctx'@0x478b7a; 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\rsa\\rsa_ameth.c'@0x478b86; 'rsa_pss_verify_param'@0x478bed

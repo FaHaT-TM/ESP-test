@@ -1,0 +1,112 @@
+# imports.txt — EXENS service API surface
+# Section 1: on-disk import table (VMProtect stub).
+# file: C:\Program Files\Exens\ExensService.exe
+# entries: 15 in 15 DLLs
+
+KERNEL32.dll	AcquireSRWLockExclusive
+ntdll.dll	LdrLockLoaderLock
+ADVAPI32.dll	BuildTrusteeWithSidW
+WTSAPI32.dll	WTSQueryUserToken
+USERENV.dll	CreateEnvironmentBlock
+VERSION.dll	GetFileVersionInfoSizeW
+WINHTTP.dll	WinHttpCloseHandle
+dbghelp.dll	StackWalk64
+GDI32.dll	BitBlt
+USER32.dll	GetDC
+WS2_32.dll	WSACleanup
+IPHLPAPI.DLL	GetIpNetTable
+dwmapi.dll	DwmIsCompositionEnabled
+WINTRUST.dll	CryptCATAdminAcquireContext
+CRYPT32.dll	CertCloseStore
+
+# Section 2: API names found in the memory image (dump_live5/image.bin).
+# A hit is a byte match in the 30 519 296-byte image; it shows the name is
+# present, not that the code calls it.
+
+[process/thread]
+CreateToolhelp32Snapshot	1
+Process32FirstW	0
+Process32NextW	0
+OpenProcess	0
+ReadProcessMemory	0
+EnumProcesses	0
+NtQuerySystemInformation	0
+QueryFullProcessImageNameW	0
+GetProcessImageFileNameW	0
+CreateProcessW	0
+TerminateProcess	0
+
+[handles]
+NtQueryObject	0
+DuplicateHandle	0
+GetHandleInformation	0
+NtQueryInformationProcess	0
+CloseHandle	1
+
+[files/pipe]
+CreateFileW	0
+ReadFile	0
+WriteFile	0
+PeekNamedPipe	0
+GetFinalPathNameByHandleW	0
+DeviceIoControl	0
+CreateNamedPipeW	0
+TransactNamedPipe	0
+GetFileInformationByHandleEx	0
+
+[registry]
+RegOpenKeyExW	1
+RegQueryValueExW	0
+RegEnumKeyExW	1
+RegCloseKey	0
+
+[window/desktop]
+EnumWindows	0
+GetWindowThreadProcessId	0
+GetClassNameW	0
+GetWindowTextW	0
+GetForegroundWindow	0
+EnumDesktopWindows	0
+OpenInputDesktop	0
+GetThreadDesktop	0
+
+[driver/module]
+EnumDeviceDrivers	0
+GetDeviceDriverFileNameW	0
+EnumProcessModulesEx	0
+GetModuleFileNameExW	0
+
+[network]
+GetExtendedTcpTable	0
+GetExtendedUdpTable	0
+GetIpNetTable	1
+WinHttpOpen	2
+WinHttpConnect	1
+WinHttpSendRequest	1
+WinHttpReceiveResponse	0
+WSASocketW	0
+WSAConnect	0
+send	20
+recv	4
+
+[crypto/trust]
+BCryptOpenAlgorithmProvider	0
+BCryptGenerateKeyPair	0
+NCryptOpenStorageProvider	0
+CryptAcquireContextW	0
+CertGetCertificateChain	0
+WinVerifyTrust	0
+CryptCATAdminAcquireContext	1
+EVP_PKEY_derive	4
+X25519	10
+Ed25519	5
+
+[anti-debug]
+IsDebuggerPresent	0
+CheckRemoteDebuggerPresent	0
+NtSetInformationThread	0
+OutputDebugStringW	0
+NtQueryInformationThread	0
+DebugActiveProcess	0
+
+# name hits total: 53

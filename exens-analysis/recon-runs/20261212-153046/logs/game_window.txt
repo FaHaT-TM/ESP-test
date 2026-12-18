@@ -1,0 +1,1 @@
+﻿game pid=11956 window=1706258 title=STALZONE ws_delta_mb=0

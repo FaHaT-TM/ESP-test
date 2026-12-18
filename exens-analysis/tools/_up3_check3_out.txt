@@ -1,0 +1,156 @@
+== E8 callers of neighbour entries ==
+ 0x3977b6: 0 []
+ 0x397772: 0 []
+ 0x397720: 0 []
+ 0x421250: 0 []
+ 0x4211f2: 0 []
+ 0x42111d: 0 []
+ 0x48e690: 1 ['0x48fa25']
+    site 0x48fa25 body=(4782216, 4783259, 8032520)
+ 0x48e630: 3 ['0x49069d', '0x4909fc', '0x490a4c']
+    site 0x49069d body=(4785776, 4785862, 8032660)
+    site 0x4909fc body=(4786624, 4786937, 8032756)
+    site 0x490a4c body=(4786624, 4786937, 8032756)
+ 0x5a3d60: 0 []
+ 0x5a3bd0: 0 []
+ 0x3fea60: 0 []
+ 0x3fe9c0: 0 []
+
+== predecessors ending: check last insn of 0x3977b6 / 0x421250 ==
+ 0x3977b6 last3: ['0x3977c7 pop rdi', '0x3977c8 pop rsi', '0x3977c9 ret ']
+ 0x421250 last3: ['0x4213b5 mov rdi, qword ptr [rsp + 0x20]', '0x4213ba mov dword ptr [rsp + 0x58], 0', '0x4213c2 jmp 0x4211ed']
+ 0x48e690 last3: ['0x48e6e3 mov r15, rax', '0x48e6e6 test rax, rax', '0x48e6e9 je 0x48e75b']
+ 0x5a3d60 last3: ['0x5a3d71 mov r8d, 1', '0x5a3d77 add rsp, 0x28', '0x5a3d7b jmp 0x49fcf0']
+
+== indirect FF sites targeting table area 0x69b900-0x69bc00 ==
+ indirect-to-table count 0
+
+== LEA to 0x69b000-0x69c000 ==
+  0x3fbce2 lea -> 0x69b190 body=(4177104, 4177213, 7978216)
+  0x3fbd5f lea -> 0x69b190 body=(4177216, 4177306, 7978224)
+  0x3fbd80 lea -> 0x69b190 body=(4177216, 4177306, 7978224)
+  0x3fbdbe lea -> 0x69b190 body=(4177312, 4177600, 7978232)
+  0x3fbe6e lea -> 0x69b190 body=(4177312, 4177600, 7978232)
+  0x3fc05b lea -> 0x69b190 body=(4177600, 4178172, 7978248)
+  0x3fc121 lea -> 0x69b1c8 body=(4178176, 4178642, 7978264)
+  0x3fc155 lea -> 0x69b1e0 body=(4178176, 4178642, 7978264)
+  0x3fc194 lea -> 0x69b1f0 body=(4178176, 4178642, 7978264)
+  0x3fc1bf lea -> 0x69b200 body=(4178176, 4178642, 7978264)
+  0x3fc1cb lea -> 0x69b190 body=(4178176, 4178642, 7978264)
+  0x3fc1fe lea -> 0x69b218 body=(4178176, 4178642, 7978264)
+  0x3fc232 lea -> 0x69b230 body=(4178176, 4178642, 7978264)
+  0x3fc266 lea -> 0x69b250 body=(4178176, 4178642, 7978264)
+  0x3fc29a lea -> 0x69b264 body=(4178176, 4178642, 7978264)
+  0x3fc525 lea -> 0x69b270 body=(4179184, 4179383, 7978376)
+  0x3fc531 lea -> 0x69b190 body=(4179184, 4179383, 7978376)
+  0x3fc6fb lea -> 0x69b190 body=(4179677, 4179861, 7978468)
+  0x3fc775 lea -> 0x69b190 body=(4179677, 4179861, 7978468)
+  0x3fc7a1 lea -> 0x69b280 body=(4179868, 4179932, 7978524)
+  0x3fc7ad lea -> 0x69b190 body=(4179868, 4179932, 7978524)
+  0x3fc7e1 lea -> 0x69b280 body=(4179932, 4179991, 7978544)
+  0x3fc7ed lea -> 0x69b190 body=(4179932, 4179991, 7978544)
+  0x3fc830 lea -> 0x69b090 body=None
+  0x3fc852 lea -> 0x69b390 body=(4180032, 4180137, 7978560)
+  0x3fc8c9 lea -> 0x69b390 body=(4180144, 4180304, 7978568)
+  0x3fc964 lea -> 0x69b390 body=(4180304, 4180346, 7978580)
+  0x3fcbdc lea -> 0x69b3c8 body=(4180688, 4181396, 7978636)
+  0x3fcbe8 lea -> 0x69b390 body=(4180688, 4181396, 7978636)
+  0x3fcc43 lea -> 0x69b3c8 body=(4180688, 4181396, 7978636)
+  0x3fcc4f lea -> 0x69b390 body=(4180688, 4181396, 7978636)
+  0x3fccda lea -> 0x69b3c8 body=(4180688, 4181396, 7978636)
+  0x3fcce6 lea -> 0x69b390 body=(4180688, 4181396, 7978636)
+  0x3fcdc1 lea -> 0x69b3d8 body=(4181408, 4181689, 7978648)
+  0x3fcdf5 lea -> 0x69b3f0 body=(4181408, 4181689, 7978648)
+  0x3fce29 lea -> 0x69b408 body=(4181408, 4181689, 7978648)
+  0x3fce4e lea -> 0x69b418 body=(4181408, 4181689, 7978648)
+  0x3fce5a lea -> 0x69b390 body=(4181408, 4181689, 7978648)
+  0x3fcff8 lea -> 0x69b430 body=(4181968, 4182134, 7978724)
+  0x3fd004 lea -> 0x69b390 body=(4181968, 4182134, 7978724)
+  0x3fd080 lea -> 0x69b290 body=None
+  0x3fd0a2 lea -> 0x69b540 body=(4182160, 4182236, 7978736)
+  0x3fd0fe lea -> 0x69b540 body=(4182240, 4182495, 7978744)
+  0x3fd18d lea -> 0x69b540 body=(4182240, 4182495, 7978744)
+  0x3fd217 lea -> 0x69b540 body=(4182496, 4182612, 7978760)
+  0x3fd22f lea -> 0x69b540 body=(4182496, 4182612, 7978760)
+  0x3fd2bf lea -> 0x69b578 body=(4182624, 4182862, 7978772)
+  0x3fd2cb lea -> 0x69b540 body=(4182624, 4182862, 7978772)
+  0x3fd45c lea -> 0x69b540 body=(4183093, 4183291, 7978932)
+  0x3fd4da lea -> 0x69b540 body=(4183093, 4183291, 7978932)
+  0x3fd640 lea -> 0x69b598 body=(4183328, 4184444, 7978968)
+  0x3fd64c lea -> 0x69b540 body=(4183328, 4184444, 7978968)
+  0x3fd6a4 lea -> 0x69b598 body=(4183328, 4184444, 7978968)
+  0x3fd6b0 lea -> 0x69b540 body=(4183328, 4184444, 7978968)
+  0x3fd71c lea -> 0x69b598 body=(4183328, 4184444, 7978968)
+  0x3fd728 lea -> 0x69b540 body=(4183328, 4184444, 7978968)
+  0x3fd7c9 lea -> 0x69b598 body=(4183328, 4184444, 7978968)
+  0x3fd7d5 lea -> 0x69b540 body=(4183328, 4184444, 7978968)
+  0x3fd8d0 lea -> 0x69b540 body=(4183328, 4184444, 7978968)
+  0x3fd9a1 lea -> 0x69b5a8 body=(4184448, 4184936, 7978988)
+  0x3fd9dd lea -> 0x69b5c0 body=(4184448, 4184936, 7978988)
+  0x3fd9e9 lea -> 0x69b540 body=(4184448, 4184936, 7978988)
+  0x3fda32 lea -> 0x69b5d8 body=(4184448, 4184936, 7978988)
+  0x3fda45 lea -> 0x69b5e8 body=(4184448, 4184936, 7978988)
+  0x3fda71 lea -> 0x69b5f8 body=(4184448, 4184936, 7978988)
+  0x3fdaa4 lea -> 0x69b608 body=(4184448, 4184936, 7978988)
+  0x3fdac9 lea -> 0x69b5c0 body=(4184448, 4184936, 7978988)
+  0x3fdad5 lea -> 0x69b540 body=(4184448, 4184936, 7978988)
+  0x3fdb1f lea -> 0x69b618 body=(4184448, 4184936, 7978988)
+  0x3fdb98 lea -> 0x69b630 body=(4184944, 4185039, 7979004)
+  0x3fdba4 lea -> 0x69b540 body=(4184944, 4185039, 7979004)
+  0x3fdc7a lea -> 0x69b648 body=(4185152, 4185270, 7979056)
+  0x3fdc86 lea -> 0x69b540 body=(4185152, 4185270, 7979056)
+  0x3fdd30 lea -> 0x69b440 body=None
+  0x3fdda2 lea -> 0x69b588 body=(4185483, 4185630, 7978840)
+  0x3fddae lea -> 0x69b540 body=(4185483, 4185630, 7978840)
+  0x3fde69 lea -> 0x69b588 body=(4185700, 4185751, 7978896)
+  0x3fde75 lea -> 0x69b540 body=(4185700, 4185751, 7978896)
+  0x3fdec7 lea -> 0x69bf60 body=(4185760, 4186121, 7979112)
+  0x3fded3 lea -> 0x69bf70 body=(4185760, 4186121, 7979112)
+  0x3fdf40 lea -> 0x69bf70 body=(4185760, 4186121, 7979112)
+  0x3fdfad lea -> 0x69bf70 body=(4185760, 4186121, 7979112)
+  0x3fdfc1 lea -> 0x69bf60 body=(4185760, 4186121, 7979112)
+  0x3fdfcd lea -> 0x69bf70 body=(4185760, 4186121, 7979112)
+  0x3fe23d lea -> 0x69bfa8 body=(4186596, 4186737, 7979224)
+  0x3fe249 lea -> 0x69bf70 body=(4186596, 4186737, 7979224)
+  0x3fe2cb lea -> 0x69bf70 body=(4186764, 4186880, 7979260)
+  0x3fe2e5 lea -> 0x69bfa8 body=(4186764, 4186880, 7979260)
+  0x3fe305 lea -> 0x69bfa8 body=(4186880, 4186934, 7979280)
+  0x3fe311 lea -> 0x69bf70 body=(4186880, 4186934, 7979280)
+  0x3fe4c6 lea -> 0x69bf70 body=(4187200, 4187527, 7979348)
+  0x3feadd lea -> 0x69bf70 body=(4188768, 4189007, 7979520)
+  0x3febf9 lea -> 0x69bf70 body=(4189040, 4189233, 7979540)
+  0x3fee3d lea -> 0x69bf70 body=(4189632, 4189871, 7979600)
+  0x3ff078 lea -> 0x69bf70 body=(4190256, 4190558, 7979744)
+  0x3ff0c8 lea -> 0x69bf70 body=(4190256, 4190558, 7979744)
+  0x3ff1ab lea -> 0x69bf70 body=(4190560, 4190865, 7979760)
+  0x3ff1fb lea -> 0x69bf70 body=(4190560, 4190865, 7979760)
+  0x3ff2eb lea -> 0x69bf70 body=(4190880, 4191089, 7979776)
+  0x3ff3cb lea -> 0x69bf70 body=(4191104, 4191306, 7979792)
+  0x3ff497 lea -> 0x69bf70 body=(4191312, 4191432, 7979808)
+  0x3ff4d0 lea -> 0x69bb60 body=None
+  0x3ff4e0 lea -> 0x69bc60 body=None
+  0x3ff4f0 lea -> 0x69bd60 body=None
+  0x3ff500 lea -> 0x69be60 body=None
+  0x3ff584 lea -> 0x69bfd8 body=(4191504, 4191959, 7979304)
+  0x3ff5a1 lea -> 0x69bff0 body=(4191504, 4191959, 7979304)
+  0x3ff618 lea -> 0x69bfb8 body=(4191504, 4191959, 7979304)
+  0x3ff796 lea -> 0x69bf70 body=(4191968, 4192260, 7979472)
+  0x3ff884 lea -> 0x69bf70 body=(4192327, 4192436, 7979644)
+  0x3ff8e9 lea -> 0x69bf70 body=(4192472, 4192511, 7979684)
+  0x3ff910 lea -> 0x69bf70 body=(4192511, 4192571, 7979704)
+  0x4094ef lea -> 0x69b5f8 body=(4232336, 4232628, 7983084)
+  0x4094f8 lea -> 0x69b5e8 body=(4232336, 4232628, 7983084)
+  0x40952a lea -> 0x69b5e8 body=(4232336, 4232628, 7983084)
+  0x409542 lea -> 0x69b5f8 body=(4232336, 4232628, 7983084)
+  0x480162 lea -> 0x69bff0 body=(4718640, 4719260, 8027960)
+ lea-table-area count 117
+
+== LEA strings in neighbour bodies ==
+ 0x3977b6: (none)
+ 0x397772: (none)
+ 0x421250: ['ASN1_sign', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\asn1\\a_sign.c', 'ASN1_sign', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\asn1\\a_sign.c']
+ 0x48e690: (none)
+ 0x5a3d60: (none)
+ 0x5a3bd0: ['OCSP_basic_add1_status', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\ocsp\\ocsp_srv.c']
+ 0x3fea60: ['pub', 'priv', 'ecx_generic_import_from', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\ec\\ecx_meth.c']
+ 0x397870: ['encoded-pub-key', 'EVP_PKEY_set_params', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\p_lib.c']

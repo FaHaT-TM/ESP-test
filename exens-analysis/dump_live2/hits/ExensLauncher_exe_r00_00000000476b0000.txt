@@ -1,0 +1,3 @@
+base 0x476b0000  size 45056
+dwm.exe
+

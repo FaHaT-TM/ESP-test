@@ -1,0 +1,3 @@
+base 0x2a30000  size 1044480
+freebuff.exe
+SteamNoOverlayUIDrawing=1

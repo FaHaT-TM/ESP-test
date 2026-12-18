@@ -1,0 +1,12 @@
+base 0xf00000  size 430080
+discord-nowcast.exe
+microsoftedgeupdate.exe
+rtkauduservice64.exe
+searchindexer.exe
+steelseriesmoments.exe
+steelseriesprism.exe
+taskhostw.exe
+vgtray.exe
+C:\Program Files (x86)\Steam\gameoverlayui64.exe
+Program Files (x86)\Steam\gameoverlayui64.exe
+gameoverlayui64.exe

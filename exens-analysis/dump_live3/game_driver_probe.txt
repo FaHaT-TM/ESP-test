@@ -1,0 +1,7 @@
+stalzoner.exe pid 21092, regions read 0, read failed 4159, bytes 0
+ReadProcessMemory failed on every region, last error 5
+\driver\                   0
+packetbclistdrivers        0
+enumdevicedrivers          0
+getdevicedriverbasename    0
+currentcontrolset\services 0

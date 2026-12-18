@@ -1,0 +1,42 @@
+
+===== 0x3977d0 body=0x3977d0-0x397867 (151 b) =====
+ qword VA hits=0 []
+ dword RVA hits=1 ['0x1ce1c2c']
+ LEA->entry=0 []  MOVload->entry=0 []
+ E8=0 E9=0
+
+===== 0x5a3d80 body=0x5a3d80-0x5a3dd5 (85 b) =====
+ qword VA hits=0 []
+ dword RVA hits=4 ['0x7c3088', '0x7c30bc', '0x1d06d40', '0x1d06d48']
+ LEA->entry=0 []  MOVload->entry=0 []
+ E8=0 E9=0
+
+===== neighbourhood 0x3977d0 (idx 10513) =====
+ rec 0x397590-0x39761e (142 b) E8callers=0 [] strings=[]
+ rec 0x397620-0x3976b1 (145 b) E8callers=0 [] strings=[]
+ rec 0x3976c0-0x39771e (94 b) E8callers=2 ['0x3a49a1', '0x4300b6'] strings=[]
+ rec 0x397720-0x397772 (82 b) E8callers=0 [] strings=[]
+ rec 0x397772-0x3977b6 (68 b) E8callers=0 [] strings=[]
+ rec 0x3977b6-0x3977ca (20 b) E8callers=0 [] strings=[]
+ rec 0x3977d0-0x397867 (151 b) E8callers=0 [] strings=[]
+ rec 0x397870-0x397997 (295 b) E8callers=1 ['0x5536a7'] strings=['encoded-pub-key', 'EVP_PKEY_set_params', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\p_lib.c']
+ rec 0x3979a0-0x397a97 (247 b) E8callers=0 [] strings=['encoded-pub-key', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\p_lib.c', 'encoded-pub-key']
+ rec 0x397aa0-0x397ada (58 b) E8callers=0 [] strings=[]
+ rec 0x397ae0-0x397b18 (56 b) E8callers=0 [] strings=[]
+ rec 0x397b20-0x397b56 (54 b) E8callers=0 [] strings=[]
+ rec 0x397b60-0x397b98 (56 b) E8callers=0 [] strings=[]
+
+===== neighbourhood 0x5a3d80 (idx 23166) =====
+ rec 0x5a3860-0x5a3a55 (501 b) E8callers=1 ['0x4c8bc2'] strings=['OCSP_check_validity', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\ocsp\\ocsp_cl.c', 'OCSP_check_validity']
+ rec 0x5a3a70-0x5a3a8a (26 b) E8callers=0 [] strings=[]
+ rec 0x5a3a90-0x5a3aaa (26 b) E8callers=0 [] strings=[]
+ rec 0x5a3b20-0x5a3bc5 (165 b) E8callers=0 [] strings=[]
+ rec 0x5a3bd0-0x5a3d55 (389 b) E8callers=0 [] strings=['OCSP_basic_add1_status', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\ocsp\\ocsp_srv.c']
+ rec 0x5a3d60-0x5a3d80 (32 b) E8callers=0 [] strings=[]
+ rec 0x5a3d80-0x5a3dd5 (85 b) E8callers=0 [] strings=[]
+ rec 0x5a3dd5-0x5a3de4 (15 b) E8callers=0 [] strings=[]
+ rec 0x5a3de4-0x5a3e24 (64 b) E8callers=0 [] strings=[]
+ rec 0x5a3e24-0x5a3e5d (57 b) E8callers=0 [] strings=[]
+ rec 0x5a3e5d-0x5a3e79 (28 b) E8callers=0 [] strings=[]
+ rec 0x5a3e80-0x5a40bc (572 b) E8callers=1 ['0x5a3e47'] strings=['SHA1', 'OCSP_basic_sign_ctx', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\ocsp\\ocsp_srv.c']
+ rec 0x5a40c0-0x5a4101 (65 b) E8callers=0 [] strings=[]

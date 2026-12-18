@@ -1,0 +1,5 @@
+base 0x7ff8d586b000  size 233472
+drvinst.exe
+runonce.exe
+wowreg32.exe
+

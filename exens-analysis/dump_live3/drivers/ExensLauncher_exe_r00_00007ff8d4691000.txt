@@ -1,0 +1,2 @@
+base 0x7ff8d4691000  size 98304
+nction   CallbackFreeFunction    1.3.6.1.4.1.311.10.4.1  MSTESTROOT      System\CurrentControlSet\Services\WinTrust\TrustProviders       $ActionIDs  $DLL        WinTrustProviderClientInitialize        \ S t r i n g F i l e I n f o \ 0 4 0 9

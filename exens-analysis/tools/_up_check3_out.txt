@@ -1,0 +1,209 @@
+target 0x3a4584 as pdata begin: []
+target 0x4066d0 as pdata begin: [('0x79cbf4', '0x40674e', '0x79cbcc'), ('0x79cc04', '0x40674e', '0x79cbcc'), ('0x1ce9bac', '0x40674e', '0x79cbcc')]
+target 0x544fd0 as pdata begin: [('0x1cff4dc', '0x545034', '0x7b9cc4')]
+target 0x404b5c as pdata begin: []
+target 0x404b8c as pdata begin: []
+target 0x404bba as pdata begin: []
+target 0x404eca as pdata begin: []
+target 0x4051dc as pdata begin: []
+target 0x40520c as pdata begin: []
+target 0x40523a as pdata begin: []
+target 0x40543a as pdata begin: []
+target 0x40573c as pdata begin: []
+target 0x40576c as pdata begin: []
+target 0x40579a as pdata begin: []
+
+map.json keys: ['pid', 'path', 'base', 'size_image', 'regions']
+{'pid': 5740, 'path': 'C:\\Program Files\\Exens\\ExensService.exe', 'base': 140697982926848, 'size_image': 30519296, 'regions': [{'file': 'regions/r0001_0000000000010000.bin', 'base': 65536, 'size': 65536}, {'file': 'regions/r0002_0000000000020000.bin', 'base': 131072, 'size': 8192}, {'file': 'regions/r0004_0000000000030000.bin', 'base': 196608, 'size': 118784}, {'file': 'regions/r0008_000000000014c000.bin', 'base': 1359872, 'size': 16384}, {'file': 'regions/r0009_0000000000150000.bin', 'base': 1376256, 'size': 16384}, {'file': 'regions/r0011_0000000000160000.bin', 'base': 1441792, 'size': 4096}, {'file': 'regions/r0013_0000000000170000.bin', 'base': 1507328, 'size': 8192}, {'file': 'regions/r0015_0000000000180000.bin', 'base': 1572864, 'size': 8192}, {'file': 'regions/r0017_0000000000190000.bin', 'base': 1638400, 'size': 4096}, {'file': 'regions/r0019_00000000001a0000.bin', 'base': 1703936, 'size': 16384}, {'file': 'regions/r0022_00000000001b0000.bin', 'base': 1769472, 'size': 61440}, {'file': 'regions/r0024_00000000001c0000.bin', 'base': 1835008, 'size': 69632}, {'file': 'regions/r0026_00000000001e0000.bin', 'base': 1966080, 'size': 4096}, {'file': 'regions/r0028_00000000001f0000.bin', 'base': 2031616, 'size': 12288}, {'file': 'regions/r0031_00000000002dc000.bin', 'base': 2998272, 'size': 49152}, {'file': 'regions/r0033_00000000002f0000.bin', 'base': 3080192, 'size': 16384}, {'file': 'regions/r0035_00000000003da000.bin', 'base': 4038656, 'size': 12288}, {'file': 'regions/r0037_00000000003e7000.bin', 'base': 4091904, 'size': 73728}, {'file': 'regions/r0039_0000000000400000.bin', 'base': 4194304, 'size': 4096}, {'file': 'regions/r0041_0000000000410000.bin', 'base': 4259840, 'size': 1044480}, {'file': 'regions/r0043_0000000000510000.bin', 'base': 5308416, 'size': 823296}, {'file': 'regions/r0045_00000000005e0000.bin', 'base': 6160384, 'size': 4096}, {'file': 'regions/r0046_00000000005e1000.bin', 'base': 6164480, 'size': 131072}, {'file': 'regions/r0047_00000000006010
+
+--- E8/E9 rel32 to jmp stubs and to candidate entries ---
+op 0xe8:
+op 0xe9:
+
+--- all E8 calls near 0x404b00..0x405800 region targeting 0x4066d0 stubs done above; disasm stub context ---
+
+-- from 0x404b34 --
+ 0x404b34:	pop rbx                      5b
+ 0x404b35:	ret                          c3
+ 0x404b36:	int3                         cc
+ 0x404b37:	int3                         cc
+ 0x404b38:	int3                         cc
+ 0x404b39:	int3                         cc
+ 0x404b3a:	int3                         cc
+ 0x404b3b:	int3                         cc
+ 0x404b3c:	int3                         cc
+ 0x404b3d:	int3                         cc
+ 0x404b3e:	int3                         cc
+ 0x404b3f:	int3                         cc
+ 0x404b40:	mov eax, 0x28                b8 28 00 00 00
+ 0x404b45:	call 0x3c94b0                e8 66 49 fc ff
+ 0x404b4a:	sub rsp, rax                 48 2b e0
+ 0x404b4d:	xor r9d, r9d                 45 33 c9
+ 0x404b50:	xor edx, edx                 33 d2
+ 0x404b52:	mov r8d, 0x10                41 b8 10 00 00 00
+ 0x404b58:	add rsp, 0x28                48 83 c4 28
+ 0x404b5c:	jmp 0x4066d0                 e9 6f 1b 00 00
+ 0x404b61:	int3                         cc
+ 0x404b62:	int3                         cc
+ 0x404b63:	int3                         cc
+ 0x404b64:	int3                         cc
+ 0x404b65:	int3                         cc
+ 0x404b66:	int3                         cc
+ 0x404b67:	int3                         cc
+ 0x404b68:	int3                         cc
+ 0x404b69:	int3                         cc
+
+-- from 0x4051b4 --
+ 0x4051b4:	ret                          c3
+ 0x4051b5:	int3                         cc
+ 0x4051b6:	int3                         cc
+ 0x4051b7:	int3                         cc
+ 0x4051b8:	int3                         cc
+ 0x4051b9:	int3                         cc
+ 0x4051ba:	int3                         cc
+ 0x4051bb:	int3                         cc
+ 0x4051bc:	int3                         cc
+ 0x4051bd:	int3                         cc
+ 0x4051be:	int3                         cc
+ 0x4051bf:	int3                         cc
+ 0x4051c0:	mov eax, 0x28                b8 28 00 00 00
+ 0x4051c5:	call 0x3c94b0                e8 e6 42 fc ff
+ 0x4051ca:	sub rsp, rax                 48 2b e0
+ 0x4051cd:	xor r9d, r9d                 45 33 c9
+ 0x4051d0:	xor edx, edx                 33 d2
+ 0x4051d2:	mov r8d, 0x20                41 b8 20 00 00 00
+ 0x4051d8:	add rsp, 0x28                48 83 c4 28
+ 0x4051dc:	jmp 0x4066d0                 e9 ef 14 00 00
+ 0x4051e1:	int3                         cc
+ 0x4051e2:	int3                         cc
+ 0x4051e3:	int3                         cc
+ 0x4051e4:	int3                         cc
+ 0x4051e5:	int3                         cc
+ 0x4051e6:	int3                         cc
+ 0x4051e7:	int3                         cc
+ 0x4051e8:	int3                         cc
+ 0x4051e9:	int3                         cc
+
+-- from 0x405714 --
+ 0x405714:	add esp, 0x38                83 c4 38
+ 0x405717:	ret                          c3
+ 0x405718:	int3                         cc
+ 0x405719:	int3                         cc
+ 0x40571a:	int3                         cc
+ 0x40571b:	int3                         cc
+ 0x40571c:	int3                         cc
+ 0x40571d:	int3                         cc
+ 0x40571e:	int3                         cc
+ 0x40571f:	int3                         cc
+ 0x405720:	mov eax, 0x28                b8 28 00 00 00
+ 0x405725:	call 0x3c94b0                e8 86 3d fc ff
+ 0x40572a:	sub rsp, rax                 48 2b e0
+ 0x40572d:	xor r9d, r9d                 45 33 c9
+ 0x405730:	xor edx, edx                 33 d2
+ 0x405732:	mov r8d, 0x40                41 b8 40 00 00 00
+ 0x405738:	add rsp, 0x28                48 83 c4 28
+ 0x40573c:	jmp 0x4066d0                 e9 8f 0f 00 00
+ 0x405741:	int3                         cc
+ 0x405742:	int3                         cc
+ 0x405743:	int3                         cc
+ 0x405744:	int3                         cc
+ 0x405745:	int3                         cc
+ 0x405746:	int3                         cc
+ 0x405747:	int3                         cc
+ 0x405748:	int3                         cc
+ 0x405749:	int3                         cc
+ 0x40574a:	int3                         cc
+ 0x40574b:	int3                         cc
+
+--- backward scan for entry containing 0x3a44a8: disasm 0x3a4300..0x3a44b0 --
+
+-- from 0x3a4300 --
+ 0x3a4300:	test eax, eax                85 c0
+ 0x3a4302:	je 0x3a4562                  0f 84 5a 02 00 00
+ 0x3a4308:	mov edx, 0x800               ba 00 08 00 00
+ 0x3a430d:	mov rcx, rsi                 48 8b ce
+ 0x3a4310:	call 0x3cdac0                e8 ab 97 02 00
+ 0x3a4315:	mov rdi, qword ptr [rsi + 0x28] 48 8b 7e 28
+ 0x3a4319:	call 0x3d9030                e8 12 4d 03 00
+ 0x3a431e:	mov ebx, 0x80                bb 80 00 00 00
+ 0x3a4323:	mov ecx, 0x100               b9 00 01 00 00
+ 0x3a4328:	cmp qword ptr [rdi + 0x20], r12 4c 39 67 20
+ 0x3a432c:	je 0x3a44f4                  0f 84 c2 01 00 00
+ 0x3a4332:	mov eax, dword ptr [rbp - 0x71] 8b 45 8f
+ 0x3a4335:	test eax, eax                85 c0
+ 0x3a4337:	je 0x3a4367                  74 2e
+ 0x3a4339:	cmp qword ptr [rsp + 0x48], r12 4c 39 64 24 48
+ 0x3a433e:	jne 0x3a435d                 75 1d
+ 0x3a4340:	cmp dword ptr [rsp + 0x30], r12d 44 39 64 24 30
+ 0x3a4345:	mov eax, ebx                 8b c3
+ 0x3a4347:	cmovne eax, ecx              0f 45 c1
+ 0x3a434a:	cmp dword ptr [rdi], eax     39 07
+ 0x3a434c:	jne 0x3a435d                 75 0f
+ 0x3a434e:	mov r14, qword ptr [rdi + 0x28] 4c 8b 77 28
+ 0x3a4352:	test r14, r14                4d 85 f6
+ 0x3a4355:	je 0x3a435d                  74 06
+ 0x3a4357:	cmp qword ptr [rdi + 0x30], r12 4c 39 67 30
+ 0x3a435b:	jne 0x3a4364                 75 07
+ 0x3a435d:	xor eax, eax                 33 c0
+ 0x3a435f:	mov dword ptr [rbp - 0x71], eax 89 45 8f
+ 0x3a4362:	jmp 0x3a4367                 eb 03
+
+--- LEA/MOV rip-relative refs to table area 0x743900..0x744100 ---
+cands: 57
+  instr~0x5419f3 -> 0x743948 bytes 8d054f1f200044
+  instr~0x541a5d -> 0x743900 bytes 8d059d1e2000ba
+  instr~0x541ba5 -> 0x743978 bytes 8d0dcd1d2000e8
+  instr~0x541d8b -> 0x7439b0 bytes 8d051f1c2000ba
+  instr~0x544f0b -> 0x743990 bytes 8d057fea1f00ba
+  instr~0x544ff6 -> 0x744070 bytes 8d1574f01f00b9
+  instr~0x545321 -> 0x7440e0 bytes 8d05b9ed1f00ba
+  instr~0x54532d -> 0x744070 bytes 8d0d3ded1f00e8
+  instr~0x545360 -> 0x7440e0 bytes 8d057aed1f00ba
+  instr~0x54536c -> 0x744070 bytes 8d0dfeec1f00e8
+  instr~0x54540d -> 0x7440e0 bytes 8d05cdec1f00ba
+  instr~0x545419 -> 0x744070 bytes 8d0d51ec1f00e8
+  instr~0x545451 -> 0x7440e0 bytes 8d0589ec1f00ba
+  instr~0x54545d -> 0x744070 bytes 8d0d0dec1f00e8
+  instr~0x54548b -> 0x7440e0 bytes 8d054fec1f00ba
+  instr~0x545497 -> 0x744070 bytes 8d0dd3eb1f00e8
+  instr~0x545533 -> 0x7440e0 bytes 8d05a7eb1f00ba
+  instr~0x54553f -> 0x744070 bytes 8d0d2beb1f00e8
+  instr~0x545601 -> 0x7440f0 bytes 8d05e9ea1f00ba
+  instr~0x54560d -> 0x744070 bytes 8d0d5dea1f00e8
+  instr~0x545662 -> 0x7440f0 bytes 8d0588ea1f00ba
+  instr~0x54566e -> 0x744070 bytes 8d0dfce91f00e8
+  instr~0x5456ed -> 0x7440f0 bytes 8d05fde91f00ba
+  instr~0x5456f9 -> 0x744070 bytes 8d0d71e91f00e8
+  instr~0x54571b -> 0x7440f0 bytes 8d05cfe91f00ba
+  instr~0x545727 -> 0x744070 bytes 8d0d43e91f00e8
+  instr~0x54579b -> 0x7440f0 bytes 8d054fe91f00ba
+  instr~0x5457a7 -> 0x744070 bytes 8d0dc3e81f00e8
+  instr~0x545890 -> 0x744100 bytes 8d056ae81f00ba
+  instr~0x54589c -> 0x744070 bytes 8d0dcee71f00e8
+  instr~0x5458ed -> 0x744100 bytes 8d050de81f00ba
+  instr~0x5458f9 -> 0x744070 bytes 8d0d71e71f00e8
+  instr~0x545918 -> 0x744100 bytes 8d05e2e71f00ba
+  instr~0x545924 -> 0x744070 bytes 8d0d46e71f00e8
+  instr~0x545a7a -> 0x744070 bytes 8d0df0e51f00e8
+  instr~0x545acd -> 0x744070 bytes 8d0d9de51f00e8
+  instr~0x545b75 -> 0x744070 bytes 8d0df5e41f00e8
+  instr~0x545c45 -> 0x744070 bytes 8d0d25e41f00e8
+  instr~0x545e50 -> 0x744070 bytes 8d0d1ae21f00e8
+  instr~0x545eb0 -> 0x744070 bytes 8d0dbae11f00e8
+  instr~0x545ef2 -> 0x744070 bytes 8d1578e11f0048
+  instr~0x545f3a -> 0x744070 bytes 8d1530e11f00b9
+  instr~0x545ff2 -> 0x744070 bytes 8d0d78e01f00e8
+  instr~0x54601f -> 0x744070 bytes 8d154be01f0048
+  instr~0x546127 -> 0x744070 bytes 8d0d43df1f00e8
+  instr~0x546171 -> 0x743f50 bytes 8d05d9dd1f00c3
+  instr~0x54624e -> 0x744070 bytes 8d0d1cde1f00e8
+  instr~0x5462a1 -> 0x743fa0 bytes 8d05f9dc1f00c3
+  instr~0x54634e -> 0x744070 bytes 8d0d1cdd1f00e8
+  instr~0x546391 -> 0x744020 bytes 8d0589dc1f00c3
+  instr~0x5465bc -> 0x7440c8 bytes 8d0506db1f00ba
+  instr~0x5465c8 -> 0x744070 bytes 8d0da2da1f00e8
+  instr~0x5465fe -> 0x7440c8 bytes 8d05c4da1f00ba
+  instr~0x54660a -> 0x744070 bytes 8d0d60da1f00e8
+  instr~0x54667e -> 0x7440c8 bytes 8d0544da1f00ba
+  instr~0x54668a -> 0x744070 bytes 8d0de0d91f00e8
+  instr~0x5468d7 -> 0x744070 bytes 8d0d93d71f00e8

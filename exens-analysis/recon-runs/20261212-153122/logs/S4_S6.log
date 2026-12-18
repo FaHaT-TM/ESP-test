@@ -1,0 +1,29 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261212153129
+Имя пользователя: DESKTOP-5UR8C7N\1vvv1
+Запуск от имени пользователя: DESKTOP-5UR8C7N\1vvv1
+Имя конфигурации: 
+Компьютер: DESKTOP-5UR8C7N (Microsoft Windows NT 10.0.19045.0)
+Ведущее приложение: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\1vvv1\AppData\Local\Temp\recon_S0_S6_inner.ps1
+ИД процесса: 3504
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+PASS S4
+PASS S5
+PASS S6
+NOTE S6: popup_not_found (recorded in unresolved.json). No window was closed.
+
+S4-S6 PASS. Root: C:\Users\1vvv1\Documents\.freebuff\exens-analysis\recon-runs\20261212-153122
+state: C:\Users\1vvv1\Documents\.freebuff\exens-analysis\recon-runs\20261212-153122\state.json
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261212153131
+**********************

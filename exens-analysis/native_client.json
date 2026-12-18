@@ -1,0 +1,317 @@
+{
+  "executable": "stalzone_rust/stalzoner.exe",
+  "files": [
+    {
+      "name": "EasyAntiCheat/Certificates/base.bin",
+      "hash": "6a87033db06234f372e251706a36af8a3904d4c499d55b8f716d28f66e109205",
+      "size": 6716,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Certificates/base.bin"
+    },
+    {
+      "name": "EasyAntiCheat/Certificates/base.cer",
+      "hash": "ef6fc7b9f79a1801ce748880970e21217e169f3d4ea829650cf1d54f37625e99",
+      "size": 1165,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Certificates/base.cer"
+    },
+    {
+      "name": "EasyAntiCheat/Certificates/runtime.conf",
+      "hash": "8ec11fe6d8607f106e42ec7df33614bacdb859366c9b4b7381e243bc42f327dd",
+      "size": 1108,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Certificates/runtime.conf"
+    },
+    {
+      "name": "EasyAntiCheat/EasyAntiCheat_EOS_Setup.exe",
+      "hash": "0bbe6d48f45fc155f1c1d029df8de67f221b7329010164eda2dd06d7978340b9",
+      "size": 1041336,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/EasyAntiCheat_EOS_Setup.exe"
+    },
+    {
+      "name": "EasyAntiCheat/Licenses/Apache-2.0.txt",
+      "hash": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Licenses/Apache-2.0.txt"
+    },
+    {
+      "name": "EasyAntiCheat/Licenses/Licenses.txt",
+      "hash": "cab95a34cb502bb5f3c230d2b97dd30618599a7bfc8b31c10b78385f264aefa4",
+      "size": 39941,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Licenses/Licenses.txt"
+    },
+    {
+      "name": "EasyAntiCheat/Licenses/MIT.txt",
+      "hash": "13c6984daf1c5f7b590ae96d8882ebad3a560c481d8f0ae177a559b95282e147",
+      "size": 1086,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Licenses/MIT.txt"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/ar_sa.cfg",
+      "hash": "fd9f97b1e70766c53616ff94bd9f8924c3504c786faf365ef54d0a55145d87ed",
+      "size": 14309,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/ar_sa.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/cs_cz.cfg",
+      "hash": "8c97417602f62916c318b5df763178114dc583ceff67b6bb0c05c96fa3de7962",
+      "size": 12052,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/cs_cz.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/de_de.cfg",
+      "hash": "31f81891789f0ca0bd4835a34587aa1759b38e8a975c990601c833725f4f09e4",
+      "size": 12379,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/de_de.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/en_us.cfg",
+      "hash": "38dee7a63c1e0bc48a35869ddc4e77bc11ef23be71ade0cc700a740d42086465",
+      "size": 11081,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/en_us.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/es_es.cfg",
+      "hash": "16427db3c2073f00ab81a4bac6d2463e599569ef96d7b4187cc61e8947bfacc7",
+      "size": 12603,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/es_es.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/fr_fr.cfg",
+      "hash": "b5c7b0875a2bb6757e701f9edc1c7b8a23651b9323f396cf0b6754328169d6d8",
+      "size": 12471,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/fr_fr.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/id_id.cfg",
+      "hash": "d5e2ae108fdb5e511d41627285f9444b9776ac7d9d5c8f22588d8d3f6494b1b0",
+      "size": 11245,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/id_id.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/it_it.cfg",
+      "hash": "e60a9c5ac73c05500920518c144eda675dd8b650287852c87b58fb2a98d802fa",
+      "size": 11757,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/it_it.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/ja_ja.cfg",
+      "hash": "929e6df71032397d0cefa41b5cb7057dda1e6668416e37aa8529f9963c7cd4cd",
+      "size": 14873,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/ja_ja.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/ko_kr.cfg",
+      "hash": "2aca821c0e8a0146eb6b6d37b84bb50f4b3a3e92f0dd45b3c905a1fa13acec27",
+      "size": 13217,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/ko_kr.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/nl_nl.cfg",
+      "hash": "5e0d0ebc0f801a642205746aeee4c38e6ebf8c0c52bc3333d7af37c455699461",
+      "size": 11761,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/nl_nl.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/pl_pl.cfg",
+      "hash": "c4210638aefcedb7110a9219e2b2accfa11cae4b9e79f09142624d4e8371943c",
+      "size": 12425,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/pl_pl.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/pt_br.cfg",
+      "hash": "2af0a116ebafada42aee62ed9f033d4a0d48862ddcfcd19426b3633ec3733ea2",
+      "size": 12282,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/pt_br.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/ru_ru.cfg",
+      "hash": "36940f66f980e6aa851fa0f14b84430c221febc2f214686d4f28fcf7fd29b960",
+      "size": 16778,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/ru_ru.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/th_th.cfg",
+      "hash": "2d4647721b03a18bd78e9d89eeefabf7c938272ea9912832225599799565940a",
+      "size": 20704,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/th_th.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/tr_tr.cfg",
+      "hash": "62282daa4489eda2006b4a2ba1dbc3b854ede437f0a6ce6002e992cbf03ef07c",
+      "size": 11869,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/tr_tr.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/vi_vn.cfg",
+      "hash": "a515e2e52bc506463133aa6a1c2b514aaad829b2b55bea099047cd07d1131941",
+      "size": 13615,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/vi_vn.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/zh_cn.cfg",
+      "hash": "d8e24b9e5e406dd969cc4a03e44abd02eb9fcbd6384dc2d93fe765c5a1d6051b",
+      "size": 10523,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/zh_cn.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Localization/zh_tw.cfg",
+      "hash": "f717ab797ce1115fe6e0ffa5f0070927ed679bc4a9dc123d445383d2a6af4fe0",
+      "size": 10581,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Localization/zh_tw.cfg"
+    },
+    {
+      "name": "EasyAntiCheat/Settings.json",
+      "hash": "e36469d099831c940083d261a39b36691907c7e0c97efcc62b3f15b8cf65de03",
+      "size": 379,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/Settings.json"
+    },
+    {
+      "name": "EasyAntiCheat/SplashScreen.png",
+      "hash": "371bb02d16361f9cd6cb6ae00b629a1f63e0719f4dde072ac20aefd2f69ced73",
+      "size": 433404,
+      "url": "/native_client/9a99f8fc-145100/EasyAntiCheat/SplashScreen.png"
+    },
+    {
+      "name": "stalzone_rust/EOSSDK-Win64-Shipping.dll",
+      "hash": "b3424fefc43acee976e6e507c3d2ab3cdbe3e73ec55175956f05a6baf9622c2d",
+      "size": 19926968,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/EOSSDK-Win64-Shipping.dll"
+    },
+    {
+      "name": "stalzone_rust/avcodec-58.dll",
+      "hash": "01370b628391d2e9c69b6f09b5955281248e4ba8618ce1410cdf417ef1ebc320",
+      "size": 42322944,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/avcodec-58.dll"
+    },
+    {
+      "name": "stalzone_rust/avformat-58.dll",
+      "hash": "d11071eec8dffabab276013e843ac2125128187f272549c7fc7ab4ea673e540d",
+      "size": 5461504,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/avformat-58.dll"
+    },
+    {
+      "name": "stalzone_rust/avutil-56.dll",
+      "hash": "c2cfdc2d63c24ccf153ba7ec15041206ed2fa06321f789d8bf02e0e50a0cacd4",
+      "size": 686592,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/avutil-56.dll"
+    },
+    {
+      "name": "stalzone_rust/dxcompiler.dll",
+      "hash": "0689e2fee0a1c9df8662a59680469f24e2a3ad7ce6bbbcc9284f7a83172bfc59",
+      "size": 22274872,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/dxcompiler.dll"
+    },
+    {
+      "name": "stalzone_rust/dxil.dll",
+      "hash": "64be2368211d257a038a7d4ea6bb3e24c878eb8d588c7b8414fccf759b69c2ac",
+      "size": 1995584,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/dxil.dll"
+    },
+    {
+      "name": "stalzone_rust/fmod.dll",
+      "hash": "dad8b479225db203c7d6750f7817421680c09dfb5ff8e93f45d49499487bab28",
+      "size": 1854464,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/fmod.dll"
+    },
+    {
+      "name": "stalzone_rust/fmodstudio.dll",
+      "hash": "fb99c94e3d51231e32923c69123dbbae4385c199411ce697318526aa8aadf032",
+      "size": 1521664,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/fmodstudio.dll"
+    },
+    {
+      "name": "stalzone_rust/glfw3_64.dll",
+      "hash": "52b8029a0f39b05e687b80094bca490645763061972f8638e1658e0dd92e95bd",
+      "size": 519168,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/glfw3_64.dll"
+    },
+    {
+      "name": "stalzone_rust/slug_c.dll",
+      "hash": "27c31f2c52de494e9b933632501ade26048382131c5a67bb339d563b1c34732a",
+      "size": 967680,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/slug_c.dll"
+    },
+    {
+      "name": "stalzone_rust/speak_client.dll",
+      "hash": "aa7cde3bcff4d803ea4cb77957c0eca6afc7498b36eba1a2d99854ee19308487",
+      "size": 28761336,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/speak_client.dll"
+    },
+    {
+      "name": "stalzone_rust/stalzoner.exe",
+      "hash": "9664fe10bf8fb110c12440db459c858747bd62c192984215868ffdcb60320713",
+      "size": 82863864,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/stalzoner.exe"
+    },
+    {
+      "name": "stalzone_rust/steam_api64.dll",
+      "hash": "e082bf5c9f881c822b1540a76b74f9d15e18019a73ebd206a559595badcb7f65",
+      "size": 319584,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/steam_api64.dll"
+    },
+    {
+      "name": "stalzone_rust/stove/BaseSDK.dll",
+      "hash": "7826c5fc75aa8b0cf9b450251fcb566adc7da34142f735be146a083252b5ca89",
+      "size": 4520408,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/stove/BaseSDK.dll"
+    },
+    {
+      "name": "stalzone_rust/stove/GameSupportSDK.dll",
+      "hash": "65a23d7b9b073ecc2ffced5844d4eead588606bc3648d9843674abcae807076a",
+      "size": 2110936,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/stove/GameSupportSDK.dll"
+    },
+    {
+      "name": "stalzone_rust/stove/IAPSDK.dll",
+      "hash": "82a34ff749a60719b9359a2666605af29ae9c34984ca8e959975c2fda0959039",
+      "size": 4706776,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/stove/IAPSDK.dll"
+    },
+    {
+      "name": "stalzone_rust/stove/LogSDK.dll",
+      "hash": "70bd612686bfc07aa74d14f0c1dfe218ec2c4ffc481530294e4b96a030c2644c",
+      "size": 2426848,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/stove/LogSDK.dll"
+    },
+    {
+      "name": "stalzone_rust/stove/OwnershipSDK.dll",
+      "hash": "01c524cc0c7dcdadf7d44a85d1188a8be7b0a3546fa366b8008655509f316aa4",
+      "size": 1805792,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/stove/OwnershipSDK.dll"
+    },
+    {
+      "name": "stalzone_rust/stove/PCBangSDK.dll",
+      "hash": "bbe4c14a321a1c78dc89a091ab73fce9743e5adcc9ef7ac85eff18095723ddbb",
+      "size": 2097632,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/stove/PCBangSDK.dll"
+    },
+    {
+      "name": "stalzone_rust/stove/StoveC.dll",
+      "hash": "e74089b9987868cddbc5521e11e20a562045428522a283870665b82ca4e003f8",
+      "size": 69632,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/stove/StoveC.dll"
+    },
+    {
+      "name": "stalzone_rust/stove/WebView2Loader.dll",
+      "hash": "74f16550da608ec233a3e54871ec72657dff34cdef068193c1a7b554b670a1a3",
+      "size": 161240,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/stove/WebView2Loader.dll"
+    },
+    {
+      "name": "stalzone_rust/swresample-3.dll",
+      "hash": "b0e742318725f43f9773b325d8d5f18ecf4dac8ccb18c43bfe93d53e65463068",
+      "size": 127488,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/swresample-3.dll"
+    },
+    {
+      "name": "stalzone_rust/swscale-5.dll",
+      "hash": "bbd7a55549ef0cff9e7c7aa1746e0393ebbefdd0471eddf6ce39e2070fe8ee4d",
+      "size": 545280,
+      "url": "/native_client/9a99f8fc-145100/stalzone_rust/swscale-5.dll"
+    },
+    {
+      "name": "start_protected_game.exe",
+      "hash": "64d023869ee179c174db0f41f4bc080429e04d8a125e31da4d415692e607e5cb",
+      "size": 6537144,
+      "url": "/native_client/9a99f8fc-145100/start_protected_game.exe"
+    }
+  ]
+}

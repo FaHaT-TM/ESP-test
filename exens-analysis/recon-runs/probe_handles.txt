@@ -1,0 +1,15 @@
+﻿
+status=0 retLen=2722496
+count=113437 (u64 at 0)
+u32@8=4
+u32@12=262151
+entry@16 stride24 : svc18156 rows in first min(count,200k) = 0
+entry@16 stride32 : svc18156 rows in first min(count,200k) = 60
+   i=77696 owner=18156 access=0x100023 handle=0xFFFF94816B251B00
+   i=77699 owner=18156 access=0x200015 handle=0xFFFF94816AD04A60
+   i=77702 owner=18156 access=0x300032 handle=0xFFFF94816B252670
+entry@8 stride24 : svc18156 rows in first min(count,200k) = 241
+   i=103592 owner=18156 access=0x40010 handle=0xFFFF94816A9DEE60
+   i=103593 owner=18156 access=0x80010 handle=0xFFFF94816A9DE260
+   i=103594 owner=18156 access=0xC0024 handle=0xFFFF94816B74C080
+done

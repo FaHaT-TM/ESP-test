@@ -1,0 +1,30 @@
+base 0x570000  size 1044480
+applicationframehost.exe
+audiodg.exe
+brave.exe
+bun.exe
+comppkgsrv.exe
+conhost.exe
+discord.exe
+discordsystemhelper.exe
+easyanticheat_eos.exe
+emhelper.exe
+everything.exe
+exenslauncher.exe
+fnhotkeycapslknumlk.exe
+freebuff.exe
+gamebar.exe
+lenovoutilityservice.exe
+microsoftedgeupdate.exe
+ne.exe
+nvcontainer.exe
+powershell.exe
+python.exe
+searchapp.exe
+start_protected_game.exe
+startmenuexperiencehost.exe
+steamwebhelper.exe
+taskhostw.exe
+ystemhelper.exe
+C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_2.34.28001.0_x64__8wekyb3d8bbwe\GameBar.exe
+Program Files\WindowsApps\Microsoft.XboxGamingOverlay_2.34.28001.0_x64__8wekyb3d8bbwe\GameBar.exe

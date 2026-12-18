@@ -1,0 +1,11 @@
+base 0x474aa000  size 102400
+explorer.exeerun.exe
+sihost.exeec.exe
+sqlwriter.exe
+svchost.exe.exen.exe
+svchost.exeper.exeme.exe
+svchost.exer.exe
+unsecapp.exeorun.exe
+winws.exe
+wmiprvse.exeexe4.exe
+

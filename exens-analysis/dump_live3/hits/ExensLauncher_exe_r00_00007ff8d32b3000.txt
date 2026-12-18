@@ -1,0 +1,6 @@
+base 0x7ff8d32b3000  size 40960
+
+PowerGetActualOverlayScheme
+PowerGetEffectiveOverlayScheme
+PowerGetOverlaySchemes
+PowerSetActiveOverlayScheme

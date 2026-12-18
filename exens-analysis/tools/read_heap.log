@@ -1,0 +1,8 @@
+debug_privilege=True err=0
+addr 0x37aa590 len=512 nonzero=139
+addr 0x37a1400 len=512 nonzero=277
+driver_patterns=834 unique_names=417
+chunk=4194304 overlap=116 step=4194188 max_pat=116
+regions=342 scanned_bytes=83169976 hits=3
+runs_ge2=0
+exit=0

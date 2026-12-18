@@ -1,0 +1,4 @@
+base 0x7ff89d1f4000  size 434176
+filehistory.exe
+rundll32.exe
+SHGetIconOverlayIndexW

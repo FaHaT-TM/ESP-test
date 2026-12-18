@@ -1,0 +1,43 @@
+[2026-12-12 13:38:27] [main/INFO] Build 0.1.0 9a99f8fc, started with: --graphics-api
+[2026-12-12 13:38:27] [main/INFO] CPU sets: the main thread on 2 processors and the other frame threads on 4 of cache 6, background workers on 6
+[2026-12-12 13:38:27] [main/WARN] cannot read assets link C:\work\projects\stalcraft\path_assets.path: Системе не удается найти указанный путь. (os error 3)
+[2026-12-12 13:38:27] [main/INFO] Session recording to .\session-recordings\2026-12-12_13.38.27-20148.srsession (sealed to key 91613105d0421f00)
+[2026-12-12 13:38:27] [main/WARN] cannot read assets link C:\work\projects\stalcraft\path_assets.path: Системе не удается найти указанный путь. (os error 3)
+[2026-12-12 13:38:27] [main/WARN] cannot read assets link C:\work\projects\stalcraft\path_assets.path: Системе не удается найти указанный путь. (os error 3)
+[2026-12-12 13:38:27] [main/INFO] Assets: assets + C:\work\projects\stalcraft\codeassets\assets, natives: C:\work\projects\stalcraft\lib\natives
+[2026-12-12 13:38:27] [Discord Connect Thread/INFO] [Discord] IPC successfully connected
+[2026-12-12 13:38:27] [main/INFO] DX12 shaders compile with C:\Users\1vvv1\Documents\.freebuff\stalzone_rust\dxcompiler.dll
+[2026-12-12 13:38:28] [main/INFO] adapter candidate: NVIDIA GeForce GTX 1650 (Dx12, DiscreteGpu), supported: true
+[2026-12-12 13:38:28] [main/INFO] adapter candidate: Microsoft Basic Render Driver (Dx12, Cpu), supported: true
+[2026-12-12 13:38:28] [main/INFO] GPU: NVIDIA GeForce GTX 1650 (Dx12, DiscreteGpu, driver 32.0.16.1074 ), array layers 2048, vertex buffers 16, timestamps true
+[2026-12-12 13:38:28] [main/INFO] surface: Rgba8Unorm (view Rgba8Unorm), present modes [Mailbox, Fifo, Immediate], using Fifo
+[2026-12-12 13:38:28] [main/INFO] Session writer buffer waits: 0, longest 0ns
+[2026-12-12 13:38:28] [main/INFO] Session recording .\session-recordings\2026-12-12_13.38.27-20148.srsession finished (client exit): 0 frames, 0 packets in, 0 out, 0 HTTP exchanges, 0 stalls (0 suspensions, 0 dropped), 0 MB of records, 0 MB on disk
+[2026-12-12 13:38:28] [main/INFO] [Error Report]
+Time (Local): 2026-12-12 13:38:28 GMT+07:00
+Time (UTC): 2026-12-12 06:38:28 UTC
+Distributor: EXBO
+
+[Initializing game]
+missing assets/containers.l (pass --loose-assets to read a development asset tree)
+   0: stalzoner.exe+0x144de3f
+   1: stalzoner.exe+0x2d2e93e
+   2: stalzoner.exe+0xdb2526
+   3: stalzoner.exe+0x2d07dfc
+   4: stalzoner.exe+0x3d09760
+   5: stalzoner.exe+0x2ee399c
+
+
+[Last Exceptions]
+
+
+[Game Details]
+
+[System Details]
+Operating System: windows (x86_64)
+Rust Client: 0.1.0 9a99f8fc
+Rust Client Symbols: stalzoner.exe sr_client.pdb 49D30DB5DC8C416B950F1CAEB09C8CD61
+Session Recording: 2026-12-12_13.38.27-20148.srsession
+Log File: client-0.log
+
+[2026-12-12 13:38:28] [main/INFO] Game crashed! Error report saved to: C:\Users\1vvv1\Documents\.freebuff\crash-reports\crash-2026-12-12_13.38.28-client.txt

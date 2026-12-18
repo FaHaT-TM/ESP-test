@@ -1,0 +1,130 @@
+base 0x7ff8a15cc000  size 204800
+app.exe
+geforceexperienceservice.exe
+gfexperience.exe
+gfexperienceservice32.exe
+gfexperienceservice64.exe
+helper.exe
+launchgfexperience.exe
+logonui.exe
+mfpmp.exe
+nvbackend.exe
+nvcontainer.exe
+nvnetworkservice.exe
+nvosc.exe
+nvremixbridge.exe
+nvscpapisvr.exe
+nvstreamer.exe
+nvstreamnetworkservice.exe
+nvstreamservice.exe
+nvstreamsvc.exe
+nvstreamuseragent.exe
+nvvsvc.exe
+CProxyOverlayClient::DirtyRectsCheckLimits: Invalid rect[%d, %d, %d, %d] wxh[%d x %d]
+CProxyOverlayClient::ManageOverlayUpdatedFlagLocal: slot[%d] [0x%x] not matching prevState = %d
+CProxyOverlayClient::Open: Failed to open slot %u params MMF
+CProxyOverlayClient::Open: Slot %u MMF opened
+CProxyOverlayClient::OpenPixelMMFs: Cannot map 0 size Pixel MMF[%d]
+CProxyOverlayClient::OpenPixelMMFs: NULL MMF object slot/buf = %d/%d, GLE = %d
+CProxyOverlayClient::OpenPixelMMFs: NULL m_pMMFPixelData slot/buf = %d/%d, GLE = %d
+CProxyOverlayClient::ProcessRender: NULL renderer, slot %u
+CProxyOverlayClient::ProcessSlotCPU: NULL inputs slot=%d obj=0x%x renderer=0x%x, screeninfo=0x%x
+CProxyOverlayClient::ProcessSlotCPU: NULL pixel data MMF for %d, retMutex = 0x%x
+CProxyOverlayClient::ProcessSlotCPU: SLI mode count [%d] slot [%d]
+CProxyOverlayClient::ProcessSlotCPU: Stop slot=%d
+CProxyOverlayClient::ProcessSlotCPU: slot[%d] bOverlayEnabled=%d showing=%d uiRenderUpdateCounter=%u
+CProxyOverlayClient::ProcessSlotGPU: GPU texture not supported. version = 0x%08X
+CProxyOverlayClient::ProcessSlotGPU: NULL hSharedResource
+CProxyOverlayClient::ProcessSlotGPU: NULL inputs slot=%d obj=0x%x renderer=0x%x, screeninfo=0x%x
+CProxyOverlayClient::ProcessSlotGPU: Overlay recreated. Releasing textures.[%6.3f][%6.3f]
+CProxyOverlayClient::ProcessSlotGPU: Overlay stopped slot %d
+CProxyOverlayClient::ProcessSlotGPU: SLI mode count [%d] slot [%d]
+CProxyOverlayClient::ProcessSlotGPU: SetGpuTexture failed = 0x%08X
+CProxyOverlayClient::ProcessSlotGPU: slot[%d] bOverlayEnabled=%d showing=%d uiRenderUpdateCounter=%u hResource[0x%08X]
+CProxyOverlayClient::Show: Skipping Show update, expected VER 6+
+CProxyOverlayClient::Show: slot=%d w=%d h=%d pitch=%d renderSlot=%d texIdx=%d
+CProxyOverlayClient::Snapshot: slot[%u] MMF lock skipped (contended), deferring
+CProxyOverlayClient::Snapshot: slot[%u] updated uiUpdate=%u uiRender=%u
+CProxyOverlayClient::Stop: stopped slot %d renderSlot %d
+CProxyOverlayClient::StopGPU: SetGpuTexture failed = 0x%08X
+CProxyOverlayClient::StopGPU: stopped slot %d renderSlot %d
+CProxyOverlayClient::StopRender: slot %u stopped
+CProxyOverlayClient::ctor: slot %u renderSlot %u texIdx %d
+CProxyOverlayClient::dtor: slot %u
+CProxyOverlayManager::Destroy: Clearing redirOwner on proxy destroy
+CProxyOverlayManager::Destroy: Destroyed
+CProxyOverlayManager::EvaluateCursorShapeAndSize: Updating cursor: id = %d, bigSize(%d)
+CProxyOverlayManager::FlushWritebacks: common MMF lock skipped (contended), deferring writeback
+CProxyOverlayManager::FlushWritebacks: m_pMMFOverlayCommon is NULL, skipping writeback
+CProxyOverlayManager::Init: Init done
+CProxyOverlayManager::Init: OpenCommonMMF failed
+CProxyOverlayManager::InitialiseRenderer: Renderer initialised
+CProxyOverlayManager::InitialiseRenderer: m_pMMFOverlayCommon is NULL
+CProxyOverlayManager::InitialiseRenderer: slot %u invalid format [0x%x]
+CProxyOverlayManager::InitialiseRenderer: slot %u version too low [%#X]
+CProxyOverlayManager::ManageSlotLifecycle: Failed to open slot MMF for slot %u (pid %u)
+CProxyOverlayManager::ManageSlotLifecycle: Slot %u entered (pid %u)
+CProxyOverlayManager::ManageSlotLifecycle: Slot %u exited
+CProxyOverlayManager::OpenCommonMMF: Failed to open common overlay MMF
+CProxyOverlayManager::ProcessFrame: SurfaceFormat D3DFORMAT changed from [0x%x] to [0x%x]
+CProxyOverlayManager::ProcessFrame: not initialised, returning E_FAIL
+CProxyOverlayManager::ProcessFrame: redir changed (updateType=%u), invoking ProcessUIRedirection
+CProxyOverlayManager::RenderCursor: Cursor at %d,%d
+CProxyOverlayManager::SnapshotMMFs: common MMF lock skipped (contended), deferring
+CProxyOverlayManager::SnapshotMMFs: m_pMMFOverlayCommon is NULL
+CProxyOverlayManager::~CProxyOverlayManager: IN
+CShadowPlayProxyShim::ProcessFrameCapture: Null overlay or rendererObj or hRenderer or screen
+CShadowPlayProxyShim::ShimPrePresent: m_pProxyOverlayMgr re-init failed
+OverlayOnCtrlAltDel: CreateThread Failed. Error = 0x%08X
+OverlayOnCtrlAltDel: Delegating handling to ProcessGFEOverlay::FullScreenControl
+OverlayOnCtrlAltDel: Starting thread
+ProcessGFEOverlay::ClearRedirOwnerInMMF: Clearing redirOwner (activeSlot %d, hWnd %p)
+ProcessGFEOverlay::ClearRedirOwnerInMMF: Dismissing OSC (redir owner was NVIDIA Overlay)
+ProcessGFEOverlay::ClearRedirOwnerInMMF: Failed to acquire MMF lock
+ProcessGFEOverlay::ClearRedirOwnerInMMF: Posting InputRedirectionRevoked to hWnd %p
+ProcessGFEOverlay::ClearRedirOwnerInMMF: Skipped (redirActive=%d, pMMF=%p)
+ProcessGFEOverlay::ClearRedirOwnerInMMF: hWnd %p no longer valid, skipping notification
+ProcessGFEOverlay::Destroy: DisableGameWindowMessageHook ret = %d
+ProcessGFEOverlay::Destroy: GFEOverlayHandleFSExit ret = %d
+ProcessGFEOverlay::FullScreenControl: OUT, ret = %d; state: fs[%d], dwm[%d]
+ProcessGFEOverlay::FullScreenControl: Processing Alt+Tab/Esc dismiss
+ProcessGFEOverlay::FullScreenControl: Processing Ctrl+Alt+Del !!!
+ProcessGFEOverlay::FullScreenControl: pUIRedirect NULL
+ProcessGFEOverlay::GFEOverlayHandleFSExit: Clearing redirOwner on FS exit
+ProcessGFEOverlay::GFEOverlayHandleFSExit: SendMesageToOSCWindow(GFE_OVERLAY_FULLSCREEN_TRANSITION) failed, GLE= %d
+ProcessGFEOverlay::GFEOverlayHandleFSExit: pUIRedirect NULL
+ProcessGFEOverlay::GameWindowMessageHookControl: DisableGameWindowMessageHook ret[%#x]. mode[%d]
+ProcessGFEOverlay::GameWindowMessageHookControl: IN, UIRmode[%d], isFS[%d]
+ProcessGFEOverlay::GameWindowMessageHookControl: OUT, mode[%d], ret[%d]
+ProcessGFEOverlay::GameWindowMessageHookControl: couldn't signal UIR complete event
+ProcessGFEOverlay::GameWindowMessageHookControl: pUIRedirect->EnableGameWindowMessageHook failed, GLE = %d
+ProcessGFEOverlay::GameWindowMessageHookControl: set event returned[%d]
+ProcessGFEOverlay::GetInstance: instance created %#x
+ProcessGFEOverlay::HandleCtrlAltDel: Clearing redirOwner on Ctrl+Alt+Del thread
+ProcessGFEOverlay::HandleCtrlAltDel: OUT
+ProcessGFEOverlay::Init: Could not find window: %s, %#x
+ProcessGFEOverlay::Init: init done
+ProcessGFEOverlay::Init: init failed, m_pUIRedirect = NULL
+ProcessGFEOverlay::OnLeaveFullscreen: OUT
+ProcessGFEOverlay::OnLeaveFullscreen: OUT, failed ret = %d
+ProcessGFEOverlay::ProcessUIRedirection: Invalid state inited=%d common=0x%p
+ProcessGFEOverlay::ProcessUIRedirection: Toggling bRedirectionOn to %d
+ProcessGFEOverlay::ProcessUIRedirection: updateType=%u modeOSC=%d modeAnsel=%d fullscreen=%d
+ProcessGFEOverlay::ProcessUIRedirectionInternal: GameWindowMessageHookControl returned false for UIRmode[%d], isFS[%d]
+ProcessGFEOverlay::ProcessUIRedirectionInternal: OUT
+ProcessGFEOverlay::ProcessUIRedirectionInternal: Unsupported uiRedirectionMode %d %d
+ProcessGFEOverlay::ProcessUIRedirectionInternal: bIsFullScreen = %d, redirMode = %d
+ProcessGFEOverlay::ProcessUIRedirectionInternal: fullscreencontrol failed
+ProcessGFEOverlay::ProcessUIRedirectionInternal: pUIRedirect NULL
+ProcessGFEOverlay::SendGFEOverlayActivateEventDT: OUT
+ProcessGFEOverlay::SendGFEOverlayActivateEventDT: Sending msg to OSC Window DT returned %d
+ProcessGFEOverlay::SetOSCHotkey: E_INVALIDARG
+ProcessGFEOverlay::SetProfileInfo: E_INVALIDARG
+ProcessGFEOverlay::ShowHotKeyMessage: Sent Hotkey Message
+ProcessGFEOverlay::UpdatePerFrameState: Cached common params NULL
+ProcessGFEOverlay::UpdatePerFrameState: Not in initialized state
+ProcessGFEOverlay::UpdateUIRedirectAnsel: mode = %d
+ProcessGFEOverlay::UpdateUIRedirectOSC: MESSAGE_HOOK_ENABLE/DISABLE - Input redirection is active, disabling it!!!
+ProcessGFEOverlay::UpdateUIRedirectOSC: Partial redirection not implemented
+ProcessGFEOverlay::UpdateUIRedirectOSC: m_bIsInputRedirectionActive TRUE
+ProcessGFEOverlay::UpdateUIRedirectOSC: mode = %d

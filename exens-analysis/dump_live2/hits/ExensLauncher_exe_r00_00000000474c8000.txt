@@ -1,0 +1,4 @@
+base 0x474c8000  size 69632
+easyanticheat_eos.exe
+yourphone.execehost.exe
+

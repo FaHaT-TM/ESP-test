@@ -1,0 +1,4 @@
+base 0x7ff8d42b5000  size 335872
+
+NtGdiDdSetOverlayPosition
+NtGdiDdUpdateOverlay

@@ -1,0 +1,5 @@
+base 0x7ff8cd2a4000  size 307200
+
+ext-ms-win-resources-languageoverlay-l1-1-0
+ext-ms-win-resources-languageoverlay-l1-1-1
+ext-ms-win-resources-languageoverlay-l1-1-2

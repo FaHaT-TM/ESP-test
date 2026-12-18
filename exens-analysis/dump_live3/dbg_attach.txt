@@ -1,0 +1,5 @@
+stalzoner.exe pid 21092
+OpenProcess(QUERY_INFORMATION        0x000400) -> handle  error 0
+OpenProcess(QUERY|VM_READ            0x000410) -> handle  error 0
+OpenProcess(ALL_ACCESS               0x1f0fff) -> handle  error 0
+DebugActiveProcess -> False  error 5

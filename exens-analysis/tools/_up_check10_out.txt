@@ -1,0 +1,60 @@
+=== wrapper call sites -> containing function ===
+ site 0x397836 in ['0x3977d0-0x397867'] bytes=e8f5bc0000
+ site 0x48e7c0 in ['0x48e774-0x48e7da'] bytes=e86b4df1ff
+ site 0x5a3e16 in ['0x5a3de4-0x5a3e24'] bytes=e815f7dfff
+ site 0x3a24fc in ['0x3a24a0-0x3a2577'] bytes=e88f100000
+ site 0x42100a in ['0x420f60-0x42106e'] bytes=e88125f8ff
+ site 0x421468 in ['0x4213d0-0x4214cc'] bytes=e82321f8ff
+ site 0x5d388f in ['0x5d3853-0x5d390e'] bytes=e86c03ddff
+ site 0x3a251a in ['0x3a24a0-0x3a2577'] bytes=e841170000
+ site 0x3febda in ['0x3feb70-0x3fec31'] bytes=e88150faff
+ site 0x4221ef in ['0x421fad-0x422319'] bytes=e86c1af8ff
+ site 0x478cb1 in ['0x478b20-0x478d5d'] bytes=e8aaaff2ff
+  call 0x397836 -> wrap 0x3a3530 (in ['0x3977d0-0x397867'])
+  call 0x48e7c0 -> wrap 0x3a3530 (in ['0x48e774-0x48e7da'])
+  call 0x5a3e16 -> wrap 0x3a3530 (in ['0x5a3de4-0x5a3e24'])
+  call 0x3a24fc -> wrap 0x3a3590 (in ['0x3a24a0-0x3a2577'])
+  call 0x42100a -> wrap 0x3a3590 (in ['0x420f60-0x42106e'])
+  call 0x421468 -> wrap 0x3a3590 (in ['0x4213d0-0x4214cc'])
+  call 0x5d388f -> wrap 0x3a3c00 (in ['0x5d3853-0x5d390e'])
+  call 0x3a251a -> wrap 0x3a3c60 (in ['0x3a24a0-0x3a2577'])
+  call 0x3febda -> wrap 0x3a3c60 (in ['0x3feb70-0x3fec31'])
+  call 0x4221ef -> wrap 0x3a3c60 (in ['0x421fad-0x422319'])
+  call 0x478cb1 -> wrap 0x3a3c60 (in ['0x478b20-0x478d5d'])
+
+=== stub call sites -> containing ===
+ site 0x3a4a7f in ['0x3a4200-0x3a4b2b'] bytes=e8bc000600
+ site 0x48d355 in ['0x48d250-0x48d3cf'] bytes=e8e677f7ff
+ site 0x48d4f1 in ['0x48d3d0-0x48d56d'] bytes=e84a76f7ff
+ site 0x3a4a3d in ['0x3a4200-0x3a4b2b'] bytes=e87e070600
+ site 0x48d667 in ['0x48d570-0x48d6d1'] bytes=e8547bf7ff
+ site 0x48d7ec in ['0x48d6e0-0x48d858'] bytes=e8cf79f7ff
+
+=== E8 to ANY byte inside stub bodies (start..jmp+5) ===
+ stub 0x404b40-0x404b5c callers: [('0x3a4a7f', '0x404b40'), ('0x48d355', '0x404b40'), ('0x48d4f1', '0x404b40')]
+ stub 0x4051c0-0x4051dc callers: [('0x3a4a3d', '0x4051c0'), ('0x48d667', '0x4051c0'), ('0x48d7ec', '0x4051c0')]
+ stubs with no E8 to any byte: ['0x404b70', '0x404ba0', '0x404eb0', '0x4051f0', '0x405220', '0x405420', '0x405720', '0x405750', '0x405780']
+
+=== LEA candidates aligned disasm ===
+cand 0x5419f3 start 0x5419f2: lea r8, [rip + 0x201f4f] bytes=4c8d054f1f2000
+cand 0x541a5d start 0x541a5c: lea r8, [rip + 0x201e9d] bytes=4c8d059d1e2000
+cand 0x541ba5 start 0x541ba4: lea r9, [rip + 0x201dcd] bytes=4c8d0dcd1d2000
+cand 0x541d8b start 0x541d8a: lea r8, [rip + 0x201c1f] bytes=4c8d051f1c2000
+cand 0x546170 start 0x546170: lea rax, [rip + 0x1fddd9] bytes=488d05d9dd1f00
+
+=== qword VA refs to method-table slot addresses themselves ===
+ VA(0x7439e8) at []
+ VA(0x743b18) at []
+ VA(0x743c28) at []
+ VA(0x743d18) at []
+ VA(0x743e48) at []
+ VA(0x743980) at []
+ VA(0x743900) at []
+
+=== strings immediately before each method table (name field?) ===
+ slot 0x7439e8 strings before: ['RSA Sign Set Ctx', 'rsa_sigalg_signverify_init', 'rsa_sigalg_set_ctx_params_decoder']
+ slot 0x743b18 strings before: []
+ slot 0x743c28 strings before: []
+ slot 0x743d18 strings before: []
+ slot 0x743e48 strings before: []
+done

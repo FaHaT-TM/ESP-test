@@ -1,0 +1,3 @@
+base 0xf6c000  size 20480
+bun.exe
+

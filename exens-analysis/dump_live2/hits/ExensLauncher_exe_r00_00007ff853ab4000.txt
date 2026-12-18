@@ -1,0 +1,5 @@
+base 0x7ff853ab4000  size 8192
+acad.exe
+kompas.exe
+matlab.exe
+

@@ -1,0 +1,2142 @@
+    40  IsDebuggerPresent
+    39  DelayLoadFailureHook
+    35  Chrome Legacy Window
+    21  Class
+    20  QueryPerformanceFrequency
+    17  api-ms-win-core-string-obsolete-l1-1-0.dll
+    15  ProgramData=C:\ProgramData
+    14  PROCESSOR_ARCHITECTURE=AMD64
+    14  samDiffuse
+    13  ALLUSERSPROFILE=C:\ProgramData
+    13  PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD
+    13  api-ms-win-core-heap-obsolete-l1-1-0.dll
+    12  api-ms-win-core-localization-obsolete-l1-2-0.dll
+    12  LRPC-ecef032e03624de5a4
+    11  RtlGetDeviceFamilyInfoEnum
+    10  __GL_SHADER_DISK_CACHE_PATH=D:\SteamLibrary\steamapps\shadercache\1818450\nvidiav1
+    10  SetWindowsHookExW
+     9  SteamOverlayGameId=1818450
+     9  AMD_VK_PIPELINE_CACHE_PATH=D:\SteamLibrary\steamapps\shadercache\1818450\AMDv1
+     9  AMD_VK_PIPELINE_CACHE_FILENAME=steamapp_shader_cache
+     9  CallNextHookEx
+     9  GetClassNameW
+     8  AMD_VK_USE_PIPELINE_CACHE=1
+     8  ENABLE_VK_LAYER_VALVE_steam_overlay_1=1
+     8  GDI+ Hook Window Class
+     8  Chrome_WidgetWin_0
+     8  UnhookWindowsHookEx
+     8  NtGdiBeginGdiRendering
+     8  NtGdiEndGdiRendering
+     7  ext-ms-win-rtcore-ntuser-window-ext-l1-1-1
+     7  Path=C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;Z:\Games\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Incredibuild;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;Z:\Program Files (x86)\cursor\resources\app\bin;C:\Program Files\dotnet\;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Users\1vvv1\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\1vvv1\AppData\Local\Programs\Python\Python313\;C:\Users\1vvv1\AppData\Local\Microsoft\WindowsApps;C:\Users\1vvv1\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\1vvv1\AppData\Local\Programs\Ollama;C:\Users\1vvv1\AppData\Roaming\npm;C:\Users\1vvv1\AppData\Local\PowerToys\DSCModules\
+     7      int layer;
+     7  api-ms-win-core-shlwapi-obsolete-l1-1-0.dll
+     7  amd64
+     7  ResourceFileName
+     7  GetDiskFreeSpaceW
+     7  ext-ms-win-rtcore-ntuser-window-ext-l1-1-0.dll
+     6  Easy Anti-Cheat 
+     6   Easy Anti-Cheat 
+     6  NVIDIA Overlay.exe
+     6  GetDiskFreeSpaceExW
+     6  CheckRemoteDebuggerPresent
+     6  ReplaceFileW
+     6  GdiDeleteSpoolFileHandle
+     6  NtGdiGetColorSpaceforBitmap
+     6  Both
+     5  #32770
+     5  Window
+     5  DDE Server Window
+     5  error.internal.title
+     5  crash.title
+     5  error.disk_space.title
+     5  error.game_launch.title
+     5  error.network.title
+     5  crash.title.report_sent
+     5  error.file_verify.title
+     5  error.update_info.title
+     5  prelaunch.renderer.dx12
+     5  error.unknown.title
+     5  error.title
+     5  error.service.title
+     5  error.invalid_input.title
+     5  window.title.main
+     5  window.title.crash
+     5  prelaunch.renderer.opengl
+     5  prelaunch.renderer.vulkan
+     5  onecore\internal\sdk\inc\wil\opensource\wil\result_macros.h
+     5  PathRemoveFileSpecW
+     5  ClassName
+     5  api-ms-win-rtcore-ntuser-window-l1-1-0.dll
+     5  ClosePrivateNamespace
+     5  CreatePrivateNamespaceW
+     5  GetDiskFreeSpaceA
+     5  GetDiskFreeSpaceExA
+     5  OpenPrivateNamespaceW
+     5  EnableHookObject
+     5  GetHookInterface
+     5  ext-ms-win-rtcore-ntuser-window-ext-l1-1-0
+     5  Path=C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;Z:\Games\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Incredibuild;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;Z:\Program Files (x86)\cursor\resources\app\bin;C:\Program Files\dotnet\;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Windows\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps
+     5  C:\Program Files (x86)\Steam\bin\cef\cef.win64\steamwebhelper.exe
+     4  api-ms-win-core-localization-obsolete-l1-2-0
+     4  api-ms-win-rtcore-ntuser-window-l1-1-0
+     4  Chrome_WidgetWin_1
+     4  Chrome_RenderWidgetHostHWND
+     4  error.realm.title
+     4  error.file_download.title
+     4  Steam Game Overlay Renderer
+     4  ToggleSpecialFolderDeskbandContext
+     4  CoRevokeInitializeSpy
+     4  CoRegisterInitializeSpy
+     4  PathUnquoteSpacesW
+     4  PathCchRemoveFileSpec
+     4  Title
+     4  ActivateSpecificWithViewId
+     4  D3DKMTRender
+     4  Namespace
+     4  AslpFileGetHeaderAttributesPE failed [%x]
+     4  AslpFileGetHeaderAttributesPE
+     4  PathIsFileSpecW
+     4  bottom
+     4  NtGdiDdRenderMoComp
+     4  NtGdiDdSetOverlayPosition
+     4  NtGdiDdUpdateOverlay
+     4  InitializeLpkHooks
+     4  ocspRespId
+     4  ocspRespThisUpdate
+     4  ocspRespNextUpdate
+     4  NtRIMAddInputObserver
+     4  NtRIMObserveNextInput
+     4  NtRIMRemoveInputObserver
+     4  NtRIMUpdateInputObserverRegistration
+     4  NtUserCallNextHookEx
+     4  NtUserCanBrokerForceForeground
+     4  NtUserGetClassName
+     4  NtUserGetDManipHookInitFunction
+     4  NtUserRegisterDManipHook
+     4  NtUserRegisterServicesProcess
+     4  NtUserRegisterUserApiHook
+     4  NtUserSetFeatureReportResponse
+     4  NtUserSetMirrorRendering
+     4  NtUserSetWinEventHook
+     4  NtUserSetWindowsHookAW
+     4  NtUserSetWindowsHookEx
+     4  NtUserUnhookWinEvent
+     4  NtUserUnhookWindowsHookEx
+     4  NtUserUnregisterUserApiHook
+     4  SetWinEventHook
+     4  UnhookWinEvent
+     4  CoGetInstanceFromFile
+     4  Debugger
+     4  NtCreateJobSet
+     4  WSASetBlockingHook
+     4  WSCWriteNameSpaceOrder
+     4  WSCWriteNameSpaceOrder32
+     4  Debugger printed exception on control C.
+     4  {Display Driver Stopped Responding}
+     4  \Device\HarddiskVolume4\Program Files (x86)\Steam\bin\cef\cef.win64\steamwebhelper.exe
+     4  Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_fa50a878363b0cec\FnHotkeyUtility.exe
+     4  Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_fa50a878363b0cec\FnHotkeyCapsLKNumLK.exe
+     4  Program Files (x86)\Steam\bin\cef\cef.win64\steamwebhelper.exe
+     4  C:\Program Files (x86)\Steam\gameoverlayui64.exe
+     4  \Device\HarddiskVolume4\Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_fa50a878363b0cec\FnHotkeyUtility.exe
+     3  ext-ms-win-ntuser-window-l1-1-4
+     3  ext-ms-win-resources-languageoverlay-l1-1-3
+     3  C:\Program Files (x86)\Steam\gameoverlayrenderer64.dll
+     3  Intermediate D3D Window
+     3  wgpu Device Class 7ff6ff237058
+     3   Easy Anti-Cheat
+     3  discord-nowcast.exe
+     3  AMD64
+     3  DiscordSystemHelper.exe
+     3  GL_AMD_vertex_shader_viewport_index
+     3  iced_wgpu render pass
+     3  class
+     3  cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winit-0.30.13\src\platform_impl\windows\window.rs
+     3  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/it_it.cfg
+     3  /native_client/9a99f8fc-145100/EasyAntiCheat/Certificates/base.bin
+     3  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/id_id.cfg
+     3  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/ko_kr.cfg
+     3  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/pt_br.cfg
+     3  /native_client/9a99f8fc-145100/EasyAntiCheat/Licenses/MIT.txt
+     3  EasyAntiCheat_EOS.exe
+     3  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\EasyAntiCheat_EOS_Setup.exe
+     3  ProgramData
+     3   Base Class Descriptor at (
+     3   Base Class Array'
+     3   Class Hierarchy Descriptor'
+     3  `anonymous namespace'
+     3  IsWinEventHookInstalled
+     3  RegisterClassNameW
+     3  WIN32U.NtGdiDdDDICheckMultiPlaneOverlaySupport
+     3  WIN32U.NtGdiDdDDICheckMultiPlaneOverlaySupport2
+     3  WIN32U.NtGdiDdDDICheckMultiPlaneOverlaySupport3
+     3  WIN32U.NtGdiDdDDICreateOverlay
+     3  WIN32U.NtGdiDdDDIDestroyOverlay
+     3  WIN32U.NtGdiDdDDIFlipOverlay
+     3  WIN32U.NtGdiDdDDIGetMultiPlaneOverlayCaps
+     3  WIN32U.NtGdiDdDDIGetOverlayState
+     3  WIN32U.NtGdiDdDDIOpenResourceFromNtHandle
+     3  WIN32U.NtGdiDdDDIPresentMultiPlaneOverlay
+     3  WIN32U.NtGdiDdDDIPresentMultiPlaneOverlay2
+     3  WIN32U.NtGdiDdDDIPresentMultiPlaneOverlay3
+     3  WIN32U.NtGdiDdDDIRemoveSurfaceFromSwapChain
+     3  WIN32U.NtGdiDdDDIRender
+     3  WIN32U.NtGdiDdDDIUpdateOverlay
+     3  no title
+     3  ActivateSpecific
+     3  HamDisconnectForExtendedExecution
+     3  RtlConvertDeviceFamilyInfoToString
+     3  Response
+     3  TargetDeviceFamilyName
+     3  BeginGdiRendering
+     3  EndGdiRendering
+     3  Obscured
+     3  PathQuoteSpacesW
+     3  PathIsFileSpecA
+     3  PathIsLFNFileSpecA
+     3  PathIsLFNFileSpecW
+     3  PathQuoteSpacesA
+     3  PathRemoveFileSpecA
+     3  PathUnquoteSpacesA
+     3  RegisterUserApiHook
+     3  D3DKMTCheckMultiPlaneOverlaySupport
+     3  D3DKMTPresentMultiPlaneOverlay
+     3  D3DKMTOpenResourceFromNtHandle
+     3  D3DKMTCheckMultiPlaneOverlaySupport2
+     3  D3DKMTPresentMultiPlaneOverlay2
+     3  D3DKMTRemoveSurfaceFromSwapChain
+     3  GetClassNameA
+     3  D3DKMTGetMultiPlaneOverlayCaps
+     3  SymGetSourceFileChecksumW
+     3  SymGetSourceFileFromTokenW
+     3  SymGetSourceFileTokenW
+     3  CoCreateInstanceFromApp
+     3  CoGetInstanceFromIStorage
+     3  DllDebugObjectRPCHook
+     3  ExcelMacrosheet
+     3  NtCreatePrivateNamespace
+     3  NtOpenPrivateNamespace
+     3  Software\Microsoft\LanguageOverlay
+     3  Please consider cleaning your cache* directory. (<debugger install directory>\sym)
+     3  Program Files\WindowsApps\Microsoft.XboxGamingOverlay_2.34.28001.0_x64__8wekyb3d8bbwe\GameBar.exe
+     3  \Device\HarddiskVolume4\Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_fa50a878363b0cec\FnHotkeyCapsLKNumLK.exe
+     2  api-ms-onecoreuap-print-render-l1-1-0
+     2  printrenderapihost.dllapi-ms-win-appmodel-identity-l1-2-0
+     2  api-ms-win-core-heap-obsolete-l1-1-0
+     2  api-ms-win-core-localization-obsolete-l1-1-0
+     2  api-ms-win-core-localization-obsolete-l1-3-0
+     2  api-ms-win-core-namespace-ansi-l1-1-0
+     2  api-ms-win-core-namespace-l1-1-0
+     2  api-ms-win-core-processtopology-obsolete-l1-1-1
+     2  api-ms-win-core-psapi-obsolete-l1-1-0
+     2  api-ms-win-core-shlwapi-obsolete-l1-1-0
+     2  api-ms-win-core-shlwapi-obsolete-l1-2-0
+     2  api-ms-win-core-string-obsolete-l1-1-1
+     2  api-ms-win-deprecated-apis-obsolete-l1-1-0
+     2  api-ms-win-eventing-obsolete-l1-1-0
+     2  user32.dllapi-ms-win-ntuser-ie-window-l1-1-0
+     2  api-ms-win-obsolete-localization-l1-1-0
+     2  api-ms-win-obsolete-psapi-l1-1-0
+     2  api-ms-win-obsolete-shlwapi-l1-1-0
+     2  api-ms-win-shcore-obsolete-l1-1-0
+     2  api-ms-win-shell-namespace-l1-1-0
+     2  fveapi.dllext-ms-win-gaming-gamechatoverlay-l1-1-0
+     2  gamechatoverlayext.dllext-ms-win-gaming-xblgamesave-l1-1-0
+     2  ext-ms-win-gdi-render-l1-1-0
+     2  languageoverlayutil.dll
+     2  ext-ms-win-rtcore-ntuser-window-ansi-l1-1-0
+     2  ext-ms-win-rtcore-ntuser-window-l1-1-0
+     2  ext-ms-win-shell-comctl32-window-l1-1-0
+     2  Faltan %{size} de espacio en el disco 
+     2  espace sur le disque 
+     2  bottomupaslr
+     2  Link Window
+     2  TTBHook_TaskViewMonitor
+     2  GameOverlay
+     2  Window Class
+     2  NamespaceTreeControl
+     2  Task Host Window
+     2  NVIDIA GeForce Overlay
+     2  NVIDIA GeForce Overlay DT
+     2  Bluetooth Namespace
+     2  SteamNoOverlayUIDrawing=1
+     2  Easy Anti-Cheat
+     2  (Go Daddy Class 2 Certification Authority
+     2  .Class 3 Public Primary Certification Authority0
+     2  gpu Device Class 7ff6ff237058
+     2  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Certificates\runtime.conf
+     2  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Certificates\base.bin
+     2  Easy Anti-Cheat (Epic Online Services)
+     2  ENABLE_VK_LAYER_VALVE_steam_overlay_1
+     2  #vendor NVIDIA Corporation
+     2  LAYER
+     2  layer
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/de_de.cfg
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/zh_cn.cfg
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/vi_vn.cfg
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/ja_ja.cfg
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/Certificates/runtime.conf
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/ru_ru.cfg
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/th_th.cfg
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/Certificates/base.cer
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/Licenses/Licenses.txt
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/nl_nl.cfg
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/Licenses/Apache-2.0.txt
+     2  /native_client/9a99f8fc-145100/EasyAntiCheat/EasyAntiCheat_EOS_Setup.exe
+     2  NVIDIA Overlay.exexe
+     2  MouseSpeed
+     2  Render
+     2  uniform bool bFlipRendering;
+     2     if ( bFlipRendering )
+     2  GameOverlayRenderer.dll
+     2  Bottom
+     2  Microsoft\Internet Explorer\XMLNamespace
+     2  `generic-class-parameter-
+     2  class 
+     2  NVIDIA Web Helper.exe
+     2  ext-ms-win-ntuser-window-l1-1-1.dll
+     2  ext-ms-win-ntuser-window-l1-1-0.dll
+     2  ImageList_SetOverlayImage
+     2  SourceFile   - '%ws'
+     2  ResourceFile
+     2  resourceFileName
+     2  .NTamd64
+     2  Access must be made on the ASTA thread that created the window
+     2  The application window is in a closed state
+     2  api-ms-win-shcore-obsolete-l1-1-0.dll
+     2  ext-ms-win-ntuser-window-l1-1-0
+     2  StatementCache.Lifespan
+     2  CacheSpill
+     2  (No kernel debugger is present.) Respond with:
+     2  Unrecognized response.
+     2  NavigationClient (TaskID=%1) - OnShellHookMessage HWND=%2
+     2  CoreUI SessionLayer (Type=%1) (visibleSessionInstanceId=%2) - SetVisibleTask from (TaskID=%3) to (TaskID=%4) Setting Window (WindowID=%5) SetVisible (%6)
+     2  Layer tag w/o a name
+     2  Cannot read the name of the layer tag
+     2  Layer found but runtime platforms do not match.
+     2  Failed to convert 0x%lx to layer ref
+     2  Failed to add the layer: layer count exceeded, tiExe was 0x%lx
+     2  Failed to get layer from 0x%lx
+     2  Failed to add the match: layer count exceeded, trLayer was 0x%lx
+     2  Hit max layer limit at %d
+     2  SdbOpenApphelpResourceFile
+     2  SE_GetHookAPIs
+     2  SE_COM_AddHook
+     2  SE_COM_HookObject
+     2  SE_COM_HookInterface
+     2  SE_WINRT_AddHook
+     2  SE_WINRT_HookObject
+     2  SE_CALLBACK_AddHook
+     2  SE_AddHookset
+     2  ThemeInitApiHook
+     2  OverlayMaxRGBPlanes
+     2  OverlayMaxYUVPlanes
+     2  OverlayCaps
+     2  SrcRect.bottom
+     2  DstRect.bottom
+     2  ClipRect.bottom
+     2  PowerWriteIconResourceSpecifier
+     2  CM_PROB_USED_BY_DEBUGGER
+     2  CloseSpoolFileHandle
+     2  WcsGetDefaultRenderingIntent
+     2  rtsssrrrrr
+     2  SIAMDB
+     2  responseHeaders
+     2  CertAddRefServerOcspResponse
+     2  CertAddRefServerOcspResponseContext
+     2  CertCloseServerOcspResponse
+     2  CertFreeServerOcspResponseContext
+     2  CertGetServerOcspResponseContext
+     2  CertOpenServerOcspResponse
+     2  HTTPResponseHeadersInfo
+     2  OCSPResponse
+     2  OCSP_SUCCESSFUL_RESPONSE
+     2  OCSP_MALFORMED_REQUEST_RESPONSE
+     2  OCSP_INTERNAL_ERROR_RESPONSE
+     2  OCSP_TRY_LATER_RESPONSE
+     2  OCSP_SIG_REQUIRED_RESPONSE
+     2  OCSP_UNAUTHORIZED_RESPONSE
+     2  CRYPTNET_URL_CACHE_RESPONSE_NONE
+     2  CRYPTNET_URL_CACHE_RESPONSE_HTTP
+     2  responseType
+     2  responseValidated
+     2  URLCacheResponseInfo
+     2  CONTEXT_OID_OCSP_RESP
+     2  SrvOcspRespMinValiditySeconds
+     2  SrvOcspRespUrlRetrievalTimeoutMilliseconds
+     2  SrvOcspRespMaxBeforeNextUpdateSeconds
+     2  SrvOcspRespMinBeforeNextUpdateSeconds
+     2  SrvOcspRespMinAfterNextUpdateSeconds
+     2  REASON_OCSP_RESPONSE_RETRIEVAL_ERROR
+     2  REASON_OCSP_RESPONSE_NOT_FRESH
+     2  NtGdiDdDDICheckMultiPlaneOverlaySupport
+     2  NtGdiDdDDICheckMultiPlaneOverlaySupport2
+     2  NtGdiDdDDICheckMultiPlaneOverlaySupport3
+     2  NtGdiDdDDICreateOverlay
+     2  NtGdiDdDDIDestroyOverlay
+     2  NtGdiDdDDIFlipOverlay
+     2  NtGdiDdDDIGetMultiPlaneOverlayCaps
+     2  NtGdiDdDDIGetOverlayState
+     2  NtGdiDdDDIOpenResourceFromNtHandle
+     2  NtGdiDdDDIPresentMultiPlaneOverlay
+     2  NtGdiDdDDIPresentMultiPlaneOverlay2
+     2  NtGdiDdDDIPresentMultiPlaneOverlay3
+     2  NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName
+     2  NtGdiDdDDIRemoveSurfaceFromSwapChain
+     2  NtGdiDdDDIRender
+     2  NtGdiDdDDIUpdateOverlay
+     2  NtMITSetInputObservationState
+     2  NtQueryCompositionSurfaceRenderingRealization
+     2  Sym.RegNamespace
+     2  Microsoft.Windows.DebuggingTools.DebuggerEngine
+     2          name="Microsoft.Windows.DebuggersAndTools"
+     2          processorArchitecture="amd64"
+     2    <description>Windows Debuggers and Tools</description>
+     2  D3DKMTCheckMultiPlaneOverlaySupport3
+     2  D3DKMTCreateOverlay
+     2  D3DKMTDestroyOverlay
+     2  D3DKMTFlipOverlay
+     2  D3DKMTGetOverlayState
+     2  D3DKMTPresentMultiPlaneOverlay3
+     2  D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName
+     2  WIN32U.NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName
+     2  D3DKMTUpdateOverlay
+     2  DeregisterShellHookWindow
+     2  InitDManipHook
+     2  NotifyOverlayWindow
+     2  RIMAddInputObserver
+     2  RIMObserveNextInput
+     2  RIMRemoveInputObserver
+     2  RIMUpdateInputObserverRegistration
+     2  RegisterDManipHook
+     2  RegisterMessagePumpHook
+     2  RegisterServicesProcess
+     2  RegisterShellHookWindow
+     2  SetFeatureReportResponse
+     2  SetMirrorRendering
+     2  SetWindowsHookA
+     2  SetWindowsHookExA
+     2  SetWindowsHookExAW
+     2  SetWindowsHookW
+     2  UnhookWindowsHook
+     2  UnregisterMessagePumpHook
+     2  UnregisterUserApiHook
+     2  forceFocusBasedMouseWheel
+     2  Window Manager
+     2  CMessageCall::RpcSendRequestReceiveResponse
+     2  CAsyncCall::RpcReceiveResponse
+     2  onecore\com\combase\catalog\class.cxx
+     2  6>tIonecore\com\combase\class\compobj.cxx
+     2  onecore\com\combase\class\tls.cxx
+     2  Dispatching call on class factory
+     2  HookSwitchHookEnabledEvent
+     2  onecore\com\combase\class\cocrguid.cxx
+     2  CAsyncCall::RpcSendResponse
+     2  If the issue you are debugging is unrelated to this wait, condition variable timeouts can be disabled for the duration of this function with the following debugger command:
+     2  Unhandled response message type
+     2  IInterfaceFromWindowProp
+     2  IOleInPlaceFrame
+     2  SamDesired
+     2  WinRtClassActivationInfoDebuggerPresent
+     2  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComTreatAsClasses const RegistrationStore::NodeSpec::ComTreatAsClasses,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComTreatAsClassRegistration const RegistrationStore::NodeSpec::ComTreatAsClassRegistration,struct ComTreatAsClassRegistrationEntryProperties,enum ComTreatAsClassRegistrationEntryPropertyFlags>,struct _GUID>::GetChildNameByIndexHelper
+     2  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComTypeLibs const RegistrationStore::NodeSpec::ComTypeLibs,class RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComTypeLib const RegistrationStore::NodeSpec::ComTypeLib,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComTypeLibVersionRegistration const RegistrationStore::NodeSpec::ComTypeLibVersionRegistration,struct ComTypeLibVersionRegistrationEntryProperties,enum ComTypeLibVersionRegistrationEntryPropertyFlags>,struct HSTRING__ *>,struct _GUID>::GetChildNameByIndexHelper
+     2  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComProxyStubs const RegistrationStore::NodeSpec::ComProxyStubs,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComProxyStubRegistration const RegistrationStore::NodeSpec::ComProxyStubRegistration,struct ComProxyStubRegistrationEntryProperties,enum ComProxyStubRegistrationEntryPropertyFlags>,struct _GUID>::GetChildNameByIndexHelper
+     2  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComInterfaces const RegistrationStore::NodeSpec::ComInterfaces,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComInterfaceRegistration const RegistrationStore::NodeSpec::ComInterfaceRegistration,struct ComInterfaceRegistrationEntryProperties,enum ComInterfaceRegistrationEntryPropertyFlags>,struct _GUID>::GetChildNameByIndexHelper
+     2  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComClasses const RegistrationStore::NodeSpec::ComClasses,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComClassRegistration const RegistrationStore::NodeSpec::ComClassRegistration,struct ComClassRegistrationEntryProperties,enum ComClassRegistrationEntryPropertyFlags>,struct _GUID>::GetChildNameByIndexHelper
+     2  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComServers const RegistrationStore::NodeSpec::ComServers,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComServerRegistration const RegistrationStore::NodeSpec::ComServerRegistration,struct ComServerRegistrationEntryProperties,enum ComServerRegistrationEntryPropertyFlags>,unsigned int>::GetChildNameByIndexHelper
+     2  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComGuidIndex const RegistrationStore::NodeSpec::ComGuidIndex,class RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComGuidIndexEntry const RegistrationStore::NodeSpec::ComGuidIndexEntry,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComPackageForGuidIndex const RegistrationStore::NodeSpec::ComPackageForGuidIndex,struct RegistrationStore::EmptyEntryProperties,unsigned int>,struct HSTRING__ *>,struct _GUID>::GetChildNameByIndexHelper
+     2  As user WinRT class activation is only valid for PTCs
+     2  Attempted to RoRegister inproc class %ws
+     2  onecore\com\combase\class\compapi.cxx
+     2  onecore\com\combase\class\memapi.cxx
+     2  onecore\com\combase\class\cogettreatasclass.cpp
+     2  onecore\com\combase\class\hkole32.cxx
+     2  Software\Microsoft\HookOleObject
+     2  InitHookOle
+     2  UninitHookOle
+     2  CAsyncCall::OutofprocServerGetResponseBuffer
+     2  CErrorChannelHook::ClientNotify
+     2  CGIPTable::_RevokeInterfaceFromGlobal
+     2  onecore\com\combase\dcomrem\apartmenttypespecific.cpp
+     2  WinrtAsyncChannelOperation::OnReceivedOutofprocCompletedResponse
+     2  DeliverCrossThreadResponseToSTA
+     2  DeliverCrossThreadResponseToASTA
+     2  DeliverCrossThreadResponseToMTA
+     2  onecore\com\combase\dcomrem\threadtypespecific.cpp
+     2  onecore\com\combase\dcomrem\streamdatareaderwriter.cpp
+     2  A class factory has returned success, but a NULL object
+     2  Pointer to class factory
+     2  Calling Close after Cancel is unnecessary and prone to hangs since Cancel requires a response         from the server and Close is a blocking operation that will wait until Cancel completes.
+     2  CComActivator::DoGetInstanceFromFile
+     2  CComActivator::DoGetInstanceFromStorage
+     2  GetEndPointMapperCrossVmPipeNamespace
+     2  I_RpcSystemHandleTypeSpecificWork
+     2  Error getting class object for CLSID (%ws), IID (%ws) in DLL (%ws): %!HRESULT!
+     2  Access denied: Activatable class: %ws User sid: %ws
+     2  ComMaxStackTracesPerThread
+     2  ComMaxStackTracesPerProcess
+     2  Class:%ws IID:%ws %!HRESULT!
+     2  Cannot determine process window station due to win32k syscall policy
+     2  Sending auto-retry response due to calls from ASTA on the stack
+     2  Sending auto-retry response to Winrt async call (%u calls already nested)
+     2  An unmarshaling policy check was performed due to %ws and the class %ws was rejected
+     2  DeliverWinrtAsyncResponseInClientApartment with param %p
+     2  Entering wait context with reason=%!BLOCKINGREASON!, waiting for TID=%x, all waits alertable=%!bool!, dispatch all calls=%!bool!, window message dispatch=%!WINDOWMESSAGEDISPATCH!
+     2  Leaving wait context with reason=%!BLOCKINGREASON!, waiting for TID=%x, all waits alertable=%!bool!, dispatch all calls=%!bool!, window message dispatch=%!WINDOWMESSAGEDISPATCH!
+     2  NdrGetBaseInterfaceFromStub %ws failed: %!HRESULT!
+     2  NdrCreateServerInterfaceFromStub %ws failed: %!WINERROR!
+     2  Worker thread exiting early due to change in bulk update rate (test hook)
+     2  Cross-apartment RevokeInterfaceFromGlobal to %#x arriving too late
+     2  destroy window outside of UninitMainThreadWnd hwnd:%p message:%d wparam:%Iu
+     2  ->DefWindowProc(window=%p, msg=%d, wparam=%Iu, lparams=%#Ix)
+     2  Missing async response block in response to Winrt async call
+     2  Invalid status in response message
+     2  Scheduled retry of Winrt async call due to auto-retry response
+     2  Malformed ORPCTHAT is response to Winrt async call
+     2  Failed to retrieve serialized WinRT Async result from response headers: %!HRESULT!
+     2  Cannot deliver response to uninitialized ASTA
+     2  Cannot deliver response to uninitialized MTA
+     2  Cannot deliver response to uninitialized STA
+     2  ACID:%ws Current Apt:%d Class Apt:%d
+     2  CLSID:%ws Current Apt:%d Class Apt:%d
+     2  Suspending activatable class %ws
+     2  Successfully read class entry (PackageId=%S, CLSID=%ws): DisplayName=%S
+     2  Missing class entry (PackageId=%S, CLSID=%ws)
+     2  Corrupt class entry (PackageId=%S, CLSID=%ws): Missing properties %#x, invalid properties %#x
+     2  Failure reading class entry (PackageId=%S, CLSID=%ws): %!HRESULT!
+     2  Corrupt class entry (PackageId=%ws, CLSID=%ws): surrogate server classes must have DllPath
+     2  Corrupt class entry (PackageId=%ws, CLSID=%ws): surrogate server classes must have Threading
+     2  WER/CrashAPI:%u: ERROR Stringcchcopy failed while copying the debugger path 0x%x
+     2  WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.Available: %u
+     2  WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.AutoEnabled: %u
+     2  WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.Protected: %u
+     2  WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.ProtectionLevel: %08X
+     2  WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.Debugger: %S
+     2  WER/CrashAPI:%u: ERROR StringCchPrintf failed while printing the debugger path with 0x%x
+     2  WER/CrashAPI:%u: ERROR StringCchPrintf failed while printng the debugger commandline with 0x%x
+     2  WER/CrashAPI:%u: ERROR Debugger spawn failed: 0x%x
+     2  CheckForReadOnlyResourceFilter
+     2  CreateJobSet
+     2  CreatePrivateNamespaceA
+     2  OpenPrivateNamespaceA
+     2  ReplaceFile
+     2  ReplaceFileA
+     2  WerpGetDebugger
+     2  BasepAdjustObjectAttributesForPrivateNamespace
+     2  api-ms-win-core-namespace-l1-1-0.dll
+     2  DebuggerProtectionLevel
+     2  ProtectedDebugger
+     2  NamespaceCallout
+     2  SupportedNameSpace
+     2  Ws2NameSpaceInstallation
+     2  NameSpace
+     2  NameSpace_Catalog5
+     2  NSJOB::SetJobState
+     2  Current_NameSpace_Catalog
+     2  WSAEnumNameSpaceProvidersA
+     2  WSAEnumNameSpaceProvidersExA
+     2  WSAEnumNameSpaceProvidersExW
+     2  WSAEnumNameSpaceProvidersW
+     2  WSAGetServiceClassNameByClassIdA
+     2  WSAGetServiceClassNameByClassIdW
+     2  WSAUnhookBlockingHook
+     2  WSCEnumNameSpaceProviders32
+     2  WSCEnumNameSpaceProvidersEx32
+     2  WSCInstallNameSpace
+     2  WSCInstallNameSpace32
+     2  WSCInstallNameSpaceEx
+     2  WSCInstallNameSpaceEx2
+     2  WSCInstallNameSpaceEx32
+     2  WSCUnInstallNameSpace
+     2  WSCUnInstallNameSpace32
+     2  WSCUnInstallNameSpaceEx2
+     2  NameSpace_Callout
+     2  Wow64PrepareForDebuggerAttach
+     2  MapAndVerifyResourceFileFailure
+     2  SXS: %s() - Caller passed meaningless flags/class combination (0x%08lx/0x%08lx)
+     2  SXS: %s() - caller asked for unknown information class %lu
+     2  LdrpLoadResourceFromAlternativeModule
+     2  ForceFlags
+     2  NtDeletePrivateNamespace
+     2  RtlIsCloudFilesPlaceholder
+     2  RtlOwnerAcesPresent
+     2  RtlQueryPerformanceFrequency
+     2  RtlpGetDeviceFamilyInfoEnum
+     2  RtlpWow64CtxFromAmd64
+     2  RtlpWow64GetContextOnAmd64
+     2  RtlpWow64SetContextOnAmd64
+     2  ZwCreateJobSet
+     2  ZwCreatePrivateNamespace
+     2  ZwDeletePrivateNamespace
+     2  ZwOpenPrivateNamespace
+     2  LanguageOverlayKeyName
+     2  OverlayPackages
+     2  DeviceForm
+     2  Kernel-OneCore-DeviceFamilyID
+     2  PreferredUILanguagesPending
+     2  Wow64 Emulation Layer
+     2  NT Layer DLL
+     2  Debugger handled exception
+     2  Debugger continued
+     2  An exception is raised so a debugger can load, unload or track symbols and breakpoints within these 16-bit segments.
+     2  Debugger will reply later.
+     2  Debugger cannot provide handle.
+     2  Debugger terminated thread.
+     2  Debugger terminated process.
+     2  Debugger got control C.
+     2  Debugger received RIP exception.
+     2  Debugger received control break.
+     2  Debugger command communication exception.
+     2  {Kernel Debugger Awakened}
+     2  the system debugger was awakened by an interrupt.
+     2  Debugger did not handle the exception.
+     2  {Display Driver Stopped Responding and recovered}
+     2  The specified information class is not a valid information class for the specified object.
+     2  The specified information record length does not match the length required for the specified information class.
+     2  The validation information class requested was invalid.
+     2  The network responded incorrectly.
+     2  The network transport on your computer has closed a network connection because it had to wait too long for a response from the remote computer.
+     2  The transport timed out a request waiting for a response.
+     2  The transport did not receive a release for a pending response.
+     2  The transport had previously responded to a transaction request.
+     2  The parameter(s) passed to the server in the client/server shared memory window were invalid. Too much data may have been put in the shared memory window.
+     2  The transport connection was gracefully closed.
+     2  The contacted server does not support the indicated part of the DFS namespace.
+     2  The application failed to initialize because the window station is shutting down.
+     2  The requested operation did not satisfy one or more constraints associated with the class of the object.
+     2  The directory service detected an attempt to modify the object class of an object.
+     2  Copy protection error - The given DVD's region does not correspond to the
+     2  Debugger Inactive: Windows may have been started without kernel debugging enabled.
+     2  The requested operation is out of order with respect to other operations.
+     2  The remote server sent an invalid response for a file being opened with Client Side Encryption.
+     2  An attempt was made to modify both a KERNEL and normal Extended Attribute (EA) in the same operation.
+     2  The device is not responding and cannot be safely removed.
+     2  The device is unresponsive.
+     2  You can't connect to the file share because it's not secure. This share requires the obsolete SMB1 protocol, which is unsafe and could expose your system to attack.
+     2  A run level switch agent did not respond within the specified timeout.
+     2  Debugger did not perform a state change.
+     2  Debugger has found the application is not idle.
+     2  The modem did not respond to the command sent to it.
+     2  The client failed to respond to the server connect message.
+     2  The Terminal Server security layer detected an error in the protocol stream and has disconnected the client.
+     2  The caller has called a response API, but the response is not expected because the TM did not issue the corresponding request to the caller.
+     2  The object (file, stream, link) corresponding to the handle has been deleted by a transaction savepoint rollback.
+     2  The transaction outcome is unavailable because the resource manager responsible for it has disconnected.
+     2  The object specified could not be created or opened, because its associated TransactionManager is not online.  The TransactionManager must be brought fully Online by calling RecoverTransactionManager to recover to the end of its LogFile before objects in its Transaction or ResourceManager namespaces can be opened.  In addition, errors in writing records to its LogFile can cause a TransactionManager to go offline.
+     2  The specified TransactionManager was unable to create the objects contained in its logfile in the Ob namespace. Therefore, the TransactionManager was unable to recover.
+     2  The specified operation could not be performed on this Superior enlistment, because the enlistment was not created with the corresponding completion response in the NotificationMask.
+     2  Window DC is not available for presentation
+     2  Window handle is invalid
+     2  Notifying indirect display UMDF class driver to abandon current swapchain.
+     2  Notifying indirect display UMDF class driver that indirect display device has been stopped.
+     2  System failed to determine a mode that is supported by both the display adapter and the monitor connected to it.
+     2  Specified content geometry transformation is not supported on the respective VidPN present path.
+     2  Specified gamma ramp is not supported on the respective VidPN present path.
+     2  Multi-sampling is not supported on the respective VidPN present path.
+     2  The operating system asynchronously destroyed the monitor which corresponds to this handle because the operating system's state changed. This error typically occurs because the monitor PDO associated with this handle was removed, the monitor PDO associated with this handle was stopped, or a display mode change occurred. A display mode change occurs when windows sends a WM_DISPLAYCHANGE windows message to applications.
+     2  This function cannot find an actual GDI display device which corresponds to the specified GDI display device name.
+     2  The layer does not exist.
+     2  The operation is not supported by the specified layer.
+     2  The action type is not compatible with the layer.
+     2  The raw context or the provider context is not compatible with the layer.
+     2  TPM 1.2: NV_LoadKey blob requires both owner and blob authorization.
+     2  TPM 2.0: The TPM command's commandSize value is inconsistent with contents of the command buffer; either the size is not the same as the bytes loaded by the hardware interface layer or the value is not large enough to hold a command header.
+     2  The TPM is too busy to respond to the command immediately, but the command could be resubmitted at a later time.
+     2  The claim type requested is not supported.
+     2  Processor did not respond within the timeout period.
+     2  IPsec dropped an incoming ESP packet in authenticated firewall mode. This drop is benign.
+     2  The attribute type is not a supported grouping attribute as defined by a higher layer specification.
+     2  $T0 .raSearch = $eip $T0 ^ = $esp $T0 4 + =
+     2  Please consider copying the file to your cache* directory. (<debugger install directory>\sym)
+     2  WinHttpReceiveResponse
+     2  gameoverlayui64.exe
+     2  ProgramData\Dolby\DAX3\RADARHOST\DSRHost.exe
+     2  Program Files (x86)\Steam\gameoverlayui64.exe
+     2  C:\Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_fa50a878363b0cec\FnHotkeyUtility.exe
+     2  Program Files (x86)\EasyAntiCheat_EOS\EasyAntiCheat_EOS.exe
+     2  C:\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\Discord.exe
+     2  C:\Program Files (x86)\EasyAntiCheat_EOS\EasyAntiCheat_EOS.exe
+     2  \Device\HarddiskVolume4\Program Files (x86)\Steam\gameoverlayui64.exe
+     2  C:\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\modules\discord_utils-1\discord_utils\DiscordSystemHelper.exe
+     1  trapper pid 16044, pid=21092 exe='stalzoner.exe' hwnd=0x260a66 class='Window Class' title='STALZONE' size=1600x900), hiding launcher.
+     1      title: "EXENS Launcher",
+     1  GameOverlay_InputEventStream_19280
+     1  GameOverlay_ScreenshotStream_19280
+     1  <VeriSign Class 3 Public Primary Certification Authority - G5.7.3.8
+     1  . Libera espacio para instalar el juego.
+     1  No hay suficiente espacio para instalar el juego. Libera espacio en disco e int
+     1  espace disque est insuffisant pour installer le jeu. Lib
+     1  espace disque et r
+     1  espace pour continuer.
+     1  espace pour installer le jeu.
+     1  GameOverlayRender_PaintCmdStream_19280
+     1  ECTURE=AMD64
+     1  PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 
+     1  C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_5.82.19041.6280_none_792d7c952443c49a\
+     1  C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_5.82.19041.6280_none_792d7c952443c49a\comctl32.dll
+     1  RE=AMD64
+     1  SteamOverlay
+     1  oration\NVIDIA 
+     1  )\NVIDIA Corpor
+     1  PROCESSOR_IDENTIFIER=AMD64 Fami
+     1  96 Stepping 1, AuthenticAMD
+     1  TaskListOverlayWnd
+     1  Worker Window
+     1  CEF-OSC-WIDGET
+     1  Input Switch Message Worker Window
+     1  TScrollingStyleHook.TScrollWindow
+     1  URL Moniker Notification Window
+     1  WindowsForms10.Window.0.app.0.1d70446_r8_ad1
+     1  WindowsForms10.Window.8.app.0.1a0e24_r8_ad1
+     1  WindowsForms10.Window.0.app.0.1a0e24_r8_ad1
+     1  DiscordDesktopOverlayMessagePump
+     1  DiscordDesktopOverlayInputTrap
+     1  Touch Tooltip Window
+     1  ANGLE DisplayVkWin32 0x0000x1ae04420e50 Intermediate Window Class
+     1  WindowsForms10.Window.20808.app.0.1a0e24_r8_ad1
+     1  Shell_LightDismissOverlay
+     1  DUIViewWndClassName
+     1  CefBrowserWindow
+     1  ker Notification Window
+     1  RateChartOverlayWindow
+     1  DWM Notification Window
+     1  MCI command handling window
+     1  GDI+ Window (Explorer.EXE)
+     1  C:\Users\1vvv1\AppData\Local\NVIDIA Corporation\NVIDIA Overlay\CefCache
+     1  y Window
+     1  GDI+ Window (RegOrganizer.exe)
+     1   NVIDIA
+     1  GDI+ Window (FnHotkeyUtility.exe)
+     1  GDI+ Window (SteelSeriesGGEZ.exe)
+     1  GDI+ Window (discord-nowcast.exe)
+     1  Hidden Window
+     1  GDI+ Window (Lightshot.exe)
+     1  C:\Users\1vvv1\AppData\Roaming\discord
+     1  Discord Overlay Input Trap
+     1   - Discord
+     1  - Discord
+     1  } - Discord
+     1  Temp Window
+     1  High-performance NVIDIA processor
+     1  GDI+ Window (Everything.exe)
+     1  bbonDockBottom
+     1  GDI+ Window (prevhost.exe)
+     1  -Dgame_distributor=STEAMdH
+     1   debido a un error inesperado. Puede enviar un informe a los desarrolladores y ayudar a resolver el problema.
+     1  .com/webhook/regiond_realm': 
+     1  . Libera espacio para continuar.
+     1  Rendering mode
+     1  Starting Easy Anti-Cheat:
+     1  Espacio en disco insuficiente
+     1  Installing Easy Anti-Cheat
+     1  Waiting for the game window
+     1  Modo de renderizado
+     1  Esperando la ventana del juego
+     1  Espace disque insuffisant
+     1  Iniciando Easy Anti-Cheat
+     1  Instalando Easy Anti-Cheat
+     1  )Starfield Class 2 Certification Authority5
+     1  .Class 3 Public Primary Certification Authority
+     1  SteelSeriesPrism.exeexe
+     1  )Starfield Class 2 Certification Authority0
+     1  arfield Class 2 Certification Authority0
+     1  )Starfield Class 2 Certification Authority
+     1  (Go Daddy Class 2 Certification Authority0
+     1  (Go Daddy Class 2 Certification Authorit
+     1  GL_ARB_conditional_render_invertedriv
+     1  GL_AMD_seamless_cubemap_per_texture
+     1  GL_AMD_multi_draw_indirectv
+     1  GL_AMD_vertex_shader_layermage
+     1  # Easy Anti-Cheat Localization File
+     1  lbl_body3 = "Easy Anti-Cheat 
+     1  title = "
+     1  error_catalogue_corrupted = "Easy Anti-Cheat Hash 
+     1  error_service_unavailable = "Easy Anti-Cheat 
+     1  error_debugger = "
+     1   Anti-Cheat 
+     1  error_safe_mode = "Easy Anti-Cheat 
+     1  error_http_response = "HTTP 
+     1  success_initialized = "Easy Anti-Cheat 
+     1  success_loaded = "Easy Anti-Cheat 
+     1  error_service_update_timeout = "Easy Anti-Cheat 
+     1  error_service_install_failed = "Easy Anti-Cheat 
+     1  error_service_invalid_signature = "Easy Anti-Cheat 
+     1  error_service_steamruntime = "Easy Anti-Cheat 
+     1  error_encrypted = "Easy Anti-Cheat (
+     1  RenderDoc support is only enabled with 'debug_assertions'
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\es_es.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Certificates\base.cer
+     1  brave.exeesPrism.exe
+     1  EXENS Anti-Cheat Service
+     1  NVIDIA O0+2G
+     1  iced_wgpu::window::compositor device descriptor
+     1  rator class
+     1  MMDeviceEnumerator class
+     1  /webhook
+     1  45100/EasyAntiCheat/Licenses/Apache-2.0.txt
+     1  45100/EasyAntiCheat/Localization/pl_pl.cfg
+     1  ram Files (x86)\EasyAntiCheat_EOS\EasyAntiCheat_EOS.exe"
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\id_id.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\zh_tw.cfg.part
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\pl_pl.cfg*
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\zh_cn.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\pt_br.cfg
+     1  namespace
+     1  AMD_vertex_shader_layer
+     1  AMD_vertex_shader_viewport_index
+     1  blend_support_overlay
+     1  NV_stereo_view_rendering
+     1  isamplerRenderbuffer
+     1  samplerRenderbuffer
+     1  usamplerRenderbuffer
+     1  _out/wddm2_amd64_release/stdlib.cg
+     1  _glstateSpotProperty
+     1  _glstatespotproperty
+     1  struct : _glstateSpotProperty
+     1  sparseTextureGradARB
+     1  sparsetexturegradarb
+     1  fn : sparseTextureGradARB
+     1  faceforward
+     1  fn : faceforward
+     1  nv_stereo_view_rendering
+     1  amd_vertex_shader_layer
+     1  amd_vertex_shader_viewport_index
+     1  texture1DGradARB
+     1  texture1dgradarb
+     1  fn : texture1DGradARB
+     1  texture1DProjGradARB
+     1  texture1dprojgradarb
+     1  fn : texture1DProjGradARB
+     1  texture2DGradARB
+     1  texture2dgradarb
+     1  fn : texture2DGradARB
+     1  texture2DProjGradARB
+     1  texture2dprojgradarb
+     1  fn : texture2DProjGradARB
+     1  texture3DGradARB
+     1  texture3dgradarb
+     1  fn : texture3DGradARB
+     1  texture3DProjGradARB
+     1  texture3dprojgradarb
+     1  fn : texture3DProjGradARB
+     1  textureCubeGradARB
+     1  texturecubegradarb
+     1  fn : textureCubeGradARB
+     1  texture2DRectGradARB
+     1  texture2drectgradarb
+     1  fn : texture2DRectGradARB
+     1  texture2DRectProjGradARB
+     1  texture2drectprojgradarb
+     1  fn : texture2DRectProjGradARB
+     1  shadow1DGradARB
+     1  shadow1dgradarb
+     1  fn : shadow1DGradARB
+     1  shadow1DProjGradARB
+     1  shadow1dprojgradarb
+     1  fn : shadow1DProjGradARB
+     1  shadow2DGradARB
+     1  shadow2dgradarb
+     1  fn : shadow2DGradARB
+     1  shadow2DProjGradARB
+     1  shadow2dprojgradarb
+     1  fn : shadow2DProjGradARB
+     1  shadow2DRectGradARB
+     1  shadow2drectgradarb
+     1  fn : shadow2DRectGradARB
+     1  shadow2DRectProjGradARB
+     1  shadow2drectprojgradarb
+     1  fn : shadow2DRectProjGradARB
+     1  shadowCubeGradARB
+     1  shadowcubegradarb
+     1  fn : shadowCubeGradARB
+     1  texelFetchRenderbuffer
+     1  texelfetchrenderbuffer
+     1  samplerrenderbuffer
+     1  fn : texelFetchRenderbuffer
+     1  isamplerrenderbuffer
+     1  usamplerrenderbuffer
+     1  textureSizeRenderbuffer
+     1  texturesizerenderbuffer
+     1  fn : textureSizeRenderbuffer
+     1  GL_NV_stereo_view_rendering
+     1  GL_AMD_vertex_shader_layer
+     1  input_.14.layer
+     1  @TMP64.layer
+     1  input_.31.layer
+     1  out_.32.layer
+     1  _e209.82.layer
+     1  @TMP118.layer
+     1  Unlabeled bufferPlaced buffer creationUnlabeled texturePlaced texture creationCommitted buffer creationCommitted texture creationUnlabeled acceleration structurePlaced acceleration structure creationCommitted acceleration structure creationvendor\wgpu-hal\src\auxil\renderdoc.rs
+     1  'Could not end RenderDoc frame capture: 
+     1  wgpu_hal::auxil::renderdoc
+     1  )Could not start RenderDoc frame capture: 
+     1  No DXGI output matches the window's monitorMonitorFromWindow failed; cannot identify the window's outputIDXGIFactory4 creation failed
+     1  Microsoft Basic Render Driver
+     1  RenderDoc support is only enabled with 'debug_assertions'NotInScopeInvalidBaseTypeInvalidIndexTypeNegativeIndex
+     1  Pointerbasespace
+     1  CreateCStringWithTrailingBufferTextureAbsMinMaxClampSaturateCosCoshSinSinhTanTanhAcosAsinAtanAtan2AsinhAcoshAtanhRadiansDegreesCeilFloorRoundFractTruncModfFrexpLdexpExpExp2LogLog2PowDotDot4I8PackedDot4U8PackedOuterCrossDistanceLengthNormalizeFaceForwardReflectRefractSignFmaMixStepSmoothStepSqrtInverseSqrtInverseTransposeDeterminantQuantizeToF16CountTrailingZerosCountLeadingZerosCountOneBitsReverseBitsExtractBitsInsertBitsFirstTrailingBitFirstLeadingBitPack4x8snormPack4x8unormPack2x16snormPack2x16unormPack2x16floatPack4xI8Pack4xU8Pack4xI8ClampPack4xU8ClampUnpack4x8snormUnpack4x8unormUnpack2x16snormUnpack2x16unormUnpack2x16floatUnpack4xI8Unpack4xU8XYZWMissingEntryPointTryFromIntErrorInvalidPointerInvalidAddressSpaceInvalidOperand
+     1  ConflictingSwitchCaseConflictingCaseTypeMissingDefaultCaseMultipleDefaultCasesLastCaseFallTroughInvalidStorePointerInvalidStoreTextureactual_tyInvalidStoreValueInvalidStoreTypespointervalueInvalidImageStoreInvalidImageAtomicInvalidImageAtomicFunctionInvalidImageAtomicValue
+     1  called `Result::unwrap()` on an `Err` valueUnexpected GetClientRect failure: please report this error to rust-windowing/winitcargo\registry\src\index.crates.io-1949cf8c6b5b557f\winit-0.30.13\src\platform_impl\windows\window.rs
+     1  failed window creation
+     1  6Setting transparent window is failed. HRESULT Code: 0x
+     1  Setting a menu on a child window is unsupported
+     1  Dinternal error: entered unreachable code: Invalid raw window handle 
+     1  event cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winit-0.30.13\src\platform_impl\windows\window.rs:416winit::platform_impl::windows::windowmessage
+     1  event cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winit-0.30.13\src\platform_impl\windows\window.rs:386
+     1  event cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winit-0.30.13\src\platform_impl\windows\window.rs:1244
+     1  event cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winit-0.30.13\src\platform_impl\windows\window.rs:1349
+     1  tried to access window handle outside of the main thread
+     1  winit::Window::scale_factorwinit::window
+     1  cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winit-0.30.13\src\window.rs
+     1  winit::Window::request_redraw
+     1  winit::Window::pre_present_notify
+     1  winit::Window::inner_size
+     1  winit::Window::inner_position
+     1  winit::Window::outer_position
+     1  winit::Window::request_inner_sizesize
+     1  winit::Window::set_outer_positionposition
+     1  winit::Window::fullscreen
+     1  winit::Window::set_visiblevisible
+     1  winit::Window::focus_window
+     1  winit::Window::is_decorated
+     1  winit::Window::is_maximized
+     1  winit::Window::is_minimized
+     1  winit::Window::set_maximizedmaximized
+     1  winit::Window::set_minimizedminimized
+     1  winit::Window::set_fullscreenfullscreen
+     1  winit::Window::set_decorationsdecorations
+     1  winit::Window::set_ime_allowedallowed
+     1  winit::Window::set_ime_purposepurpose
+     1  winit::Window::set_ime_cursor_area
+     1  winit::Window::request_user_attentionrequest_type
+     1  winit::Window::has_focus
+     1  winit::Window::set_cursor
+     1  winit::Window::set_cursor_grabmode
+     1  winit::Window::set_cursor_visible
+     1  winit::Window::set_cursor_position
+     1  winit::Window::current_monitor
+     1  winit::Window::available_monitors
+     1  1Internal swapchain renderbuffer creation failed: 
+     1  unable to swap buffers.unable to get the device context from window: 
+     1  unable to get the device context from window-
+     1  wgpu Device Class 
+     1  unable to register window classvendor\wgpu-hal\src\gles\conv.rs
+     1  failed to destroy window: 
+     1  unsupported window: 
+     1  GbmWindowHandlegbm_surfaceD1D2D3CubeTypeFlagsAbsMinMaxClampSaturateCosCoshSinSinhTanTanhAcosAsinAtanAtan2AsinhAcoshAtanhRadiansDegreesCeilFloorRoundFractTruncModfFrexpLdexpExpExp2LogLog2PowDotDot4I8PackedDot4U8PackedOuterCrossDistanceLengthNormalizeFaceForwardReflectRefractSignFmaMixStepSmoothStepSqrtInverseSqrtInverseTransposeDeterminantQuantizeToF16CountTrailingZerosCountLeadingZerosCountOneBitsReverseBitsExtractBitsInsertBitsFirstTrailingBitFirstLeadingBitPack4x8snormPack4x8unormPack2x16snormPack2x16unormPack2x16floatPack4xI8Pack4xU8Pack4xI8ClampPack4xU8ClampUnpack4x8snormUnpack4x8unormUnpack2x16snormUnpack2x16unormUnpack2x16floatUnpack4xI8Unpack4xU8 index out of bounds: the len is 
+     1  InvalidPointerToUnsizedbasespaceInvalidDataInvalidArrayBaseTypeMatrixElementNotFloatUnsupportedSpecializedArrayLength
+     1  TEXTURE_BINDINGSTORAGE_BINDINGRENDER_ATTACHMENTTRANSIENT_ATTACHMENT
+     1  SHADER_FLOAT32_ATOMICTEXTURE_FORMAT_16BIT_NORMTEXTURE_COMPRESSION_ASTC_HDRTEXTURE_ADAPTER_SPECIFIC_FORMAT_FEATURESPIPELINE_STATISTICS_QUERYTIMESTAMP_QUERY_INSIDE_ENCODERSTIMESTAMP_QUERY_INSIDE_PASSESMAPPABLE_PRIMARY_BUFFERSTEXTURE_BINDING_ARRAYBUFFER_BINDING_ARRAYSTORAGE_RESOURCE_BINDING_ARRAYSAMPLED_TEXTURE_AND_STORAGE_BUFFER_ARRAY_NON_UNIFORM_INDEXINGSTORAGE_TEXTURE_ARRAY_NON_UNIFORM_INDEXINGPARTIALLY_BOUND_BINDING_ARRAYMULTI_DRAW_INDIRECT_COUNTADDRESS_MODE_CLAMP_TO_ZEROADDRESS_MODE_CLAMP_TO_BORDERPOLYGON_MODE_LINEPOLYGON_MODE_POINTCONSERVATIVE_RASTERIZATIONVERTEX_WRITABLE_STORAGECLEAR_TEXTUREMULTIVIEWVERTEX_ATTRIBUTE_64BITTEXTURE_ATOMICTEXTURE_FORMAT_NV12TEXTURE_FORMAT_P010EXTERNAL_TEXTUREEXPERIMENTAL_RAY_QUERYSHADER_F64SHADER_I16SHADER_EARLY_DEPTH_TESTSHADER_INT64SUBGROUPSUBGROUP_VERTEXSUBGROUP_BARRIERPIPELINE_CACHESHADER_INT64_ATOMIC_MIN_MAXSHADER_INT64_ATOMIC_ALL_OPSVULKAN_GOOGLE_DISPLAY_TIMINGVULKAN_EXTERNAL_MEMORY_WIN32VULKAN_EXTERNAL_MEMORY_FDVULKAN_EXTERNAL_MEMORY_DMA_BUFTEXTURE_INT64_ATOMICUNIFORM_BUFFER_BINDING_ARRAYSEXPERIMENTAL_MESH_SHADEREXPERIMENTAL_RAY_HIT_VERTEX_RETURNEXPERIMENTAL_MESH_SHADER_MULTIVIEWEXTENDED_ACCELERATION_STRUCTURE_VERTEX_FORMATSPASSTHROUGH_SHADERSSHADER_BARYCENTRICSSELECTIVE_MULTIVIEWEXPERIMENTAL_MESH_SHADER_POINTSMULTISAMPLE_ARRAYEXPERIMENTAL_COOPERATIVE_MATRIXSHADER_PER_VERTEXSHADER_DRAW_INDEXACCELERATION_STRUCTURE_BINDING_ARRAYMEMORY_DECORATION_COHERENTMEMORY_DECORATION_VOLATILEEXPERIMENTAL_RAY_TRACING_PIPELINES
+     1  DEPTH_CLIP_CONTROLDEPTH32FLOAT_STENCIL8TEXTURE_COMPRESSION_BCTEXTURE_COMPRESSION_BC_SLICED_3DTEXTURE_COMPRESSION_ETC2TEXTURE_COMPRESSION_ASTCTEXTURE_COMPRESSION_ASTC_SLICED_3DTIMESTAMP_QUERYINDIRECT_FIRST_INSTANCESHADER_F16RG11B10UFLOAT_RENDERABLEBGRA8UNORM_STORAGEFLOAT32_FILTERABLEFLOAT32_BLENDABLEDUAL_SOURCE_BLENDINGCLIP_DISTANCESIMMEDIATESPRIMITIVE_INDEX
+     1  failed to query (old) inner window area
+     1  cannot use OS memory since it is too large with respect to the maximum object size (size %zu MiB, meta-info slices %zu, maximum object slices are %zu)
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Settings.json
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/ar_sa.cfg
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/zh_tw.cfg
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/SplashScreen.png
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/tr_tr.cfg
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/en_us.cfg
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/cs_cz.cfg
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/pl_pl.cfg
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/nl_nl.cfg0
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/ar_sa.cfg0
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/cs_cz.cfgT.txt
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/en_us.cfg0
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/es_es.cfgG
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/fr_fr.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Licenses\MIT.txt9
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/de_de.cfgG
+     1  8fc-145100/EasyAntiCheat/Localization/pl_pl.cfg
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/es_es.cfg
+     1  2026-12-12T10:51:53.185017100+07:00AntiCheat/Localization/zh_tw.cfg
+     1  2026-12-12T10:51:53.190617600+07:00AntiCheat/Certificates/base.cer
+     1  /native_client/9a99f8fc-145100/EasyAntiCheat/Localization/ar_sa.cfgG
+     1  2026-12-12T10:51:53.190703500+07:00AntiCheat/Localization/cs_cz.cfg
+     1  NVIDIA GeForce GTX 1650/PCIe/SSE2
+     1  GL_ARB_conditional_render_inverted
+     1  GL_AMD_seamless_cubemap_per_texture9<?BE3
+     1  GL_AMD_vertex_shader_layerg
+     1  GL_AMD_multi_draw_indirects
+     1  NVIDIA 6@m
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Licenses\Apache-2.0.txt
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Licenses\Licenses.txt
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\ar_sa.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\cs_cz.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\de_de.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\en_us.cfg
+     1  eat/Settings.json, EasyAntiCheat/S
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\th_th.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\ja_ja.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\fr_fr.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\ko_kr.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\nl_nl.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\vi_vn.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\zh_tw.cfg
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\de_de.cfg.part
+     1  NVIDIA Overlay.exece.exe
+     1  NVIDIA Overlay.exexeexe
+     1  GL_NV_path_renderingsit
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat\Localization\ru_ru.cfg.part
+     1  gameoverlayui64.exee
+     1  AMD_VK_PIPELINE_CACHE_PATH
+     1  D:\SteamLibrary\steamapps\common\STALZONE\EasyAntiCheat
+     1  brave.exet.exe\NVIDIA CoRP
+     1  brave.exexe\NVIDIA Corpo.P
+     1  AMD_VK_USE_PIPELINE_CACHE
+     1      out_.layer = input_
+     1      _vs2fs_location3 = _e209.layer;
+     1  Discord.exelay.exee
+     1  Discord.exeer.exexements.
+     1  SteelSeriesPrism.exexey
+     1  NVIDIA Overlay.exe.exe
+     1  NVIDIA Overlay.exeee
+     1  Discord.exelay.exeeeATH
+     1  EasyAntiCheat_EOS.exexe
+     1  discord-nowcast.exe?
+     1  NVIDIA Overlay.exeR
+     1  Discord.exer.exeexe
+     1  d-Cheat 
+     1  Discord.
+     1    "title": "STALCRAFT: X",
+     1   #    - https://sourceforge.net/project/?group_id=1519
+     1   #  must include both the above copyright notice and the following
+     1  AMD_VK_PIPELINE_CA
+     1  "C:\Program Files (x86)\EasyAntiCheat_EOS\EasyAntiCheat_EOS.exe"
+     1  EXENS Anticheat Launcher
+     1  WriteAccelerationStructuresPropertiesKHR
+     1  imagehook.dll
+     1  C:\buildworker\steam_rel_client_win64\build\src\overlay\common\renderer\asynccaptured3d.cpp
+     1  CD3D9ScaleToNV12 failed to set up render-state function pointers
+     1  CD3D10ScaleToNV12 couldn't create render target: 0x%x
+     1  CD3D10ScaleToNV12 couldn't create render target view: 0x%x
+     1  CD3D11ScaleToNV12 couldn't create render target: 0x%x
+     1  CD3D11ScaleToNV12 couldn't create render target view: 0x%x
+     1  %s couldn't create render target: 0x%x
+     1  %s couldn't create render target view: 0x%x
+     1  CD3D11SharedTextureCapture couldn't create render target view: 0x%x
+     1  CD3D11SharedTextureCapture couldn't create UV render target view: 0x%x
+     1  SteamOverlayGameId
+     1  Detected hot-key via base input, now requesting overlay %s
+     1  ESC press detected, requesting overlay disable
+     1  `anonymous-namespace'::untaggedHandle
+     1  Failed hooking kernelbase free library calls
+     1  Failed hooking free library calls
+     1  CBaseOverlayRenderer
+     1  Failed opening D3D10Overlay.fxo for reading
+     1  Couldn't get Render technique from effect
+     1  Creating D3D10 renderer
+     1  No renderer for this device
+     1  DeleteD3D10RendererForSwapChain called for: %p
+     1  No renderer for this swap chain
+     1  CD3D11Renderer::BCreateShadersIfNeeded failed to create vertex shader: 0x%x
+     1  CD3D11Renderer::BCreateShadersIfNeeded failed to create quad pixel shader: 0x%x
+     1  CD3D11Renderer::BCreateShadersIfNeeded failed to create quad SRGB pixel shader: 0x%x
+     1  CD3D11Renderer::BCreateShadersIfNeeded failed to create quad scRGB pixel shader: 0x%x
+     1  CD3D11Renderer::BCreateShadersIfNeeded failed to create quad PQ pixel shader: 0x%x
+     1  CD3D11Renderer::EnsureHDRConstantBufferUpToDate failed to create cbuffer: 0x%x
+     1  CD3D11Renderer::EnsureHDRConstantBufferUpToDate failed to map cbuffer: 0x%x
+     1  Creating D3D11 renderer
+     1  DeleteD3D11RendererForSwapChain called for: %p
+     1  CD3D12Capture - no renderable NV12 surface, leaving the YUV conversion to the CPU
+     1  CD3D12Renderer::ValveTakeScreenshot - back buffer index %u out of range
+     1  CD3D12Renderer::ValveTakeScreenshot - initializing native D3D12 capture
+     1  CD3D12Renderer::ValveTakeScreenshot - failed initializing native D3D12 capture
+     1  CD3D12Renderer - swap chain %p: %u buffers, %ux%u, format %d, %u sample(s), swap effect %d (%s), flags 0x%x, %s
+     1  No current frame render target data in ValveRestoreRenderState
+     1  Detected device removed at end of overlay frame
+     1  ?Creating D3D12 renderer
+     1  DeleteD3D12RendererForSwapChain called for: %p
+     1  Creating D3D3 renderer
+     1  OverlayHookD3D3 called!
+     1  Failed to get render target surface description
+     1  Failed to get render target surface
+     1  Creating D3D7 renderer
+     1  Failed to create render target to copy multisampled surface to!
+     1  Failed GetRenderTargetData()
+     1  Game focus window lost input focus, minimizing
+     1  Creating D3D8 renderer
+     1  Failed creating real d3d8 interface during hooked Direct3dCreate8 call, game will probably crash
+     1  IWrapIDirect3D8::CreateDevice hook called!
+     1  hookDirect3DCreate9Ex called
+     1  Failed creating real d3d9ex interface during hooked Direct3dCreate9Ex call, game will probably crash
+     1  IWrapIDirect3D9Ex::CreateDeviceEx hook called (type: %d, behavior flags: %x!)
+     1  IWrapIDirect3D9Ex::CreateDevice hook called (type: %d, behavior flags: %x!)
+     1  Creating D3D9Ex renderer
+     1  Creating D3D9 renderer
+     1  D3D9Device_SetRenderStateTS
+     1  D3D9Device_SetRenderState
+     1  Unhooking state methods
+     1  hookDirect3DCreate9 called
+     1  Failed creating real d3d9 interface during hooked Direct3dCreate9 call, game will probably crash
+     1  IWrapIDirect3D9::CreateDevice hook called (type: %d, behavior flags: %x!)
+     1  Detected Windows 10 apphelp.dll redirection, resetting DirectDraw hooks
+     1  hookDirectDrawCreate was called
+     1  Failed creating real direct draw interface during hooked DirectDrawCreate call, game will probably crash
+     1  hookDirectDrawCreateEx was called
+     1  Querying hooked IDirectDraw for IDirectDraw interface
+     1  Querying hooked IDirectDraw for IDirectDraw2 interface
+     1  Querying hooked IDirectDraw for IDirectDraw4 interface
+     1  Querying hooked IDirectDraw for IDirectDraw7 interface
+     1  Querying hooked IDirectDraw for IDirect3D interface, unsupported
+     1  Querying hooked IDirectDraw for IDirect3D2 interface, unsupported
+     1  Querying hooked IDirectDraw for IDirect3D3 interface, unsupported
+     1  Querying hooked IDirectDraw7 for IDirect3D7 interface
+     1  Querying hooked IDirectDraw for IDirect3D7 interface, failed to get IDirectDraw7
+     1  Querying hooked IDirectDraw for unknown interface {%s}
+     1  CDirectDrawRenderer::SetCooperativeLevel(): hWnd = 0x%p, fullscreen = %s
+     1  Failed allocating memory during hooking: %d
+     1  Could not find page for trampoline in +/- 2GB range of function to hook
+     1  Aborting HookFunc because pRealFunctionAddr is null
+     1  Aborting HookFunc because pHookFunctionAddr is null
+     1  Warning: hook target starting at %#p covers a non-executable page
+     1  Warning: hook target starting at %#p begins with uncoditional 2-byte jump, skipping
+     1  Warning: hook target starting at %#p contains early RET
+     1  GameOverlayRender_DetourErrorStream
+     1  Copied more than MAX_HOOKED_FUNCTION_PREAMBLE_LENGTH bytes to make room for E9 jmp of 5 bytes?  Bad opcode parsing?
+     1  Warning: VirtualProtect call failed during hook attempt
+     1  Warning: VirtualProtect (2) call failed during hook attempt
+     1  WriteProcessMemory() call failed trying to overwrite first 5 bytes of function body during hook
+     1  FlushInstructionCache() call failed trying to overwrite first 5 bytes of function body during hook
+     1  Warning: VirtualProtect (2) call failed to restore protection flags during hook attempt
+     1  Warning: VirtualProtect call failed to restore protection flags during hook attempt
+     1  Warning: Function we had previously hooked now appears unhooked.
+     1  Trying to hook when already detoured to target addr (by E9)
+     1  Trying to hook when already detoured to target addr (by FF 25)
+     1  Found a hooked function in now unloaded module, removing from map.
+     1  Aborting UnhookFunc because pRealFunctionAddr is null
+     1  Aborting UnhookFunc because pRealFunctionAddr is not hooked
+     1  UnhookFunc not restoring original bytes - function is unmapped
+     1  UnhookFunc not restoring original bytes - jump instruction not found
+     1  UnhookFunc not restoring original bytes - jump target has changed
+     1  Warning: VirtualProtect call failed during unhook
+     1  Warning: VirtualProtect (2) call failed during unhook
+     1  Warning: VirtualProtect (2) call failed to restore protection flags during unhook
+     1  Warning: VirtualProtect call failed to restore protection flags during unhook
+     1  Aborting UnhookFunc because pRelocFunctionAddr is null
+     1  Aborting UnhookFuncByRelocAddr because no matching function is hooked
+     1  DirectInputCreateA hook called
+     1  Failed creating real dinput interface during hooked DirectInputCreateA call, game will probably crash
+     1  DirectInputCreateW hook called
+     1  Failed creating real dinput interface during hooked DirectInputCreateW call, game will probably crash
+     1  Detected hot-key via dinput7 (unbuffered), now requesting overlay %s
+     1  Detected hot-key via dinput7 (buffered), now requesting overlay %s
+     1  PIDVIDDirectInput8Create hook called, %p
+     1  Failed creating real dinput8 interface during hooked DirectInput8Create call, game will probably crash
+     1  GDetected hot-key via dinput8 (unbuffered), now requesting overlay %s
+     1  Detected hot-key via dinput8 (buffered), now requesting overlay %s
+     1  DXGIFactory2_CreateSwapChain already hooked via IDXGIFactory or IDXGIFactory1
+     1  DXGIFactory2_CreateSwapChain points to another module, skipping hooks
+     1  hookCreateDXGIFactory called
+     1  Hooking vtable for factory
+     1  DXGIFactory_CreateSwapChain already hooked via IDXGIFactory1 or IDXGIFactory2
+     1  DXGIFactory_CreateSwapChain points to another module, skipping hooks
+     1  hookCreateDXGIFactory1 called
+     1  DXGIFactory1_CreateSwapChain already hooked via IDXGIFactory or IDXGIFactory2
+     1  DXGIFactory1_CreateSwapChain points to another module, skipping hooks
+     1  hookCreateDXGIFactory2 called
+     1  Unknown guid {%s} is not an IDXGIFactory2, cannot be hooked
+     1  Hooking vtable for device
+     1  SteamOverlayDisableDX12
+     1  Hooking vtable for swap chain
+     1  Hooking vtable for swap chain1
+     1  Hooking vtable for swap chain3
+     1  Hooking GameInput v4.0
+     1  Hooking GameInput v3.0
+     1  Hooking GameInput v2.0
+     1  Hooking GameInput v1.1
+     1  Hooking GameInput v1.0
+     1  hookGameInputCreate called
+     1  hookGameInputInitialize called
+     1  COpenGLFrameCapture::BCreateRenderData(): Couldn't set FBO configuration (%u)
+     1  COpenGLFrameCapture::BCreateRenderData(): Couldn't create shader
+     1  bFlipRendering
+     1  COverlayGLRenderer
+     1  COverlayGLRenderer::ValveDrawSharedHandleTexture - failed to get texture from handle
+     1  GLOVERLAYCOREPROFILE
+     1  OpenGL ES version: %d.%d (%s) (overlay is not supported)
+     1  OpenGL version: %d.%d (%s) %s (overlay will use %s)
+     1  Hiding overlay and restoring cursor show count: %d
+     1  Showing overlay and saving cursor show count: %d
+     1  WH_GETMESSAGE hook failed
+     1  WH_CALLWNDPROC hook failed
+     1  Not using SetWindowsHookExW for this process
+     1  Detatching input because hwnd %llu is no longer a valid window
+     1  Reseting get message hook because we think it may have died
+     1  Trying to setup input hook...
+     1  Set input hook...
+     1  Detaching input hook...
+     1  gameoverlayrenderer64.dll
+     1  libcef.dll
+     1  We won't start a UI process, because we see this is CEF/Chromium GPU process
+     1  SteamNoOverlayUIDrawing
+     1  SteamNoOverlayUIDrawing was set
+     1  Hooking child launched from ShellExecuteExA: %s
+     1  Not hooking ShellExecuteExA
+     1  Hooking child launched from ShellExecuteExW: %S
+     1  Not hooking ShellExecuteExW
+     1  K.$CoCreateInstance hook created DirectInput8 interface %p
+     1  CoCreateInstance hook created WbemLocator interface %p
+     1  Failure waiting for hooking mutex!
+     1  Failed hooking ShellExecuteExA calls
+     1  Failed hooking ShellExecuteExW calls
+     1  Game is using dxgi (dx10/dx11), preparing to hook.
+     1  Game is using D3D9 or D3D9Ex, preparing to hook.
+     1  Game is using nvidia DLSS sl.interposer.dll, hooking
+     1  Game is using nvidia DLSS sl.interposer.dll via version in ProgramData, hooking
+     1  Game is using nvidia DLSS sl.dlss_g.dll, hooking
+     1  Game is using nvidia DLSS sl.dlss_g.dll via version in ProgramData, hooking
+     1  amd_fidelityfx_vk.dll
+     1  Game is using amd_fidelityfx_vk.dll, hooking
+     1  amd_fidelityfx_dx12.dll
+     1  Game is using D3D8, preparing to hook.
+     1  Game is using ddraw.dll (dx7 or lower)... hooking.
+     1  Game is using opengl32.dll... hooking.
+     1  Game is using mantle[32|64].dll... hooking.
+     1  Game is using dinput8, preparing to hook.
+     1  Game is using dinput.dll (dinput7), preparing to hook.
+     1  obse_steam_loader.dll
+     1  Loaded OBSE
+     1  OBSE not found
+     1  Overlay not running hooks for this executable.
+     1  GameID = %llu, OverlayGameID = %llu
+     1  GameOverlay_CompatMode
+     1  GameOverlay_TestMode
+     1  GameOverlay_BlockOculusSDK
+     1  SteamOverlayRunning_%llu
+     1  GameOverlay_InputEventStream_%d
+     1  GameOverlay_ScreenshotStream_%d
+     1  GameOverlayRender_PaintCmdStream_%d
+     1  GameOverlay_InGameRenderingCompleted_%d
+     1  Failed creating rendering event
+     1  GameOverlay_VGUIPaintingCompleted_%d
+     1  GameOverlay_SerializedWorkQueued_%d
+     1  GameOverlay_GameExitingEvent_%d
+     1  Failed creating CEF paint event: %0x
+     1  GameOverlayRender_PIDStream
+     1  Failed hooking VirtualAlloc calls
+     1  Failed hooking VirtualProtect calls
+     1  Failed hooking VirtualProtectEx calls
+     1  Failed hooking kernelbase LoadLibraryExW calls
+     1  Failed hooking kernelbase LoadLibraryExA calls
+     1  Failed hooking kernelbase ResumeThread calls
+     1  Failed hooking LoadLibraryExW calls
+     1  Failed hooking LoadLibraryExA calls
+     1  Failed hooking LoadLibraryW calls
+     1  Failed hooking LoadLibraryA calls
+     1  Failed hooking LdrLoadDll calls
+     1  CreateProcessW started with int3 and we are in a debugger session, most likely Child Process Debugging extension in VS in use and incompatible -- we won't chain overlay injection to child processes
+     1  Failed hooking CreateProcessW calls
+     1  Couldn't find CreateProcessW for hooking
+     1  CreateProcessA started with int3 and we are in a debugger session, most likely Child Process Debugging extension in VS in use and incompatible -- we won't chain overlay injection to child processes
+     1  Failed hooking CreateProcessA calls
+     1  Couldn't find CreateProcessA for hooking
+     1  Failed hooking ResumeThread calls
+     1  Failed loading shell32.dll, not hooking ShellExecute calls
+     1  Hooking SetCursorPos, GetCursorPos, ShowCursor, SetCursor, and GetCursor
+     1  Failed loading user32.dll, input not getting hooked
+     1  Failed hooking SetCursorPos()
+     1  Failed hooking GetCursorPos()
+     1  Failed hooking ShowCursor()
+     1  Failed hooking SetCursor()
+     1  Failed hooking GetCursor()
+     1  Failed hooking GetCursorInfo() - expected and ok if OS < Win8
+     1  Failed hooking SetCapture()
+     1  Failed hooking ReleaseCapture()
+     1  Failed hooking GetAsyncKeyState()
+     1  Failed hooking GetKeyState()
+     1  Failed hooking GetKeyboardState()
+     1  Failed hooking DispatchMessageA()
+     1  Failed hooking DispatchMessageW()
+     1  Failed hooking GetMessageA()
+     1  Failed hooking GetMessageW()
+     1  Failed hooking PeekMessageA()
+     1  Failed hooking PeekMessageW()
+     1  Failed hooking ClipCursor()
+     1  Failed hooking GetClipCursor()
+     1  Failed hooking RegisterDeviceNotificationA()
+     1  Failed hooking RegisterDeviceNotificationW()
+     1  Failed hooking UnregisterDeviceNotification()
+     1  Failed hooking GetRawInputDeviceList()
+     1  Failed hooking GetRawInputDeviceInfoA()
+     1  Failed hooking GetRawInputDeviceInfoW()
+     1  Failed hooking RegisterRawInputDevices()
+     1  Failed hooking GetRegisteredRawInputDevices()
+     1  Failed hooking GetRawInputData()
+     1  Failed hooking GetRawInputBuffer()
+     1  Failed hooking FlashWindow()
+     1  Failed hooking FlashWindowEx()
+     1  Failed hooking SetDeviceGammaRamp()
+     1  Failed hooking ImmAssociateContext()
+     1  Failed hooking CoCreateInstance()
+     1  Modules at GameOverlayRenderer.dll attach
+     1  GameOverlayRenderer.dll detaching
+     1  Failed loading user32.dll, input not unhooking functions
+     1  Kernel32.dll not loaded, not unhooking functions
+     1  ole32.dll not loaded, not unhooking functions
+     1  Received un-duplicated shared paint buffer handle, and failed to open overlayui and duplicate into game locally
+     1  Corrupt render stream (getting cmd)... %s
+     1  Corrupt render stream: k_EBeginFrame
+     1  render stream
+     1  Corrupt render stream: k_ESendTextToGame
+     1  Corrupt render stream: k_ESendTextToGame string
+     1  Corrupt render stream: k_EDrawTexturedRect
+     1  Corrupt render stream: k_EDrawTexturedQuad
+     1  Corrupt render stream: k_EDrawChromePaintBufferRect
+     1  Corrupt render stream: k_EDeleteChromePaintBuffer
+     1  Corrupt render stream: k_EDrawAndUpdateSharedTexture
+     1  GameOverlayRender_SharedTex_%d_%d
+     1  GameOverlayRender_SharedTexRead_%d_%d
+     1  GameOverlayRender_SharedTexWrite_%d_%d
+     1  Corrupt render stream: k_EDeleteTexture
+     1  Corrupt render stream: k_ELoadTexture
+     1  Corrupt render stream: k_ELoadTexture 3
+     1  Corrupt render stream: k_ESetCursor
+     1  Corrupt render stream: k_ECreateCustomCursor
+     1  Corrupt render stream: k_ECreateCustomCursor (custom2)
+     1  Corrupt render stream: k_ECreateCustomCursor (custom3)
+     1  Corrupt render stream: k_EDeleteCursor
+     1  Corrupt render stream: k_EShowCursor
+     1  Corrupt render stream: k_ESetHotKey
+     1  Corrupt render stream: k_EIMECommand
+     1  Corrupt render stream: k_EOverlayForceDisplayScale
+     1  Unsupported render command (%d) in vgui render stream
+     1  Left render loop without EndFrame!
+     1  Got EndFrame, but still have [%d] bytes remaining in render loop buffer
+     1  Previous renderer inactive, force releasing video stream
+     1  STEAM_OVERLAY_DISABLE_WAIT_FOR_CEF_FRAME
+     1  SteamDisableOverlayDPIScaling
+     1  Disabling overlay for 20 minutes (%d seconds since last frame from ui process was seen)
+     1  Disabling overlay for 30 seconds (%d seconds since last frame from ui process was seen)
+     1  Disabling overlay for 10 seconds (%d seconds since last frame from ui process was seen)
+     1  Disabling overlay for 2 seconds (%d seconds since last frame from ui process was seen)
+     1  Forcing internal overlay disable and requesting ui disable
+     1  GameOverlay_MovieStream_%u
+     1  VR_Compositor_OverlayVSync_%u
+     1  CVulkanRenderer
+     1  IMMDeviceCollection_Item hooked %p
+     1  IMMDevice_Activate hooked through collection %p
+     1  ISpatialAudioClient::ActivateSpatialAudioStream
+     1  IPropertyStore hooked
+     1  ISpatialAudioClient::ActivateSpatialAudioStream: interface %S
+     1  ISpatialAudioClient::ActivateSpatialAudioStream - SUCCEEDED
+     1  ISpatialAudioClient::ActivateSpatialAudioStream - FAILED, %d
+     1  IAudioRenderClient::GetBuffer
+     1  IAudioRenderClient::ReleaseBuffer
+     1  IAudioRenderClient::Release
+     1  Audio hooked
+     1  GameOverlay_AudioStream_%u
+     1  HookVTable: %s: Failed to hook
+     1  Warning: %s trying to hook VTable but clobbering real VTable function from another object, ignoring
+     1  PL:<hookRoGetActivationFactory called for IID_IRawGameControllerStatics
+     1  hookRoGetActivationFactory called for IID_IGamepadStatics
+     1  hookRoGetActivationFactory called for IID_IGamepadStatics2
+     1  XInput Hooked XInputEnable Version %d
+     1  XInput Hooked XInputGetAudioDeviceIds Version %d
+     1  XInput Hooked XInputGetBatteryInformation Version %d
+     1  XInput Hooked XInputGetCapabilities Version %d
+     1  XInput Hooked XInputGetCapabilitiesEx Version %d
+     1  XInput Hooked XInputGetDSoundAudioDeviceGuids Version %d
+     1  XInput Hooked XInputGetKeystroke Version %d
+     1  XInput Hooked XInputGetState Version %d
+     1  XInput Hooked XInputGetStateEx Version %d
+     1  XInput Hooked XInputSetState Version %d
+     1  rendertarget_array_index
+     1  C:\buildworker\steam_rel_client_win64\build\src\overlay\gameoverlayrenderer\win64\Release\GameOverlayRenderer64.pdb
+     1  glRenderMode
+     1  GameOverlayRenderer64.dll
+     1  BOverlayNeedsPresent
+     1  IsOverlayEnabled
+     1  OverlayHookD3D3
+     1  SteamOverlayIsUsingGamepad
+     1  SteamOverlayIsUsingKeyboard
+     1  SteamOverlayIsUsingMouse
+     1  ValveHookScreenshots
+     1  ValveIsScreenshotsHooked
+     1  VulkanSteamOverlayDestroySwapChain
+     1  VulkanSteamOverlayPresent
+     1  VulkanSteamOverlayProcessCapturedFrame
+     1  VulkanSteamOverlayProcessSharedPlanarFrame
+     1  VulkanSteamOverlaySetWindowType
+     1  %STEAMDIR%
+     1  \bin\shaders\D3D10Overlay.fxo
+     1  cefsharp.browsersubprocess.exe
+     1  "%ls" -hproc %x -hthread %x -baseoverlayname %ls
+     1  logs\gameoverlay_renderer.txt
+     1  logs\gameoverlay_renderer.previous.txt
+     1  %ls\logs\gameoverlay_renderer.txt
+     1  %ls\logs\gameoverlay_renderer.previous.txt
+     1  SteamWebHelper_GPUProcRenderEvent
+     1  .?AUCD3D10Renderer@@
+     1  .?AVCBaseOverlayRenderer@@
+     1  .?AUCD3D11Renderer@@
+     1  .?AUCD3D12Renderer@@
+     1  .?AUCD3D9Renderer@@
+     1  .?AV?$CDirectDrawRenderer@UIDirectDraw@@UIDirectDrawSurface@@U_DDSURFACEDESC@@U_DDSCAPS@@@@
+     1  .?AV?$CDirectDrawRenderer@UIDirectDraw4@@UIDirectDrawSurface4@@U_DDSURFACEDESC2@@U_DDSCAPS2@@@@
+     1  .?AV?$CDirectDrawRenderer@UIDirectDraw7@@UIDirectDrawSurface7@@U_DDSURFACEDESC2@@U_DDSCAPS2@@@@
+     1  .?AVCOverlayGLRenderer@@
+     1  .?AVCMantleRenderer@@
+     1  .?AVCVulkanRenderer@@
+     1  C:\Program Files (x86)\Steam\logs\gameoverlay_renderer.txt
+     1  C:\Program Files (x86)\Steam\logs\gameoverlay_renderer.previous.txt
+     1  GameOverlayRenderer (buildbot_steam-relclient-w64.build.valve.org_steam_rel_client_win64@steam-relclient-w64)
+     1  GameOverlayRenderer
+     1  NamespaceRequiresLightMode
+     1  onecoreuap\internal\shell\inc\private\NamespaceRestrictionHelper.h
+     1  ToggleSpecialFolderDeskband
+     1  shsourceFolderPathProperties
+     1  ?GetWindowClassNameAndStyle@HWNDElement@DirectUI@@UEAAXPEAPEBGPEAI@Z
+     1  SHGetIconOverlayIndexW
+     1  UITilesPropertyCollection
+     1  SHBrowseForFolder ShellNameSpace Control
+     1  StorageProviderKnownFolderSyncInfoSourceFactory
+     1  SHELLHOOK
+     1  PinBoth
+     1  JaggedBottom
+     1  window
+     1  Window Switcher.lnk
+     1  LVPopupBottom
+     1  DisableSpecialUrlInTravelLog
+     1  Software\Microsoft\Internet Explorer\URLSearchHooks
+     1  TryHarderBottom
+     1  PageSpaceControlSizer_Visible
+     1  CAppSettings::ComputeAppSettings: m_uiIndex: %d isGame: %d isLauncher: %d isAppBlackListed: %d isEnableHook: %d  isFSDEnabled: %d isMouseClipEnabled: %d isDx9FOEnabled: %d isCAEnabled: %d m_bDX12ScreenshotWAR: %d m_bShowHotkeyMessageDisabled: %d
+     1  CSPShareStateManager::LogChangedState: Updated uiSurfaceFormat = %d SurfaceformatChangeLog Count: %d
+     1  CProxyOverlayClient::ctor: slot %u renderSlot %u texIdx %d
+     1  CProxyOverlayClient::dtor: slot %u
+     1  CProxyOverlayClient::Open: Failed to open slot %u params MMF
+     1  CProxyOverlayClient::Open: Slot %u MMF opened
+     1  CProxyOverlayClient::Snapshot: slot[%u] MMF lock skipped (contended), deferring
+     1  CProxyOverlayClient::Snapshot: slot[%u] updated uiUpdate=%u uiRender=%u
+     1  CProxyOverlayClient::ProcessRender: NULL renderer, slot %u
+     1  CProxyOverlayClient::StopRender: slot %u stopped
+     1  CProxyOverlayClient::ManageOverlayUpdatedFlagLocal: slot[%d] [0x%x] not matching prevState = %d
+     1  CProxyOverlayClient::ProcessSlotCPU: NULL inputs slot=%d obj=0x%x renderer=0x%x, screeninfo=0x%x
+     1  CProxyOverlayClient::ProcessSlotCPU: slot[%d] bOverlayEnabled=%d showing=%d uiRenderUpdateCounter=%u
+     1  CProxyOverlayClient::ProcessSlotCPU: NULL pixel data MMF for %d, retMutex = 0x%x
+     1  CProxyOverlayClient::ProcessSlotCPU: Stop slot=%d
+     1  CProxyOverlayClient::ProcessSlotCPU: SLI mode count [%d] slot [%d]
+     1  CProxyOverlayClient::ProcessSlotGPU: NULL inputs slot=%d obj=0x%x renderer=0x%x, screeninfo=0x%x
+     1  CProxyOverlayClient::ProcessSlotGPU: GPU texture not supported. version = 0x%08X
+     1  CProxyOverlayClient::ProcessSlotGPU: Overlay recreated. Releasing textures.[%6.3f][%6.3f]
+     1  CProxyOverlayClient::ProcessSlotGPU: slot[%d] bOverlayEnabled=%d showing=%d uiRenderUpdateCounter=%u hResource[0x%08X]
+     1  CProxyOverlayClient::ProcessSlotGPU: NULL hSharedResource
+     1  CProxyOverlayClient::ProcessSlotGPU: slot[%d] %ux%u alpha=%.2f nRects=%u hRes=0x%08X relPos=%u dstAbs(%u,%u) vp(%d,%d,%d,%d)
+     1  CProxyOverlayClient::ProcessSlotGPU: SetGpuTexture failed = 0x%08X
+     1  CProxyOverlayClient::ProcessSlotGPU: Overlay stopped slot %d
+     1  CProxyOverlayClient::ProcessSlotGPU: SLI mode count [%d] slot [%d]
+     1  CProxyOverlayClient::DirtyRectsCheckLimits: Invalid rect[%d, %d, %d, %d] wxh[%d x %d]
+     1  CProxyOverlayClient::Show: Skipping Show update, expected VER 6+
+     1  CProxyOverlayClient::Show: slot=%d w=%d h=%d pitch=%d renderSlot=%d texIdx=%d
+     1  CProxyOverlayClient::Stop: stopped slot %d renderSlot %d
+     1  CProxyOverlayClient::StopGPU: stopped slot %d renderSlot %d
+     1  CProxyOverlayClient::StopGPU: SetGpuTexture failed = 0x%08X
+     1  CProxyOverlayClient::OpenPixelMMFs: Cannot map 0 size Pixel MMF[%d]
+     1  CProxyOverlayClient::OpenPixelMMFs: NULL MMF object slot/buf = %d/%d, GLE = %d
+     1  CProxyOverlayClient::OpenPixelMMFs: NULL m_pMMFPixelData slot/buf = %d/%d, GLE = %d
+     1  CProxyOverlayManager::~CProxyOverlayManager: IN 
+     1  CProxyOverlayManager::OpenCommonMMF: Failed to open common overlay MMF
+     1  CProxyOverlayManager::ManageSlotLifecycle: Slot %u entered (pid %u)
+     1  CProxyOverlayManager::ManageSlotLifecycle: Failed to open slot MMF for slot %u (pid %u)
+     1  CProxyOverlayManager::ManageSlotLifecycle: Slot %u exited
+     1  CProxyOverlayManager::SnapshotMMFs: m_pMMFOverlayCommon is NULL
+     1  CProxyOverlayManager::SnapshotMMFs: common MMF lock skipped (contended), deferring
+     1  CProxyOverlayManager::FlushWritebacks: m_pMMFOverlayCommon is NULL, skipping writeback
+     1  CProxyOverlayManager::FlushWritebacks: common MMF lock skipped (contended), deferring writeback
+     1  CProxyOverlayManager::InitialiseRenderer: m_pMMFOverlayCommon is NULL
+     1  CProxyOverlayManager::InitialiseRenderer: slot %u version too low [%#X]
+     1  CProxyOverlayManager::InitialiseRenderer: slot %u invalid format [0x%x]
+     1  CProxyOverlayManager::InitialiseRenderer: Renderer initialised
+     1  CProxyOverlayManager::RenderCursor: Cursor at %d,%d
+     1  CProxyOverlayManager::EvaluateCursorShapeAndSize: Updating cursor: id = %d, bigSize(%d) 
+     1  CProxyOverlayManager::Init: OpenCommonMMF failed
+     1  CProxyOverlayManager::Init: Init done
+     1  CProxyOverlayManager::Destroy: Clearing redirOwner on proxy destroy
+     1  CProxyOverlayManager::Destroy: Destroyed
+     1  CProxyOverlayManager::ProcessFrame: not initialised, returning E_FAIL
+     1  CProxyOverlayManager::ProcessFrame: redir changed (updateType=%u), invoking ProcessUIRedirection
+     1  CProxyOverlayManager::ProcessFrame: SurfaceFormat D3DFORMAT changed from [0x%x] to [0x%x]
+     1  CSPRendererManager::~CSPRendererManager: OUT
+     1  CSPRendererManager::Init: OUT, m_uiInited = %d
+     1  CSPRendererManager::RemoveRenderer: this(0x%X), hDevice(0x%X), hRenderer(0x%X)
+     1  CSPRendererManager::RemoveRenderer: this(0x%X), hDevice(0x%X) Renderer object not found
+     1  CSPRendererManager::RemoveRenderer: this(0x%X), hDevice(0x%X) hDevice is NULL
+     1  CSPRendererManager::GetRenderer: this(0x%X), hDevice(0x%X), hRenderer(0x%X). Initializing renderer object
+     1  CSPRendererManager::GetRenderer: this(0x%X), hDevice(0x%X) Renderer object not found
+     1  CSPRendererManager::GetRenderer: this(0x%X), hDevice(0x%X) hDevice is NULL
+     1  CSPRendererManager::AddRenderer: this(0x%X), hDevice(0x%X), hRenderer(0x%X). Renderer does not exist. Adding now
+     1  CSPRendererManager::Add: inserted 0x%x in slot hDevice=0x%x
+     1  CSPRendererManager::Remove: OUT
+     1  CSPRendererManager::LoadLogos: LoadLogoBitmaps failed
+     1  CSPRendererManager::LoadLogos: OUT
+     1  CSPRendererManager::LoadTexturesFromLogo: Empty ptr encountered at i=%d
+     1  CSPRendererManager::LoadTexturesFromLogo: SetTexture done for LOGO id %d
+     1  NVIDIA 
+     1  CShadowPlayProxyShim::ShimCreateSession: OUT, Session already exists. Storing renderer 0x%x for device 0x%x.
+     1  CShadowPlayProxyShim::ShimCreateSession: Invalid state - m_RendererManager doesnt exist, but session exists!
+     1  CShadowPlayProxyShim::ShimCreateSession: could not retrieve Renderer
+     1  CShadowPlayProxyShim::ShimDestroySession: m_RendererManager = 0x%x, pArgs= 0x%x
+     1  CShadowPlayProxyShim::ShimPrePresent: Updated SurfaceFormat = %d SurfaceformatChangeLog count: %d
+     1  CShadowPlayProxyShim::ShimPrePresent: could not retrieve Renderer for hDevice = 0x%x
+     1  CShadowPlayProxyShim::ShimPrePresent: m_pProxyOverlayMgr re-init failed
+     1  CShadowPlayProxyShim::ProcessFrameCapture: Null overlay or rendererObj or hRenderer or screen
+     1  \NVIDIA Corporation
+     1  CreateSession: ProxyShim instance(0x%X), hDevice(0x%X), hRenderer(0x%X)
+     1  CreateSession_V2: Proxyshim instance (0x%x), pArgs->ver = 0x%x, pArgs->hDevice = 0x%x, hLogoRenderer = 0x%x, hScreenshotCaptureDelegate = 0x%x, pArgs->d3dVersion = 0x%X, pArgs->rendererVersion = 0x%x, pArgs->shadowPlayFlags = 0x%x
+     1  DdiDestroyCommandQueue: handle(0x%X), hDevice(0x%X), hRenderer(0x%X)
+     1  DdiPrePresent_V2: rendererVersion = 0x%x, hRenderer = 0x%x
+     1  SOFTWARE\NVIDIA Corporation\Global\NvApp\ShadowPlay
+     1  \NVIDIA Corporation\ShadowPlay\CaptureCore.log
+     1  \NVIDIA Corporation\ShadowPlay\CaptureCore.old
+     1  ProcessGFEOverlay::Init: Could not find window: %s, %#x
+     1  ProcessGFEOverlay::Init: init done
+     1  ProcessGFEOverlay::Init: init failed, m_pUIRedirect = NULL
+     1  ProcessGFEOverlay::GetInstance: instance created %#x
+     1  ProcessGFEOverlay::Destroy: DisableGameWindowMessageHook ret = %d
+     1  ProcessGFEOverlay::Destroy: GFEOverlayHandleFSExit ret = %d
+     1  ProcessGFEOverlay::SendGFEOverlayActivateEventDT: Sending msg to OSC Window DT returned %d
+     1  ProcessGFEOverlay::SendGFEOverlayActivateEventDT: OUT
+     1  ProcessGFEOverlay::ClearRedirOwnerInMMF: Skipped (redirActive=%d, pMMF=%p)
+     1  ProcessGFEOverlay::ClearRedirOwnerInMMF: Clearing redirOwner (activeSlot %d, hWnd %p)
+     1  ProcessGFEOverlay::ClearRedirOwnerInMMF: Failed to acquire MMF lock
+     1  ProcessGFEOverlay::ClearRedirOwnerInMMF: Posting InputRedirectionRevoked to hWnd %p
+     1  ProcessGFEOverlay::ClearRedirOwnerInMMF: hWnd %p no longer valid, skipping notification
+     1  ProcessGFEOverlay::ClearRedirOwnerInMMF: Dismissing OSC (redir owner was NVIDIA Overlay)
+     1  ProcessGFEOverlay::GFEOverlayHandleFSExit: pUIRedirect NULL
+     1  ProcessGFEOverlay::GFEOverlayHandleFSExit: Clearing redirOwner on FS exit
+     1  ProcessGFEOverlay::GFEOverlayHandleFSExit: SendMesageToOSCWindow(GFE_OVERLAY_FULLSCREEN_TRANSITION) failed, GLE= %d
+     1  ProcessGFEOverlay::UpdateUIRedirectOSC: mode = %d
+     1  ProcessGFEOverlay::UpdateUIRedirectOSC: m_bIsInputRedirectionActive TRUE
+     1  ProcessGFEOverlay::UpdateUIRedirectOSC: MESSAGE_HOOK_ENABLE/DISABLE - Input redirection is active, disabling it!!! 
+     1  ProcessGFEOverlay::UpdateUIRedirectOSC: Partial redirection not implemented
+     1  ProcessGFEOverlay::UpdateUIRedirectAnsel: mode = %d
+     1  ProcessGFEOverlay::ShowHotKeyMessage: Sent Hotkey Message
+     1  ProcessGFEOverlay::GameWindowMessageHookControl: IN, UIRmode[%d], isFS[%d]
+     1  ProcessGFEOverlay::GameWindowMessageHookControl: pUIRedirect->EnableGameWindowMessageHook failed, GLE = %d
+     1  ProcessGFEOverlay::GameWindowMessageHookControl: set event returned[%d]
+     1  ProcessGFEOverlay::GameWindowMessageHookControl: couldn't signal UIR complete event
+     1  ProcessGFEOverlay::GameWindowMessageHookControl: DisableGameWindowMessageHook ret[%#x]. mode[%d]
+     1  ProcessGFEOverlay::GameWindowMessageHookControl: OUT, mode[%d], ret[%d]
+     1  ProcessGFEOverlay::FullScreenControl: pUIRedirect NULL
+     1  ProcessGFEOverlay::FullScreenControl: Processing Ctrl+Alt+Del !!!
+     1  ProcessGFEOverlay::FullScreenControl: Processing Alt+Tab/Esc dismiss
+     1  ProcessGFEOverlay::FullScreenControl: OUT, ret = %d; state: fs[%d], dwm[%d]
+     1  ProcessGFEOverlay::ProcessUIRedirectionInternal: pUIRedirect NULL
+     1  ProcessGFEOverlay::ProcessUIRedirectionInternal: Unsupported uiRedirectionMode %d %d
+     1  ProcessGFEOverlay::ProcessUIRedirectionInternal: bIsFullScreen = %d, redirMode = %d
+     1  ProcessGFEOverlay::ProcessUIRedirectionInternal: GameWindowMessageHookControl returned false for UIRmode[%d], isFS[%d]
+     1  ProcessGFEOverlay::ProcessUIRedirectionInternal: fullscreencontrol failed
+     1  ProcessGFEOverlay::ProcessUIRedirectionInternal: OUT
+     1  ProcessGFEOverlay::OnLeaveFullscreen: OUT
+     1  ProcessGFEOverlay::OnLeaveFullscreen: OUT, failed ret = %d
+     1  ProcessGFEOverlay::UpdatePerFrameState: Not in initialized state
+     1  ProcessGFEOverlay::UpdatePerFrameState: Cached common params NULL
+     1  ProcessGFEOverlay::ProcessUIRedirection: Invalid state inited=%d common=0x%p
+     1  ProcessGFEOverlay::ProcessUIRedirection: updateType=%u modeOSC=%d modeAnsel=%d fullscreen=%d
+     1  ProcessGFEOverlay::ProcessUIRedirection: Toggling bRedirectionOn to %d
+     1  ProcessGFEOverlay::SetOSCHotkey: E_INVALIDARG
+     1  ProcessGFEOverlay::SetProfileInfo: E_INVALIDARG
+     1  OverlayOnCtrlAltDel: Delegating handling to ProcessGFEOverlay::FullScreenControl
+     1  OverlayOnCtrlAltDel: Starting thread
+     1  OverlayOnCtrlAltDel: CreateThread Failed. Error = 0x%08X
+     1  ProcessGFEOverlay::HandleCtrlAltDel: Clearing redirOwner on Ctrl+Alt+Del thread
+     1  ProcessGFEOverlay::HandleCtrlAltDel: OUT
+     1  CShadowPlayUserInputRedirections::CheckAndAdjustRawInputTargetWindow Window changed
+     1  CShadowPlayUserInputRedirections::EnableHook: m_bHookEnabled[%d]
+     1  LLKeyboardHook: Alt+Tab/Esc dismiss (vkey=0x%x), setting m_bAltTabPressed
+     1  RIHook(Msg): Alt+Tab/Esc dismiss (Vkey=0x%x), setting m_bAltTabPressed
+     1  RIHook(RI): Alt+Tab/Esc dismiss (Vkey=0x%x), setting m_bAltTabPressed
+     1  CShadowPlayUserInputRedirections::EnableGameWindowMessageHook: SWLPMHE Enabled. m_pOrgGameWndProc[%p], gle[%#x]
+     1  CShadowPlayUserInputRedirections::EnableGameWindowMessageHook: SWLPMHE failed. gle[%#x]
+     1  CShadowPlayUserInputRedirections::EnableGameWindowMessageHook: game is not in foreground. game pid[%#X] foreground pid[%#X]
+     1  CShadowPlayUserInputRedirections::DisableGameWindowMessageHook: SWLPMHD Disabled. m_pOrgGameWndProc[%p], gle[%#x]
+     1  CShadowPlayUserInputRedirections::DisableGameWindowMessageHook: SWLPMHD failed. gle[%#x]
+     1  %s\NVIDIA Corporation\CrashDumps\nvcontainer.exe.0x%x.m.dmp
+     1  CWindowManager::FindTopNonOSCWindow: %d windows checked before reaching valid window
+     1  regex_error(error_ctype): The expression contained an invalid character class name.
+     1  C:\dvs\p4\build\sw\rel\gfclient\nvapp_11_08\shadowplay2\proxy\win7_amd64_release\nvspcap64.pdb
+     1  SYSTEM\CurrentControlSet\Control\Class\
+     1  NVIDIA App.exe
+     1  \NVIDIA Corporation\NVIDIA App\NvBackend\
+     1  C:\ProgramData\NVIDIA Corporation\ShadowPlay\CaptureCore.log
+     1  OVERLAY.
+     1  ext-ms-win-ntuser-window-l1-1-4.dll
+     1  ext-ms-win-ntuser-window-l1-1-2.dll
+     1  Access to IsInterceptionEnabledWhenInForeground requires the inputForegroundObservation capability to be defined in the app manifest
+     1  Failed to QAI for KMTQAITYPE_DRIVERVERSION_RENDER
+     1  Failed to QAI for KMTQAITYPE_DRIVER_DESCRIPTION_RENDER
+     1  ?_ReportUnobservedException@details@Concurrency@@YAXXZ
+     1  Driver configures class filter [%ws] for %ws device class.
+     1  Skipping driver unconfiguration to preserve existing class filters.
+     1  Could not set protection class for file '%ws' with custom security. Error = 0x%08X
+     1  SourceFile   - [%ws]
+     1  Unable to query driver package class GUID. Error = 0x%08X
+     1  Unable to determine if driver package class %ws is configurable. Error = 0x%08X
+     1  Unable to query configurable class version from driver package class %ws. Error = 0x%08X
+     1  Unable to query driver package class version. Error = 0x%08X
+     1  Driver package class %ws is configurable for class version %u.%u.
+     1  Driver package class %ws is %ws.
+     1  Class GUID     = %ws
+     1  Class Version  = %u.%u
+     1  Failed to get class GUID for driver package '%ws'. Error = 0x%08X
+     1  Failed to determine presence of device class %ws. Error = 0x%08X
+     1  Registering device class %ws.
+     1  Failed to open device class object %ws. Error = 0x%08X
+     1  Failed to query inbox status of device class %ws. Error = 0x%08X
+     1  Ignoring changes to inbox device class %ws through %ws section.
+     1  Publishing device class %ws.
+     1  Assuming device class %ws is not critical.
+     1  Device class %ws does not exist. Error = 0x%08X
+     1  Failed to open device class %ws. Error = 0x%08X
+     1  Unable to query device class filters for %ws. Error = 0x%08X
+     1  Found invalid device class filters for %ws.
+     1  Class Options  =%ws%ws%ws%ws
+     1  Unable to open class %ws. Error = 0x%08X
+     1  Unable to clear class upper filter cache. Error = 0x%08X
+     1  Unable to clear class lower filter cache. Error = 0x%08X
+     1  Failed to open class %ws. Error = 0x%08X
+     1  Failed to create class %ws under %ws. Error = 0x%08X
+     1  Failed to query inbox status of existing class. Error = 0x%08X
+     1  Skipping update of existing inbox class %ws.
+     1  Updating existing class.
+     1  Unable to clear class property '%ws'. Error = 0x%08X
+     1  Unable to clear class subkey '%ws'. Error = 0x%08X
+     1  Failed to set class name '%ws'. Error = 0x%08X
+     1  Class Name = %ws
+     1  Skipping removal of inbox class %ws.
+     1  Class filters modified, class devices must be restarted.
+     1  Class GUID:          %ws
+     1  Failed to query device class configurable option. Error = 0x%08X
+     1  Failed to query device class configurable class version. Error = 0x%08X
+     1  Failed to query device class pre-configure option. Error = 0x%08X
+     1  Failed to query device class boot critical option. Error = 0x%08X
+     1  Failed to query device class system critical option. Error = 0x%08X
+     1  Failed to query driver package configurable class version. Error = 0x%08X
+     1  Unable to set '%ws' protection class for file '%ws'. Error = 0x%08X
+     1  Unable to get protection class for file '%ws'. Error = 0x%08X
+     1  Unable to clear '%ws' protection class for file '%ws'. Error = 0x%08X
+     1  SourceFilename - '%ws'
+     1  Invalid service type, cannot use both SERVICE_WIN32 and SERVICE_DRIVER.
+     1  Cannot have both %0%ws and %1%ws directives, %2%ws will be ignored.
+     1  Cannot have both [%0%ws] and [%1%ws] sections.
+     1  Class name and ClassGuid mismatch, expecting Class "%0%ws" for ClassGuid "%1%ws".
+     1  Class name and ClassGuid mismatch, expecting ClassGuid "%0%ws" for Class "%1%ws".
+     1  Missing Class directive in [Version] section.
+     1  Class "%0%ws" is reserved for use by Microsoft.
+     1  Cannot specify [ClassInstall32] section for Microsoft-defined class.
+     1  Found legacy %0%ws operation defining class installers (%1%ws)%2%ws%3%ws.
+     1  Unsupported COM class registration '%0%ws', only InprocServer32 supported.
+     1  Only INFs with Class name "NetDriver" can use [DefaultInstall.NetDrivers] section.
+     1  Invalid %0%ws value '%1%ws', expecting a valid filter class matching '[a-z0-9_]+'.
+     1  Legacy bind token '%0%ws' is obsolete and no longer supported.
+     1  System\CurrentControlSet\Control\Class
+     1  Move Device Class Driver Packages
+     1  SYSTEM\CurrentControlSet\Control\Class
+     1  Configure Device Setup Class
+     1  Configure Device Interface Class
+     1  Unconfigure Device Setup Class
+     1  Unconfigure Device Interface Class
+     1  Device Setup Class
+     1  Device Interface Class
+     1  HKR(Class)
+     1  \REGISTRY\MACHINE\SYSTEM\CurrentControlSet\Control\Class
+     1  Ramdisk
+     1  RAMDISK
+     1  Control\Class
+     1  Control\Class\
+     1  onecoreuap\base\appmodel\windowmanagement\bamos\codegen\objfre\amd64\WindowManagement.Bamo.h
+     1  title
+     1  Need to assign content to the Window
+     1  The application window already has content.
+     1  Window must be created an ASTA thread with a valid CoreApplicationView
+     1  onecoreuap\base\appmodel\windowmanagement\api\appwindow\appwindowtitlebar.cpp
+     1  Windows.UI.WindowManagement.CompactOverlayPresentationConfiguration
+     1  Windows.UI.WindowManagement.AppWindowTitleBarOcclusion
+     1  Windows.UI.WindowManagement.AppWindowTitleBar
+     1  Windows.Foundation.Collections.IIterator`1<Windows.UI.WindowManagement.AppWindowTitleBarOcclusion>
+     1  Windows.Foundation.Collections.IVectorView`1<Windows.UI.WindowManagement.AppWindowTitleBarOcclusion>
+     1  Windows.Foundation.Collections.IVector`1<Windows.UI.WindowManagement.AppWindowTitleBarOcclusion>
+     1  App Window IREPC placeholder
+     1  Windows.Foundation.AsyncOperationCompletedHandler`1<Windows.Foundation.Collections.IVectorView`1<Windows.Internal.ApplicationModel.WindowManagement.Window>>
+     1  Windows.Foundation.IAsyncOperation`1<Windows.Foundation.Collections.IVectorView`1<Windows.Internal.ApplicationModel.WindowManagement.Window>>
+     1  Windows.Foundation.Collections.IIterator`1<Windows.Internal.ApplicationModel.WindowManagement.Window>
+     1  Windows.Foundation.Collections.IVectorView`1<Windows.Internal.ApplicationModel.WindowManagement.Window>
+     1  Windows.Foundation.Collections.IVector`1<Windows.Internal.ApplicationModel.WindowManagement.Window>
+     1  QActivateSpecific
+     1  CoreApplication::ActivateSpecific IAssociateViewWithObjectModel QI failed.
+     1  HamDisconnectFromServer
+     1  ApplicationView_CustomWindowTitle#%u#
+     1  This class is not activatable.
+     1  GetComponentViewInstanceId called on view without a valid core window.
+     1  Windows.Foundation.Collections.IObservableVector`1<Windows.UI.Input.RadialControllerMenuItem>
+     1  Not supported when called from a hosted window.
+     1  DatabaseCache.Lifespan
+     1  SELECT _PackageID, _Revision, _WorkId, PackageFamily, ResourceId, Architecture, Version, PackageFullName, IsInbox, PackageType, Flags, Flags2, DisplayName, PublisherDisplayName, Description, Logo, OSMinVersion, OSMaxVersionTested, TargetDeviceFamily, Capabilities, SupportedUsers, SignatureOrigin, PackageOrigin, Enterprise, SourceBundle, EditionId, OSVersionWhenIndexed, InPlaceUpdateBaseline, _Dictionary FROM Package WHERE (_WorkId=0 OR _WorkId=?);
+     1  SELECT _PackageID, _Revision, _WorkId, PackageFamily, ResourceId, Architecture, Version, PackageFullName, IsInbox, PackageType, Flags, Flags2, DisplayName, PublisherDisplayName, Description, Logo, OSMinVersion, OSMaxVersionTested, TargetDeviceFamily, Capabilities, SupportedUsers, SignatureOrigin, PackageOrigin, Enterprise, SourceBundle, EditionId, OSVersionWhenIndexed, InPlaceUpdateBaseline, _Dictionary FROM Package WHERE _WorkId=0;
+     1  ext-ms-win-resources-languageoverlay-l1-1-0
+     1  ext-ms-win-resources-languageoverlay-l1-1-1
+     1  ext-ms-win-resources-languageoverlay-l1-1-2
+     1  Windows.Management.Deployment.PackageVolume.GetAvailableSpaceAsync
+     1  Windows.Foundation.IAsyncOperation Windows.Management.Deployment.PackageVolume.GetAvailableSpaceAsync
+     1  ext-ms-win-gdi-render-l1-1-0.dll
+     1  CheckMultiPlaneOverlaySupport3
+     1  PresentMultiplaneOverlay2
+     1  D3D11CreateDeviceForD3D12: You must specify a D3D12 device.
+     1  D3D11CreateDeviceForD3D12: The device provided is not a valid D3D12 device.
+     1  D3D11CreateDeviceForD3D12: The output parameter pChosenFeatureLevel must not overlap with the input paramteter array pFeatureLevels.
+     1  D3D11CreateDeviceForD3D12: The NodeMask parameter must only have a single bit set.
+     1  Reserved flags given to RenderCb
+     1  CheckMultiplaneOverlaySupport failed: resource QI for Texture 2d.
+     1  CheckMultiplaneOverlaySupport failed: MPO plane resource is null.
+     1  CheckMultiplaneOverlaySupport failed: plane resource is null.
+     1  CheckMultiplaneOverlaySupport failed: resource QI for resource internal.
+     1  CheckMultiplaneOverlaySupport failed: resource kernel handle is null.
+     1  CheckMultiplaneOverlaySupport failed: Exception thrown.
+     1  D3D11on12_GetPresentMultiplaneOverlay
+     1  D3D11CreateDeviceForD3D12
+     1  CreateDirect3D11DeviceFromDXGIDevice
+     1  CreateDirect3D11SurfaceFromDXGISurface
+     1  wuceffects.dll
+     1  onecoreuap\windows\dwm\dcomp\winrtnested\lib\objfre\amd64\dcompwinrtnested.bamo.h
+     1  ApiCallCountsWithDebuggerPresent
+     1  onecoreuap\windows\dwm\dcomp\winrtnested\wrtscenemeshrenderercomponent.cpp
+     1  onecoreuap\windows\dwm\dcomp\winrtnested\wrtcapturerendertarget.cpp
+     1  onecoreuap\windows\dwm\dcomp\winrtnested\wrtspatialrenderercomponent.cpp
+     1  onecoreuap\windows\dwm\dcomp\winrtnested\wrtrenderingdevicereplacedeventargs.cpp
+     1  DisallowNonDrawListRendering
+     1  Windows.UI.Composition.Scenes.SceneMeshRendererComponent
+     1  TimeSpan.FromMinutes
+     1  TimeSpan.FromSeconds
+     1  TimeSpan.FromMilliSeconds
+     1  BottomInset
+     1  BottomInsetScale
+     1  BottomRightRadiusX
+     1  BottomLeftRadiusY
+     1  BottomLeftRadiusX
+     1  BottomRightRadiusY
+     1  Windows.UI.Composition.RenderingDeviceReplacedEventArgs
+     1  Windows.UI.Composition.Scenes.SceneRendererComponent
+     1  CreateSpringScalarAnimation
+     1  CreateSpringVector3Animation
+     1  CreateSpringVector2Animation
+     1  CreateSpriteShapeWithGeometry
+     1  CreateSpriteShape
+     1  TimeSpan.FromMilliSeconds 
+     1  TimeSpan.FromSeconds 
+     1  TimeSpan.FromMinutes 
+     1  Windows.UI.Composition.CaptureRenderTarget (internal)
+     1  CoreUI SessionManager - SetDisplayObscured from %1 to %2
+     1  CoreUI SessionManager - SetOverlayMaximized from %1 to %2
+     1  CoreUI SessionManager - EnableOverlayMode (AUMID=%1; backstacksize=%2)
+     1  CoreUI SessionManager - DisableOverlayMode
+     1  CoreUI ServerTask (TaskID=%1) - Navigation timeout expired (type=%2; timeoutModifier=%3; currentState=%4; targetState=%5; timeoutsEnabled=%6; timeoutsEnabledOnDebuggerAttached=%7; isBeingDebugged=%8; takingAction=%9; recentActivationReason=%10; applicationID=%11)
+     1  CoreUI ServerTask (TaskID=%1) - Shell Navigation timeout expired (type=%2; currentState=%3; targetState=%4; timeoutsEnabled=%5; timeoutsEnabledOnDebuggerAttached=%6; isBeingDebugged=%7; takingAction=%8)
+     1  CoreUI ServerTask (TaskID=%1) - OnDisconnected; window is closing
+     1  CoreUI ServerTask (TaskID=%1) - Shell Disconnected due to Navigation timeout expired (type=%2; currentState=%3; targetState=%4; timeoutsEnabled=%5; timeoutsEnabledOnDebuggerAttached=%6)
+     1  CoreUI ServerTask (TaskID=%1) - VisibleBoundsChanged (Left = %2; Top = %3; Right = %4; Bottom = %5)
+     1  CoreUI ServerWindow - Create Server Window (windowInstanceId=%1) 
+     1  CoreUI RotationManager - OrientationServiceFailed (Start=%1; HR=%2)
+     1  CoreUI TimeoutInfo Initialized (timeoutsEnabled=%1; timeoutsDisabledOnDebuggerAttached=%2; isDebugBuild=%3; timeoutDebugBuildMultiplier=%4)
+     1  NavigationClient (TaskID=%1) - OnObscurityChange Obscured=%2
+     1  CoreUI SessionLayer (Type=%1) (activeSessionInstanceId=%2) - SetActiveTask from (TaskID=%3) to (TaskID=%4) Setting Window (WindowID=%5) SetActive (%6)
+     1  ViewManager - Change Visible Window (windowId=%1, visible=%2)
+     1  ViewManager - Change Active Window (windowId=%1, Active=%2)
+     1  ViewManager - Create Server Window (windowId=%1, Error=%2)
+     1  ViewManager - Close Server Window (windowId=%1, foundWindow=%2)
+     1  ViewManager - Add Window To View (windowId=%1, viewId=%2, foundWindow=%3, foundView=%4)
+     1  ViewManager - Remove Window From View (windowId=%1, viewId=%2, foundWindow=%3, foundView=%4)
+     1  ViewManager - Server Window Created (windowId=%1, HResult=%2)
+     1  ViewManager - RequestShowStandardSystemOverlays (viewId=%1)
+     1  BasicViewAdapter - Create Server Window (WindowId=%1)
+     1  BasicViewAdapter - Close Server Window (WindowId=%1)
+     1  BasicViewAdapter - Add Window to View (WindowId=%1) (ViewId=%2)
+     1  BasicViewAdapter - Remove Window from View (WindowId=%1) (ViewId=%2)
+     1  BasicViewAdapter - Change Visible Window (windowId=%1, visible=%2)
+     1  BasicViewAdapter - Change Active Window (windowId=%1, Active=%2)
+     1  LockedObscured
+     1  Overlay
+     1  NSSMSetDisplayObscured
+     1  NSSMSetOverlayMaximized
+     1  RequestShowStandardSystemOverlays
+     1  NavigationClientOnShellHookMessage
+     1  NavigationClientOnObscurityChange
+     1  Ignoring hooks for intra-module call from Dll: 0x%p
+     1  Resetting layer env variable
+     1  Excluding %S from hooking
+     1  SepRouterHookIAT
+     1  SeRouterCanHookModule
+     1  GetHookAPIs
+     1  Expected TagRef %x to be a LAYER
+     1  Bad layer count
+     1  Failed to get perm layer path
+     1  Failure during hookset resolution: %08lx
+     1  SeHookManagerResolveHooks
+     1  Excluding %S from hooking because it's IAT is not snapped
+     1  Failed to resolve layer.
+     1  Failed to parse the layer string.
+     1  Failed to resolve layer name.
+     1  AhpTraceFix
+     1  AhpTraceFixGroupItem
+     1  AhpTraceFixMsi
+     1  Failed to find name tag for layer
+     1  Failed to read layer name
+     1  No layer "%ws" exists
+     1  Failed to add the match: layer count exceeded
+     1  Bad Apphelp Information class 0x%lx
+     1  Bad layer string
+     1  Bad layer name
+     1  Layer string too long
+     1  Existing layer value is too long
+     1  Flags cannot be passed in with the layer name
+     1  Only one Layer can be passed in at a time
+     1  Unsupported character in layer name
+     1  Cannot read the name of the layer tag id 0x%lx
+     1  Failed copying the layer into the buffer
+     1  Failed to get hook to the original API
+     1  Failed to get hooks
+     1  Exception copying hooks
+     1  SeHookManagerGetProcAddress failed
+     1  SE_WINRT_HookInterface
+     1  Failed to unhook %S
+     1  Failed to Com unhook %S
+     1  %s!ORD%ld not hooked in %S due to inex policy
+     1  %s!%s not hooked in %S due to inex policy
+     1  Failed to do layer propagation
+     1  Failed to add Armadillo hooks
+     1  Failed to install hooks [%d]
+     1  Failed to add hookset
+     1  Failed to set windows hook[%d]
+     1  Windows hook set in installer.
+     1  DsMessageBox_GetHookAPIs
+     1  COMHook_ICreateDevEnum_CreateClassEnumerator
+     1  COMHook_IEnumMoniker_Next
+     1  COMHook_IMoniker_BindToObject
+     1  Error adding COM hook
+     1  COMHook_IMMDeviceEnumerator_EnumAudioEndpoints
+     1  COMHook_IMMDeviceEnumerator_GetDefaultAudioEndpoint
+     1  COMHook_IMMDeviceEnumerator_GetDevice
+     1  COMHook_IMMDeviceCollection_Item
+     1  COMHook_IMMDevice_Activate
+     1  DsShortRuntime_GetHookAPIs
+     1  SeHookManagerCreate
+     1  Overflow calculating HooksExSize
+     1  SeHookManagerAddHooks
+     1  Ignoring bad hook at index %d
+     1  Attempt to hook a NULL callback is illegal
+     1  SeHookManagerAddCallback
+     1  Attempt to find a NULL hook is illegal
+     1  SeHookManagerGetCallback
+     1  Duplicate hooks present for same hook function. They cannot be chained together, and will branch instead
+     1  SepHookManagerBuildChain
+     1  Multiple hooks resolve to same API in hookset %ld.They will be chained together
+     1  Unresolved hook
+     1  Ignoring hook %d with no ModuleName
+     1  SepHookManagerResolveHookset
+     1  SeHookManagerUnresolveHooks
+     1  SeHookManagerGetProcAddress
+     1  <HOOK MODULE="%s" FUNCTION="ORD%ld" COUNT=%d/>
+     1  <HOOK MODULE="%s" FUNCTION="%s" COUNT=%d/>
+     1  Failed to create IAT Hook Manager
+     1  SeEngineInstallHooks
+     1  Failed to enum hooks [%x]
+     1  Failed to create EAT Hook Manager
+     1  Failed to add hooks for %S
+     1  Failed to get address of GetHookAPIs
+     1  Failed to allocate class id
+     1  SeComRouterAddHook
+     1  Failed to add com hook
+     1  SeComRouterUnhookDll
+     1  Cleanup of COM HookedObjects on unload of %S
+     1  Class factory
+     1  SeComRouterHookObject
+     1  Failed to patch QueryInterface hook for %p
+     1  Failed to patch Release hook for %p
+     1  Shim COM mechanism failed to find hook %p
+     1  SeComRouterDumpHooks
+     1  <COMHOOK CLSID="%S" IID="%S" INDEX="%d"/>
+     1  <WINRTHOOK ACTID="%S" IID="%S" INDEX="%d"/>
+     1  Ignoring parent->child hook: %S!ORD%ld
+     1  SepRouterHookImportedApi
+     1  Ignoring parent->child hook: %S!%s
+     1  Ignoring kernel32->kernelbase hook: ORD%ld
+     1  Ignoring kernel32->kernelbase hook: %s
+     1  Excluding already hooked module %S
+     1  Failed to hook API # %ld in %S
+     1  Failed to mark the module as hooked
+     1  SepRouterHookExportedApi
+     1  SepRouterHookEat
+     1  Failed to hook EAT for %S
+     1  SeRouterHookDll
+     1  Failed to hook IAT for %S
+     1  Failed to unresolve IAT hooks while unloading %S
+     1  SeRouterUnhookDll
+     1  Failed to unresolve hooks while unloading %S
+     1  Failed to remove %S from hooked module list
+     1  Failed to concatenate layer name
+     1  Failed to get layer name in atrLayers[%ld]: ignoring
+     1  Setting layer env variable to %S
+     1  SdbOpenApphelpDetailsDatabaseSP
+     1  DXGUseWarpRenderingEntry.exe
+     1  HookedImport
+     1  HookedExport
+     1  NetDfsGetSupportedNamespaceVersion
+     1  shell\themes\uxtheme\render.cpp
+     1  %SbFilterProcedure_UxthemeNamespace
+     1  5 6 7!8!9":#:#;$<$=%>&>&?'@'@(A)B)C*C*D+E,E,F-F-G.H/H/I0I1J1K2K2L3L4M4M5N6N6O7O8O8P9P:Q:Q;R<R<R=S>S>S?T@T@TAUBUBUCVDVEVEVFVGWGWHWIWJWJXKXLXMXMXNXOXPXQYQYRYSYTYUYUYVYWYXYYYZYZY[Y\X]X^X_X`XaXaXbXcWdWeWfWgWhViVjVkVlUmUnUoUpTqTrTsStSuSvRwRxQyQzQ{P}P~O
+     1  BufferedPaintRenderAnimation
+     1  CompositedWindow::Window
+     1  SAS window class
+     1  HardwareAppSwitcherTextOverlayBackground
+     1  App window cloaked
+     1  QueryAdapterInfo for paravirtualization render failed.
+     1  AmdPowerXpressRequestHighPerformance
+     1  CheckMultiplaneOverlaySupportInternal failed: buffers creation failed allocation, no buffers available
+     1  CheckMultiplaneOverlaySupportInternal failed: Invalid PlaneAttributes.Flags
+     1  CheckMultiplaneOverlaySupportInternal failed: failed to GetDesc from source resource
+     1  CheckMultiplaneOverlaySupportInternal failed: Invalid SrcRect
+     1  CheckMultiplaneOverlaySupportInternal failed: SrcRect must be within plane surface
+     1  CheckMultiplaneOverlaySupportInternal failed: Invalid DstRect
+     1  CheckMultiplaneOverlaySupportInternal failed: Invalid ClipRect
+     1  CheckMultiplaneOverlaySupportInternal failed: Invalid plane blend
+     1  CheckMultiplaneOverlaySupportInternal failed: Invalid plane stretch quality
+     1  CheckMultiplaneOverlaySupportInternal failed: Invalid Swapchain Colorspace
+     1  CheckMultiplaneOverlaySupportInternal failed: Unspecified Rotation is not allowed
+     1  CheckMultiplaneOverlaySupportInternal failed: fullscreen post composition is not allowed for planes other than 0
+     1  CheckMultiplaneOverlaySupportInternal failed: PreferredOutput is null
+     1  CheckMultiplaneOverlaySupportInternal failed: Process is not DWM nor a fullscreen app
+     1  Failed to create proxy window for maximized windowed fullscreen.
+     1  Indirect FS transition: indirect adapter removed, removing render adapter
+     1  Proxy window promotion failed
+     1  XboxGetMultiplaneOverlayPriority
+     1  ext-ms-win-ntuser-window-l1-1-1
+     1  ext-ms-win-ntuser-window-l1-1-2
+     1  ext-ms-win-ntuser-window-l1-1-3
+     1  OverlayStretchBilinear
+     1  OverlayStretchHigh
+     1  DXGI_USAGE_RENDER_TARGET_OUTPUT
+     1  LEGACY_OVERLAY
+     1  DXGI_OVERLAY_COLOR_SPACE_SUPPORT_FLAG_PRESENT
+     1  DXGIMultiplaneOverlayBlend
+     1  DXGIMultiplaneOverlayFlags
+     1  DXGIMultiplaneOverlayStretchQuality
+     1  DXGIOverlayCaps
+     1  DXGIOverlayColorSpaceFlags
+     1  PresentMultiplaneOverlay
+     1  GetMultiplaneOverlayCaps
+     1  CheckMultiplaneOverlaySupport
+     1  CheckMultiplaneOverlaySupportFail
+     1  PresentMultiplaneOverlayChange
+     1  CheckOverlayColorSpaceSupport
+     1  SystemBatteriesPresent: 0x%08X
+     1  PowerGetActualOverlayScheme
+     1  PowerGetEffectiveOverlayScheme
+     1  PowerGetOverlaySchemes
+     1  PowerReadIconResourceSpecifier
+     1  PowerSetActiveOverlayScheme
+     1  WldpFindResourceFailure
+     1  setup_checknamespaces
+     1  Class GUID  - %ws
+     1  Failed to set hardware configuration %ws (Id = %d) to run Respecialize on next use (0x%08x).
+     1  Needs Respecialize: Hardware configuration %ws (Id = %d).
+     1  DevObjClassNameFromGuid
+     1  Respecialize
+     1  hook
+     1  msctf!CThreadInputMgr::_KeyStroke eaten by ItfContextKeyEventSink hook
+     1  ControlRectBottom
+     1  ParentWndClassName
+     1  className
+     1  Microsoft.Windows.Desktop.TextInput.TextServiceFramework
+     1  CicBridge::CreateBackingStore. Unable to install WinEvent hook
+     1  AppCompatClassName
+     1  Chrome_WidgetWin_
+     1  Class GUID of device changed to: %ws.
+     1  Looking for class installer for '%ws'...
+     1  Class installer == %ws
+     1  Error loading class installer: %ws
+     1  No class installer for '%ws'
+     1  Failure loading class installer for class %ws: status 0x%x
+     1  Marked class reinstall property for class %ws
+     1  Failure marking class reinstall property for class %ws: status 0x%x
+     1  Class installer: Enter
+     1  Class installer: Reboot suppressed
+     1  Class installer: Reboot required
+     1  Exception encountered while calling Class Installer!
+     1  Class installer: failed(0x%08x)!
+     1  Class installer: Exit
+     1  Configuring class schema driver settings for %ws [%ws].
+     1  Interface class '%ws' does not exist yet
+     1  Unable to open device interface class key: 0x%02x: %ws
+     1  Interface install directive found for interface class '%ws'
+     1  Installing interface class using section [%ws]
+     1  Unable to create device interface class key: 0x%02x: %ws
+     1  Failed to set Device Class Guid property
+     1  Class driver list is empty
+     1  Unable to build compat list from class list
+     1  Class was excluded
+     1  Class GUID of device remains: %ws.
+     1  {Installing Class}
+     1  Installing device interface class: %ws.
+     1  Installing device class: '%ws' %ws.
+     1  {Install Class Inf Section [%ws]}
+     1  {Install Class Inf Section [%ws] exit (0x%08x)}
+     1  Class install completed with no errors.
+     1  Class: %ws. Install failed.
+     1  {Installing Class exit(0x%08x)}
+     1  Install Device: Configuring device class.
+     1  Install Device: Configuring device class completed.
+     1  Install Device: Configuring device class failed : 0x%02x
+     1  Drp protects file '%ws'class=%d.
+     1  CompareObjectSDToSddl bad class '%ws'
+     1  Copy pszTempSourceFile '%ws'
+     1  SourceInf information obselete - ignored.
+     1  Error deleting class registry property!
+     1  Delete registry key: both root and sub-key are required.
+     1  Unable to set class property
+     1  Unable to validate class property
+     1  Failure setting Class Property
+     1  Failure setting Class Property - Interface
+     1  Class GUID: %ws
+     1  SpFileQueueNodeGetSourceFilename
+     1  SetupDiClassNameFromGuidA
+     1  SetupDiClassNameFromGuidExA
+     1  SetupDiClassNameFromGuidExW
+     1  SetupDiClassNameFromGuidW
+     1  SetupGetSourceFileLocationA
+     1  SetupGetSourceFileLocationW
+     1  SetupGetSourceFileSizeA
+     1  SetupGetSourceFileSizeW
+     1  AlwaysExcludeFromSelect.NTamd64
+     1  ExcludeFromSelect.NTamd64
+     1  DIF_INSTALLDEVICEFILES
+     1  \amd64
+     1  PropVariantToBSTR
+     1  USER32.GetClassNameW
+     1  USER32.SetWindowsHookExW
+     1  StrRetToBSTR
+     1  .vsmacros
+     1  http://www.w3.org/XML/1998/namespace
+     1  targetNamespace="%s"
+     1  EnableShellExecuteHooks
+     1  Fatal: MasterSubclassProc - reference data missing for subclassed window
+     1  com\ole32\com\class\coapi.cxx
+     1  com\ole32\com\class\pexttbl.cxx
+     1  com\ole32\com\class\pattbl.cxx
+     1  api-ms-win-core-com-l1-1-0.CoCreateInstanceFromApp
+     1  api-ms-win-core-com-private-l1-1-1.CoGetInstanceFromFile
+     1  api-ms-win-core-com-private-l1-1-1.CoGetInstanceFromIStorage
+     1  CoRegisterChannelHook
+     1  api-ms-win-core-com-private-l1-1-1.CoRegisterInitializeSpy
+     1  api-ms-win-core-com-private-l1-1-1.CoRevokeInitializeSpy
+     1  api-ms-win-core-com-private-l1-1-1.DllDebugObjectRPCHook
+     1  api-ms-win-core-com-private-l1-1-1.EnableHookObject
+     1  api-ms-win-core-com-private-l1-1-1.GetHookInterface
+     1  Obsolete Font
+     1  C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Incredibuild;C:\Program Files (x86)\Windows Kits\10\Windows 
+     1  disk PNP Window
+     1  Invalid instruction window size (0x%x)
+     1  api-ms-win-core-psapi-obsolete-l1-1-0.dll
+     1  AMD64_UWOP_PUSH_NONVOL Register %x RSP %I64X
+     1  AMD64_UWOP_SAVE_NONVOL Register %x FrameBase %I64X FrameOffs %x RSP %I64X
+     1  AMD64_UWOP_ALLOC_LARGE FrameOffs %x RSP %I64X + %x
+     1  AMD64_UWOP_ALLOC_SMALL Info %x RSP %I64X
+     1  AMD64_UWOP_SAVE_XMM128 Register %x FrameBase %I64X FrameOffs %x RSP %I64X
+     1  AMD64_UWOP_PUSH_MACHFRAME Info %x RetAddr %I64X StkAddr %I64X RSP %I64X
+     1  S_UNAMESPACE_ST
+     1  S_UNAMESPACE
+     1  debugger
+     1  Non-Relocatable overlay
+     1  Searching for symbols using debugger-provided data.
+     1  ! Stack unknown lea esp
+     1  ! Unknown mov esp
+     1      accum frame: ebp %d, eip %d, esp %d, frame %d, unk %d, fp %d, uebp %d
+     1  AMD64_UWOP_ALLOC_LARGE FrameOffs %x %x RSP %I64X + %x
+     1  AMD64_UWOP_SET_FPREG FrameReg %x FrameOffs %x RSP %I64X
+     1  AMD64_UWOP_SAVE_NONVOL_FAR Register %x FrameBase %I64X FrameOffs %x %x RSP %I64X
+     1  AMD64_UWOP_EPILOG OpInfo: %x
+     1  AMD64_UWOP_SPARE OpInfo: %x FrameOffs %x
+     1  AMD64_UWOP_SAVE_XMM128_FAR Register %x FrameBase %I64X FrameOffs %x %x RSP %I64X
+     1  Unwound to matching eip+esp+ebp, ending
+     1    Applying SWU for eip %X esp %X ebp %X args %X
+     1    Result eip %X esp %X ebp %X args %X
+     1    Unwinding trap frame for eip %X esp %X ebp %X
+     1    Applying frame data program for eip %X esp %X ebp %X
+     1    Result eip %X esp %X ebp %X
+     1    Unwind%s: eip %X, esp %X, ebp %X, func %X, first %d, FPO [%d,%d,%d]
+     1    UnwindUnknown: eip %X, esp %X, ebp %X, first %d
+     1      ! Ignoring invalid ebp %X (%X), using esp %X
+     1          ebps %d:%d, ebpf %d, ebpesp %d
+     1          esp changed to %d (%s)
+     1          moved esp+%X to ebp
+     1          esp invalidated
+     1  SymEnumSourceFileTokens
+     1  SymEnumSourceFiles
+     1  SymEnumSourceFilesW
+     1  SymGetSourceFile
+     1  SymGetSourceFileChecksum
+     1  SymGetSourceFileFromToken
+     1  SymGetSourceFileToken
+     1  SymGetSourceFileW
+     1  SourceFileName
+     1  instance constructor of a class with virtual base
+     1  class is intrinsic type
+     1  can't be base class, or method can't be overridden
+     1  is ref class/struct
+     1  is value class/struct
+     1  is interface class/struct
+     1  is objective-c class interface/implementation
+     1  SourceFiles
+     1  sourceFile
+     1  sourceFileID
+     1  $T0 $ebp = $eip $T0 4 + ^ = $ebp $T0 ^ = $esp $T0 8 + =
+     1  $T0 .raSearch 4 - = $ebp $T0 ^ = $eip $T0 4 + ^ = $esp $T0 8 + =
+     1  $T2 $esp = $T0 .raSearchStart = $eip $T0 ^ = $esp $T0 4 + = $ebp $ebp = $ebx $ebx =
+     1  $T0 $esp = $eip $T0 ^ = $esp $T0 4 + = $ebp $ebp = $ebx $ebx = $eax $eax = $ecx $ecx = $edx $edx = $esi $esi = $edi $edi =
+     1  $T2 $esp = $T0 .raSearchStart =
+     1  The debugger SYMSRV client could not find a UNC store specified
+     1  The debugger SYMSRV client failed accessing an UNC path. This could be
+     1  The debugger SYMSRV client failed accessing an UNC store.
+     1  Consider cleaning your cache* directory. (<debugger install directory>\sym)
+     1  The process that you are attempting to attach to is already being debugged. Only one debugger can be invasively attached to a process at a time. A non-invasive attach is still possible when another debugger is attached.
+     1  Please consider cleaning your cache* directory. (<debugger install directory>\sym).
+     1  The debugger failed while allocating memory for internal structures.
+     1  The debugger failed reading the PE image header for the module.
+     1  an obsolete or invalid format. Run !chksym to see more detailed
+     1  The debugger failed allocating memory for internal structures.
+     1  The following %s did not respond and were excluded during symbol loading:
+     1  Unable to release the symbol server resources (please try later or restart the debugger)
+     1  $T0 .raSearchStart = $eip $T0 ^ = $esp $T0 4 + = $ebp $T0 
+     1  RecvResponse
+     1  ERROR_BAD_NET_RESP
+     1  ERROR_HTTP_INVALID_SERVER_RESPONSE
+     1  WINHTTP_CALLBACK_STATUS_RECEIVING_RESPONSE
+     1  WINHTTP_CALLBACK_STATUS_RESPONSE_RECEIVED
+     1  WINHTTP_CALLBACK_STATUS_INTERMEDIATE_RESPONSE
+     1  WINHTTP_OPTION_RECEIVE_RESPONSE_TIMEOUT
+     1  WINHTTP_OPTION_MAX_RESPONSE_HEADER_SIZE
+     1  WINHTTP_OPTION_MAX_RESPONSE_DRAIN_SIZE
+     1  WinHttpReceiveResponse()
+     1  ForceFailure
+     1  SbFilterProcedure_DwmApiNamespace
+     1  DwmRenderGesture
+     1  DwmpRenderFlick
+     1  C:\Program Files\Exens;C:\Windows\SYSTEM32;C:\Windows\system;C:\Windows;.;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;Z:\Games\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Incredibuild;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;Z:\Program Files (x86)\cursor\resources\app\bin;C:\Program Files\dotnet\;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Windows\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps
+     1  C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_2.34.28001.0_x64__8wekyb3d8bbwe\GameBar.exe
+     1  \Device\HarddiskVolume4\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\Discord.exe
+     1  \Device\HarddiskVolume4\Program Files (x86)\EasyAntiCheat_EOS\EasyAntiCheat_EOS.exe
+     1  \Device\HarddiskVolume4\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+     1  HarddiskVolume4\Users\1vvv1\AppData\Local\Discord\app-1.0.9273\modules\discord_utils-1\discord_utils\DiscordSystemHelper.exe
+     1  \Device\HarddiskVolume4\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_2.34.28001.0_x64__8wekyb3d8bbwe\GameBar.exe
+     1  C:\Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_fa50a878363b0cec\LenovoUtilityService.exe
+     1  C:\Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_fa50a878363b0cec\FnHotkeyCapsLKNumLK.exe
+     1  C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe
+     1  C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe
+     1  \Device\HarddiskVolume5\Dowland\discord-nowcast.exe
+     1  D:\Dowland\discord-nowcast.exe
+     1  Windows\System32\DriverStore\FileRepository\lenovofnandfunctionkeys.inf_amd64_fa50a878363b0cec\LenovoUtilityService.exe
+     1  Users\1vvv1\AppData\Local\Discord\app-1.0.9273\Discord.exe
+     1  C:\Program Files\NVIDIA Corporation\NVIDIA App\ShadowPlay\nvsphelper64.exe
+     1  \Device\HarddiskVolume5\Dowland\zapret-discord-youtube-1.10.3\zapret-discord-youtube-1.10.3\bin\winws.exe
+     1  cord_utils\DiscordSystemHelper.exe
+     1  Users\1vvv1\AppData\Local\Discord\app-1.0.9273\modules\discord_utils-1\discord_utils\DiscordSystemHelper.exe
+     1  amd64_fa50a878363b0cec\FnHotkeyUtility.exe

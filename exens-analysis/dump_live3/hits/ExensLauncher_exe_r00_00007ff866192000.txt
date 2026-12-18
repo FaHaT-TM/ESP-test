@@ -1,0 +1,4 @@
+base 0x7ff866192000  size 221184
+
+C:\Program Files (x86)\Steam\logs\gameoverlay_renderer.previous.txt
+C:\Program Files (x86)\Steam\logs\gameoverlay_renderer.txt

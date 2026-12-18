@@ -1,0 +1,32 @@
+len=30519296
+
+=== target RVA 0x3a4584 VA 0x7ff6cd854584 ===
+ qword VA hits: 0 []
+ dword RVA hits: 0 []
+ movabs imm64 hits: []
+ lea rip hits: []
+ generic rip-disp32(likely) disp-pos count: 1 first: ['0x3a44a7']
+
+=== target RVA 0x4066d0 VA 0x7ff6cd8b66d0 ===
+ qword VA hits: 0 []
+ dword RVA hits: 4 ['0x79cbf4', '0x79cc04', '0x1ce9ba4', '0x1ce9bac']
+ movabs imm64 hits: []
+ lea rip hits: []
+ generic rip-disp32(likely) disp-pos count: 11 first: ['0x404b5a', '0x404b8a', '0x404bb8', '0x404ec8', '0x4051da', '0x40520a', '0x405238', '0x405438', '0x40573a', '0x40576a', '0x405798']
+
+=== target RVA 0x544fd0 VA 0x7ff6cd9f4fd0 ===
+ qword VA hits: 5 ['0x7439e8', '0x743b18', '0x743c28', '0x743d18', '0x743e48']
+ dword RVA hits: 1 ['0x1cff4dc']
+ movabs imm64 hits: []
+ lea rip hits: []
+ generic rip-disp32(likely) disp-pos count: 1 first: ['0x544e11']
+
+=== E8 call rel32 ===
+ 0x3a4584: []
+ 0x4066d0: []
+ 0x544fd0: []
+=== E9 jmp rel32 ===
+ 0x3a4584: []
+ 0x4066d0: ['0x404b5c', '0x404b8c', '0x404bba', '0x404eca', '0x4051dc', '0x40520c', '0x40523a', '0x40543a', '0x40573c', '0x40576c', '0x40579a']
+ 0x544fd0: []
+done

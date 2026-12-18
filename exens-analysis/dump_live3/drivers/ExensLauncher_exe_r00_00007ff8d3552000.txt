@@ -1,0 +1,7 @@
+base 0x7ff8d3552000  size 8192
+CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+\Registry\Machine\System\CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+\Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\CurrentControlSet\Services\Tcpip\Parameters
+n k I p x   N w l n k S p x   A p p l e T a l k   I s o T p   P s c h e d       \Registry\Machine\System\CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters
+x   A p p l e T a l k   I s o T p   P s c h e d       \Registry\Machine\System\CurrentControlSet\Services\Tcp\Parameters              \Registry\Machine\System\CurrentControlSet\Services\Tcp\VParameters             \Registry\Machine\System\

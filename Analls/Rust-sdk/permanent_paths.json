@@ -1,0 +1,1273 @@
+{
+  "entries": [
+    {
+      "name": "g_4db2068",
+      "fallback_rva": "0x4db2068",
+      "owner": "crates\\sr-render\\src\\terrain\\grass.rs",
+      "xref_count": 28,
+      "pattern": {
+        "site_rva": "0x475585",
+        "aob": "48 8D 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 8B 88 18 08 00 00 48 8B 90 20 08 00 00 4C 8D 42 FF 4C 89",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": false
+      },
+      "chains": []
+    },
+    {
+      "name": "g_4db2758",
+      "fallback_rva": "0x4db2758",
+      "owner": "unknown",
+      "xref_count": 404,
+      "pattern": {
+        "site_rva": "0x12c1a9",
+        "aob": "48 8B 0D ?? ?? ?? ?? 48 8D 15 ?? ?? ?? ?? 48 0F 45 CA 48 8D 54 24 58 FF 50 20 48 8B B4 24 C0 00",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            680
+          ],
+          "sample_len": 6
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            776
+          ],
+          "sample_len": 3
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            904
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            936
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            56,
+            48
+          ],
+          "sample_len": 2
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            264,
+            0
+          ],
+          "sample_len": 7
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            264,
+            40
+          ],
+          "sample_len": 3
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            264,
+            224
+          ],
+          "sample_len": 85
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            264,
+            264
+          ],
+          "sample_len": 1
+        }
+      ]
+    },
+    {
+      "name": "g_4db27c8",
+      "fallback_rva": "0x4db27c8",
+      "owner": "unknown",
+      "xref_count": 18,
+      "pattern": {
+        "site_rva": "0x385648",
+        "aob": "48 8B 05 ?? ?? ?? ?? 48 85 C0 0F 84 CD 02 00 00 49 8B 4C 24 40 48 89 8C",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            64
+          ],
+          "sample_len": 772
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            96
+          ],
+          "sample_len": 6
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            560
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            96,
+            88
+          ],
+          "sample_len": 3
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            96,
+            408
+          ],
+          "sample_len": 5
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            96,
+            260
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            96,
+            268
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            96,
+            276
+          ]
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            128,
+            240
+          ],
+          "sample_len": 1
+        }
+      ]
+    },
+    {
+      "name": "g_4db6140",
+      "fallback_rva": "0x4db6140",
+      "owner": "crates\\sr-client\\src\\net\\regions.rs",
+      "xref_count": 14,
+      "pattern": {
+        "site_rva": "0x13aab12",
+        "aob": "48 8B 05 ?? ?? ?? ?? 48 8B 14 C8 F0 48 FF 02 0F 8E 41 04 00 00 48 8B 3C",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            544
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            768
+          ],
+          "sample_len": 48
+        }
+      ]
+    },
+    {
+      "name": "g_4db89e8",
+      "fallback_rva": "0x4db89e8",
+      "owner": "crates\\sr-client\\src\\features\\eac\\mod.rs",
+      "xref_count": 21,
+      "pattern": {
+        "site_rva": "0x2691c92",
+        "aob": "48 8B 0D ?? ?? ?? ?? 48 85 C9 74 1E F0 48 FF 09 75 18 48 8D 0D ?? ?? ?? ??",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": []
+    },
+    {
+      "name": "g_4db8a40",
+      "fallback_rva": "0x4db8a40",
+      "owner": "unknown",
+      "xref_count": 17,
+      "pattern": {
+        "site_rva": "0x27aca72",
+        "aob": "48 8D 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 8B 05 ?? ?? ?? ?? 48 D1 E0 48 85 C0 0F 84 55 FF FF FF E8 ?? ?? ?? ??",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": []
+    },
+    {
+      "name": "g_4db8a90",
+      "fallback_rva": "0x4db8a90",
+      "owner": "crates\\sr-client\\src\\features\\gameobjects\\audio.rs",
+      "xref_count": 37,
+      "pattern": {
+        "site_rva": "0x80e38d",
+        "aob": "48 8B 05 ?? ?? ?? ?? C1 E7 04 F6 44 38 05 20 74 B2 E9 ?? ?? ?? ?? 48 89",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": []
+    },
+    {
+      "name": "g_4dbc720",
+      "fallback_rva": "0x4dbc720",
+      "owner": "crates\\sr-client\\src\\net\\regions.rs",
+      "xref_count": 16,
+      "pattern": {
+        "site_rva": "0xe0878d",
+        "aob": "48 8B 05 ?? ?? ?? ?? 48 85 C0 0F 84 94 00 00 00 F0 48 FF 00 0F 8E 05 03",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            496
+          ],
+          "sample_len": 3
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            112,
+            96
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            112,
+            104
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            112,
+            108
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            112,
+            112
+          ]
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            232,
+            56
+          ],
+          "sample_len": 54
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            232,
+            152
+          ],
+          "sample_len": 3
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            232,
+            312
+          ],
+          "sample_len": 54
+        }
+      ]
+    },
+    {
+      "name": "g_4dbc730",
+      "fallback_rva": "0x4dbc730",
+      "owner": "crates\\sr-client\\src\\features\\anomaly\\mod.rs",
+      "xref_count": 60,
+      "pattern": {
+        "site_rva": "0x84b9ac",
+        "aob": "48 8D 1D ?? ?? ?? ?? 4C 8D B4 24 18 01 00 00 0F 1F 44 00 00 48 8D 72 48",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            64
+          ],
+          "sample_len": 2
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            848
+          ],
+          "sample_len": 2
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            168,
+            248
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            296,
+            480
+          ],
+          "sample_len": 99
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            336,
+            456
+          ],
+          "sample_len": 99
+        }
+      ]
+    },
+    {
+      "name": "g_4dbc7a8",
+      "fallback_rva": "0x4dbc7a8",
+      "owner": "unknown",
+      "xref_count": 15,
+      "pattern": {
+        "site_rva": "0x32a7a9a",
+        "aob": "48 8B 05 ?? ?? ?? ?? F0 48 FF 00 0F 8E 9D 02 00 00 4C 8B 35 ?? ?? ?? ??",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            32
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            224
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            632
+          ],
+          "sample_len": 10
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            656
+          ],
+          "sample_len": 2
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            896
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            208,
+            24
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            224,
+            24
+          ],
+          "sample_len": 2
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            224,
+            232
+          ],
+          "sample_len": 1
+        }
+      ]
+    },
+    {
+      "name": "g_4dbcd58",
+      "fallback_rva": "0x4dbcd58",
+      "owner": "crates\\sr-client\\src\\screens\\inventory\\textures.rs",
+      "xref_count": 29,
+      "pattern": {
+        "site_rva": "0x9faad4",
+        "aob": "48 8D 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 83 3D 70 22 3C 04 00 0F 85 DD FD",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            24
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            96
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            168
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            312
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            512
+          ],
+          "sample_len": 3
+        }
+      ]
+    },
+    {
+      "name": "g_4dbcd68",
+      "fallback_rva": "0x4dbcd68",
+      "owner": "unknown",
+      "xref_count": 25,
+      "pattern": {
+        "site_rva": "0x17ad763",
+        "aob": "48 8B 05 ?? ?? ?? ?? F0 48 FF 00 0F 8E C2 01 00 00 4C 8B 25 ?? ?? ?? ??",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            344
+          ],
+          "sample_len": 1
+        }
+      ]
+    },
+    {
+      "name": "g_4dbcdb0",
+      "fallback_rva": "0x4dbcdb0",
+      "owner": "crates\\sr-anim\\src\\graph\\blend_space.rs",
+      "xref_count": 191,
+      "pattern": {
+        "site_rva": "0x70145c",
+        "aob": "48 8D 1D ?? ?? ?? ?? 0F 57 FF EB 55 0F 1F 84 00 00 00 00 00 45 0F 58 DA",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": []
+    },
+    {
+      "name": "g_4dbce80",
+      "fallback_rva": "0x4dbce80",
+      "owner": "crates\\sr-game\\src\\controller\\camera_view.rs",
+      "xref_count": 28,
+      "pattern": {
+        "site_rva": "0x18cb68b",
+        "aob": "48 8B 05 ?? ?? ?? ?? F3 0F 10 34 88 31 F6 0F 2E C0 41 0F 4B F0 8B 05 EA",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": []
+    },
+    {
+      "name": "g_4dbf0c0",
+      "fallback_rva": "0x4dbf0c0",
+      "owner": "crates\\sr-world\\src\\gameobject\\world.rs",
+      "xref_count": 4,
+      "pattern": {
+        "site_rva": "0x3c31db5",
+        "aob": "48 8B 05 ?? ?? ?? ?? F0 48 FF 00 0F 8E 66 07 00 00 4C 8B 0D ?? ?? ?? ??",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            24
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            152
+          ],
+          "sample_len": 1
+        }
+      ]
+    },
+    {
+      "name": "g_4dcba80",
+      "fallback_rva": "0x4dcba80",
+      "owner": "unknown",
+      "xref_count": 978,
+      "pattern": {
+        "site_rva": "0xc341b",
+        "aob": "48 8B 05 ?? ?? ?? ?? 48 85 C0 0F 84 F9 12 00 00 4C 89 AC 24 B0 00 00 00",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            752
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            864
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            872
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            880
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            0,
+            12
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            0,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "name": "g_4dcba88",
+      "fallback_rva": "0x4dcba88",
+      "owner": "unknown",
+      "xref_count": 976,
+      "pattern": {
+        "site_rva": "0xc3442",
+        "aob": "48 8B 3D ?? ?? ?? ?? 48 85 FF 0F 84 E3 12 00 00 FF 56 18 48 33 47 08 49",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": []
+    },
+    {
+      "name": "g_4dcdd10",
+      "fallback_rva": "0x4dcdd10",
+      "owner": "crates\\sr-client\\src\\features\\external_images.rs",
+      "xref_count": 56,
+      "pattern": {
+        "site_rva": "0x450d50",
+        "aob": "4C 8B 25 ?? ?? ?? ?? 4D 85 E4 74 6B 31 C9 41 2A 4C 24 18 49 89 F1 49 D3",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            664
+          ],
+          "sample_len": 1
+        }
+      ]
+    },
+    {
+      "name": "g_4dcdd28",
+      "fallback_rva": "0x4dcdd28",
+      "owner": "crates\\sr-client\\src\\screens\\inventory\\stack_view.rs",
+      "xref_count": 14,
+      "pattern": {
+        "site_rva": "0x47411e",
+        "aob": "4C 89 35 ?? ?? ?? ?? 48 C7 C3 FF FF FF FF 48 8D 3D ?? ?? ?? ?? 83 3E 02",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            400,
+            288
+          ],
+          "sample_len": 5
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            512,
+            344
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            512,
+            368
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            512,
+            392
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            512,
+            416
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            512,
+            440
+          ],
+          "sample_len": 1
+        }
+      ]
+    },
+    {
+      "name": "g_4dd83a0",
+      "fallback_rva": "0x4dd83a0",
+      "owner": "crates\\sr-client\\src\\world\\inventory\\views\\services.rs",
+      "xref_count": 7,
+      "pattern": {
+        "site_rva": "0x37712e9",
+        "aob": "48 8D 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 89 3D ?? ?? ?? ?? 0F 28 84 24 80",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": []
+    },
+    {
+      "name": "g_4dd8440",
+      "fallback_rva": "0x4dd8440",
+      "owner": "crates\\sr-client\\src\\world\\inventory\\views\\actions.rs",
+      "xref_count": 225,
+      "pattern": {
+        "site_rva": "0x9c5e3b",
+        "aob": "48 8B 3D ?? ?? ?? ?? 48 85 FF 75 15 8B 0D FB 72 3F 04 48 8D 3D ?? ?? ?? ??",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            8
+          ],
+          "sample_len": 495
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            48
+          ],
+          "sample_len": 402
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            160
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            184
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            416
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            440
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            520
+          ],
+          "sample_len": 33
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            544
+          ],
+          "sample_len": 33
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            568
+          ],
+          "sample_len": 33
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            592
+          ],
+          "sample_len": 33
+        }
+      ]
+    },
+    {
+      "name": "g_4dd8458",
+      "fallback_rva": "0x4dd8458",
+      "owner": "crates\\sr-render\\src\\scene\\sun_shadow_cache.rs",
+      "xref_count": 5,
+      "pattern": {
+        "site_rva": "0x398b037",
+        "aob": "48 8B 0D ?? ?? ?? ?? 4D 8B 20 48 85 C9 74 6B 4C 39 E1 75 66 48 39 3D ?? ?? ?? ??",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            24
+          ],
+          "sample_len": 4096
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            48
+          ],
+          "sample_len": 512
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            72
+          ],
+          "sample_len": 256
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            96
+          ],
+          "sample_len": 64
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            368
+          ],
+          "sample_len": 80
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            8
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            80
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            152
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            224
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            296
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            368
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            440
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            144,
+            8
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            144,
+            32
+          ],
+          "sample_len": 1
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            144,
+            56
+          ],
+          "sample_len": 1
+        }
+      ]
+    },
+    {
+      "name": "g_4dd8460",
+      "fallback_rva": "0x4dd8460",
+      "owner": "crates\\sr-render\\src\\scene\\sun_shadow_cache.rs",
+      "xref_count": 1,
+      "pattern": {
+        "site_rva": "0x398b58b",
+        "aob": "48 89 3D ?? ?? ?? ?? 4C 89 35 ?? ?? ?? ?? 40 84 ED 75 13 48 8B 05 ?? ?? ?? ??",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            64
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            664
+          ],
+          "sample_len": 5
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            720
+          ],
+          "sample_len": 5
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            24,
+            80
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            24,
+            88
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            24,
+            104
+          ]
+        },
+        {
+          "kind": "mat4",
+          "offsets": [
+            0,
+            24,
+            296
+          ]
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            64
+          ],
+          "sample_len": 3
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            112
+          ],
+          "sample_len": 3
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            160
+          ],
+          "sample_len": 3
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            336
+          ],
+          "sample_len": 27715
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            120,
+            384
+          ],
+          "sample_len": 11853
+        }
+      ]
+    },
+    {
+      "name": "g_4dd8468",
+      "fallback_rva": "0x4dd8468",
+      "owner": "crates\\sr-render\\src\\scene\\sun_shadow_cache.rs",
+      "xref_count": 5,
+      "pattern": {
+        "site_rva": "0x398b054",
+        "aob": "48 8B 0D ?? ?? ?? ?? F0 48 FF 01 0F 8E 25 06 00 00 48 8B 0D ?? ?? ?? ??",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            24
+          ],
+          "sample_len": 4
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            744
+          ],
+          "sample_len": 2
+        }
+      ]
+    },
+    {
+      "name": "g_4dd8470",
+      "fallback_rva": "0x4dd8470",
+      "owner": "crates\\sr-client\\src\\app\\startup_display.rs",
+      "xref_count": 10,
+      "pattern": {
+        "site_rva": "0x3bf12e8",
+        "aob": "48 8D 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? EB 3D 31 C0 48 89 84 24 B8 01 00 00",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": []
+    },
+    {
+      "name": "g_4dd8490",
+      "fallback_rva": "0x4dd8490",
+      "owner": "crates\\sr-world\\src\\gameobject\\behaviour\\mod.rs",
+      "xref_count": 111,
+      "pattern": {
+        "site_rva": "0xa15d93",
+        "aob": "48 8B 0D ?? ?? ?? ?? 48 85 C9 75 15 8B 05 F3 97 3A 04 48 8D 0D ?? ?? ?? ??",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": [
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            0
+          ],
+          "sample_len": 46
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            64
+          ],
+          "sample_len": 46
+        },
+        {
+          "kind": "rust_vec",
+          "offsets": [
+            0,
+            544
+          ],
+          "sample_len": 4
+        }
+      ]
+    },
+    {
+      "name": "g_4ddb600",
+      "fallback_rva": "0x4ddb600",
+      "owner": "unknown",
+      "xref_count": 20,
+      "pattern": {
+        "site_rva": "0x4257ff0",
+        "aob": "48 89 05 ?? ?? ?? ?? B9 0C 00 00 00 E8 ?? ?? ?? ?? 32 C0 E9 ?? ?? ?? ??",
+        "disp_offset": 3,
+        "insn_len": 7,
+        "unique": true
+      },
+      "chains": []
+    }
+  ]
+}

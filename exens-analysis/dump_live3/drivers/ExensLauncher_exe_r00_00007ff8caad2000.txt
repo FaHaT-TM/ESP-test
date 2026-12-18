@@ -1,0 +1,2 @@
+base 0x7ff8caad2000  size 36864
+\ M i c r o s o f t \ C r y p t o g r a p h y \ T V O   DebugFlags      SYSTEM\CurrentControlSet\Services\crypt32       CRYPT_DEBUG_FORCE_FREE_LIBRARY          IPHLPAPI.DLL    WLDAP32.dll     CRYPTBASE.dll   WINHTTP.dll

@@ -1,0 +1,1458 @@
+{
+ "pid": 10600,
+ "path": "C:\\Program Files\\Exens\\ExensService.exe",
+ "base": 140697982926848,
+ "size_image": 30519296,
+ "regions": [
+  {
+   "file": "regions/r0001_0000000000010000.bin",
+   "base": 65536,
+   "size": 65536
+  },
+  {
+   "file": "regions/r0002_0000000000020000.bin",
+   "base": 131072,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0004_0000000000030000.bin",
+   "base": 196608,
+   "size": 118784
+  },
+  {
+   "file": "regions/r0008_000000000014c000.bin",
+   "base": 1359872,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0009_0000000000150000.bin",
+   "base": 1376256,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0011_0000000000160000.bin",
+   "base": 1441792,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0013_0000000000170000.bin",
+   "base": 1507328,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0015_0000000000180000.bin",
+   "base": 1572864,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0017_0000000000190000.bin",
+   "base": 1638400,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0019_00000000001a0000.bin",
+   "base": 1703936,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0022_00000000001b0000.bin",
+   "base": 1769472,
+   "size": 69632
+  },
+  {
+   "file": "regions/r0024_00000000001d0000.bin",
+   "base": 1900544,
+   "size": 20480
+  },
+  {
+   "file": "regions/r0026_00000000001e0000.bin",
+   "base": 1966080,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0028_00000000001f0000.bin",
+   "base": 2031616,
+   "size": 32768
+  },
+  {
+   "file": "regions/r0031_0000000000364000.bin",
+   "base": 3555328,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0033_0000000000371000.bin",
+   "base": 3608576,
+   "size": 73728
+  },
+  {
+   "file": "regions/r0035_000000000039b000.bin",
+   "base": 3780608,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0037_0000000000400000.bin",
+   "base": 4194304,
+   "size": 823296
+  },
+  {
+   "file": "regions/r0039_00000000004d0000.bin",
+   "base": 5046272,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0042_0000000000540000.bin",
+   "base": 5505024,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0044_0000000000570000.bin",
+   "base": 5701632,
+   "size": 1044480
+  },
+  {
+   "file": "regions/r0049_000000000096c000.bin",
+   "base": 9879552,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0050_0000000000970000.bin",
+   "base": 9895936,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0053_00000000009e0000.bin",
+   "base": 10354688,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0055_0000000000be0000.bin",
+   "base": 12451840,
+   "size": 1576960
+  },
+  {
+   "file": "regions/r0057_0000000000d70000.bin",
+   "base": 14090240,
+   "size": 86016
+  },
+  {
+   "file": "regions/r0060_0000000000e80000.bin",
+   "base": 15204352,
+   "size": 28672
+  },
+  {
+   "file": "regions/r0062_0000000000e90000.bin",
+   "base": 15269888,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0065_0000000000f00000.bin",
+   "base": 15728640,
+   "size": 536576
+  },
+  {
+   "file": "regions/r0067_0000000000f90000.bin",
+   "base": 16318464,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0070_0000000001100000.bin",
+   "base": 17825792,
+   "size": 3375104
+  },
+  {
+   "file": "regions/r0074_000000000153c000.bin",
+   "base": 22265856,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0077_0000000001630000.bin",
+   "base": 23265280,
+   "size": 65536
+  },
+  {
+   "file": "regions/r0080_000000000173c000.bin",
+   "base": 24363008,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0083_000000000183c000.bin",
+   "base": 25411584,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0086_000000000193c000.bin",
+   "base": 26460160,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0089_0000000001a3c000.bin",
+   "base": 27508736,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0092_0000000001b3c000.bin",
+   "base": 28557312,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0095_0000000001c3c000.bin",
+   "base": 29605888,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0098_0000000001d3c000.bin",
+   "base": 30654464,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0100_000000007ffe0000.bin",
+   "base": 2147352576,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0102_000000007ffe4000.bin",
+   "base": 2147368960,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0104_00007df4fde90000.bin",
+   "base": 138491185397760,
+   "size": 20480
+  },
+  {
+   "file": "regions/r0108_00007df5fffb0000.bin",
+   "base": 138495515099136,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0110_00007df5fffc0000.bin",
+   "base": 138495515164672,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0112_00007df5fffd0000.bin",
+   "base": 138495515230208,
+   "size": 143360
+  },
+  {
+   "file": "regions/r0115_00007df600006000.bin",
+   "base": 138495515451392,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0117_00007df600015000.bin",
+   "base": 138495515512832,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0119_00007df600025000.bin",
+   "base": 138495515578368,
+   "size": 20480
+  },
+  {
+   "file": "regions/r0121_00007df600039000.bin",
+   "base": 138495515660288,
+   "size": 45056
+  },
+  {
+   "file": "regions/r0123_00007df600075000.bin",
+   "base": 138495515906048,
+   "size": 32768
+  },
+  {
+   "file": "regions/r0129_00007ff5db352000.bin",
+   "base": 140693921406976,
+   "size": 483328
+  },
+  {
+   "file": "regions/r0132_00007ff5e284e000.bin",
+   "base": 140694044073984,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0134_00007ff5e2a63000.bin",
+   "base": 140694046257152,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0136_00007ff5e3280000.bin",
+   "base": 140694054764544,
+   "size": 36864
+  },
+  {
+   "file": "regions/r0138_00007ff5e32b2000.bin",
+   "base": 140694054969344,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0140_00007ff5e334c000.bin",
+   "base": 140694055600128,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0142_00007ff5e335e000.bin",
+   "base": 140694055673856,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0144_00007ff5e33c8000.bin",
+   "base": 140694056108032,
+   "size": 20480
+  },
+  {
+   "file": "regions/r0146_00007ff5e33e6000.bin",
+   "base": 140694056230912,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0148_00007ff5e3467000.bin",
+   "base": 140694056759296,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0150_00007ff5e346f000.bin",
+   "base": 140694056792064,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0152_00007ff5e34b6000.bin",
+   "base": 140694057082880,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0154_00007ff5e34c6000.bin",
+   "base": 140694057148416,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0156_00007ff5e34d3000.bin",
+   "base": 140694057201664,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0158_00007ff5e34db000.bin",
+   "base": 140694057234432,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0160_00007ff5e34e4000.bin",
+   "base": 140694057271296,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0162_00007ff5e34f0000.bin",
+   "base": 140694057320448,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0164_00007ff5e34f5000.bin",
+   "base": 140694057340928,
+   "size": 114688
+  },
+  {
+   "file": "regions/r0166_00007ff5e3513000.bin",
+   "base": 140694057463808,
+   "size": 36864
+  },
+  {
+   "file": "regions/r0168_00007ff5e3527000.bin",
+   "base": 140694057545728,
+   "size": 20480
+  },
+  {
+   "file": "regions/r0170_00007ff5e3532000.bin",
+   "base": 140694057590784,
+   "size": 57344
+  },
+  {
+   "file": "regions/r0172_00007ff5e3570000.bin",
+   "base": 140694057844736,
+   "size": 57344
+  },
+  {
+   "file": "regions/r0174_00007ff5e3581000.bin",
+   "base": 140694057914368,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0176_00007ff5e3586000.bin",
+   "base": 140694057934848,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0178_00007ff5e358a000.bin",
+   "base": 140694057951232,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0180_00007ff5e359b000.bin",
+   "base": 140694058020864,
+   "size": 36864
+  },
+  {
+   "file": "regions/r0183_00007ff6cd4b0000.bin",
+   "base": 140697982926848,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0184_00007ff6cd4b1000.bin",
+   "base": 140697982930944,
+   "size": 6709248
+  },
+  {
+   "file": "regions/r0185_00007ff6cdb17000.bin",
+   "base": 140697989640192,
+   "size": 1904640
+  },
+  {
+   "file": "regions/r0186_00007ff6cdce8000.bin",
+   "base": 140697991544832,
+   "size": 86016
+  },
+  {
+   "file": "regions/r0187_00007ff6cdcfd000.bin",
+   "base": 140697991630848,
+   "size": 323584
+  },
+  {
+   "file": "regions/r0188_00007ff6cdd4c000.bin",
+   "base": 140697991954432,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0189_00007ff6cdd4d000.bin",
+   "base": 140697991958528,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0191_00007ff6cdd51000.bin",
+   "base": 140697991974912,
+   "size": 229376
+  },
+  {
+   "file": "regions/r0192_00007ff6cdd89000.bin",
+   "base": 140697992204288,
+   "size": 24576
+  },
+  {
+   "file": "regions/r0193_00007ff6cdd8f000.bin",
+   "base": 140697992228864,
+   "size": 8908800
+  },
+  {
+   "file": "regions/r0194_00007ff6ce60e000.bin",
+   "base": 140698001137664,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0195_00007ff6ce60f000.bin",
+   "base": 140698001141760,
+   "size": 12275712
+  },
+  {
+   "file": "regions/r0196_00007ff6cf1c4000.bin",
+   "base": 140698013417472,
+   "size": 28672
+  },
+  {
+   "file": "regions/r0198_00007ff8a98d0000.bin",
+   "base": 140705973207040,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0199_00007ff8a98d1000.bin",
+   "base": 140705973211136,
+   "size": 139264
+  },
+  {
+   "file": "regions/r0200_00007ff8a98f3000.bin",
+   "base": 140705973350400,
+   "size": 36864
+  },
+  {
+   "file": "regions/r0201_00007ff8a98fc000.bin",
+   "base": 140705973387264,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0202_00007ff8a98fd000.bin",
+   "base": 140705973391360,
+   "size": 28672
+  },
+  {
+   "file": "regions/r0204_00007ff8ca010000.bin",
+   "base": 140706517680128,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0205_00007ff8ca011000.bin",
+   "base": 140706517684224,
+   "size": 1462272
+  },
+  {
+   "file": "regions/r0206_00007ff8ca176000.bin",
+   "base": 140706519146496,
+   "size": 393216
+  },
+  {
+   "file": "regions/r0207_00007ff8ca1d6000.bin",
+   "base": 140706519539712,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0208_00007ff8ca1d9000.bin",
+   "base": 140706519552000,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0209_00007ff8ca1db000.bin",
+   "base": 140706519560192,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0210_00007ff8ca1dc000.bin",
+   "base": 140706519564288,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0211_00007ff8ca1dd000.bin",
+   "base": 140706519568384,
+   "size": 106496
+  },
+  {
+   "file": "regions/r0212_00007ff8ca1f7000.bin",
+   "base": 140706519674880,
+   "size": 106496
+  },
+  {
+   "file": "regions/r0214_00007ff8cacb0000.bin",
+   "base": 140706530918400,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0215_00007ff8cacb1000.bin",
+   "base": 140706530922496,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0216_00007ff8cacb4000.bin",
+   "base": 140706530934784,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0217_00007ff8cacb6000.bin",
+   "base": 140706530942976,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0218_00007ff8cacb7000.bin",
+   "base": 140706530947072,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0220_00007ff8cd310000.bin",
+   "base": 140706571157504,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0221_00007ff8cd311000.bin",
+   "base": 140706571161600,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0222_00007ff8cd314000.bin",
+   "base": 140706571173888,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0223_00007ff8cd317000.bin",
+   "base": 140706571186176,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0224_00007ff8cd318000.bin",
+   "base": 140706571190272,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0226_00007ff8cd780000.bin",
+   "base": 140706575810560,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0227_00007ff8cd781000.bin",
+   "base": 140706575814656,
+   "size": 61440
+  },
+  {
+   "file": "regions/r0228_00007ff8cd790000.bin",
+   "base": 140706575876096,
+   "size": 32768
+  },
+  {
+   "file": "regions/r0229_00007ff8cd798000.bin",
+   "base": 140706575908864,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0230_00007ff8cd799000.bin",
+   "base": 140706575912960,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0232_00007ff8cd7a0000.bin",
+   "base": 140706575941632,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0233_00007ff8cd7a1000.bin",
+   "base": 140706575945728,
+   "size": 24576
+  },
+  {
+   "file": "regions/r0234_00007ff8cd7a7000.bin",
+   "base": 140706575970304,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0235_00007ff8cd7ab000.bin",
+   "base": 140706575986688,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0236_00007ff8cd7ac000.bin",
+   "base": 140706575990784,
+   "size": 45056
+  },
+  {
+   "file": "regions/r0238_00007ff8cf210000.bin",
+   "base": 140706603663360,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0239_00007ff8cf211000.bin",
+   "base": 140706603667456,
+   "size": 847872
+  },
+  {
+   "file": "regions/r0240_00007ff8cf2e0000.bin",
+   "base": 140706604515328,
+   "size": 143360
+  },
+  {
+   "file": "regions/r0241_00007ff8cf303000.bin",
+   "base": 140706604658688,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0242_00007ff8cf305000.bin",
+   "base": 140706604666880,
+   "size": 86016
+  },
+  {
+   "file": "regions/r0244_00007ff8cf980000.bin",
+   "base": 140706611462144,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0245_00007ff8cf981000.bin",
+   "base": 140706611466240,
+   "size": 40960
+  },
+  {
+   "file": "regions/r0246_00007ff8cf98b000.bin",
+   "base": 140706611507200,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0247_00007ff8cf98f000.bin",
+   "base": 140706611523584,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0248_00007ff8cf990000.bin",
+   "base": 140706611527680,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0250_00007ff8d19c0000.bin",
+   "base": 140706645278720,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0251_00007ff8d19c1000.bin",
+   "base": 140706645282816,
+   "size": 98304
+  },
+  {
+   "file": "regions/r0252_00007ff8d19d9000.bin",
+   "base": 140706645381120,
+   "size": 32768
+  },
+  {
+   "file": "regions/r0253_00007ff8d19e1000.bin",
+   "base": 140706645413888,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0254_00007ff8d19e5000.bin",
+   "base": 140706645430272,
+   "size": 36864
+  },
+  {
+   "file": "regions/r0256_00007ff8d1bd0000.bin",
+   "base": 140706647441408,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0257_00007ff8d1bd1000.bin",
+   "base": 140706647445504,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0258_00007ff8d1bd5000.bin",
+   "base": 140706647461888,
+   "size": 32768
+  },
+  {
+   "file": "regions/r0259_00007ff8d1bdd000.bin",
+   "base": 140706647494656,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0260_00007ff8d1bde000.bin",
+   "base": 140706647498752,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0262_00007ff8d2da0000.bin",
+   "base": 140706666119168,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0263_00007ff8d2da1000.bin",
+   "base": 140706666123264,
+   "size": 155648
+  },
+  {
+   "file": "regions/r0264_00007ff8d2dc7000.bin",
+   "base": 140706666278912,
+   "size": 32768
+  },
+  {
+   "file": "regions/r0265_00007ff8d2dcf000.bin",
+   "base": 140706666311680,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0266_00007ff8d2dd0000.bin",
+   "base": 140706666315776,
+   "size": 32768
+  },
+  {
+   "file": "regions/r0268_00007ff8d3180000.bin",
+   "base": 140706670182400,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0269_00007ff8d3181000.bin",
+   "base": 140706670186496,
+   "size": 167936
+  },
+  {
+   "file": "regions/r0270_00007ff8d31aa000.bin",
+   "base": 140706670354432,
+   "size": 45056
+  },
+  {
+   "file": "regions/r0271_00007ff8d31b5000.bin",
+   "base": 140706670399488,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0272_00007ff8d31b6000.bin",
+   "base": 140706670403584,
+   "size": 20480
+  },
+  {
+   "file": "regions/r0274_00007ff8d34f0000.bin",
+   "base": 140706673786880,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0275_00007ff8d34f1000.bin",
+   "base": 140706673790976,
+   "size": 339968
+  },
+  {
+   "file": "regions/r0276_00007ff8d3544000.bin",
+   "base": 140706674130944,
+   "size": 57344
+  },
+  {
+   "file": "regions/r0277_00007ff8d3552000.bin",
+   "base": 140706674188288,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0278_00007ff8d3554000.bin",
+   "base": 140706674196480,
+   "size": 24576
+  },
+  {
+   "file": "regions/r0280_00007ff8d36e0000.bin",
+   "base": 140706675818496,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0281_00007ff8d36e1000.bin",
+   "base": 140706675822592,
+   "size": 49152
+  },
+  {
+   "file": "regions/r0282_00007ff8d36ed000.bin",
+   "base": 140706675871744,
+   "size": 24576
+  },
+  {
+   "file": "regions/r0283_00007ff8d36f3000.bin",
+   "base": 140706675896320,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0284_00007ff8d36f4000.bin",
+   "base": 140706675900416,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0286_00007ff8d3700000.bin",
+   "base": 140706675949568,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0287_00007ff8d3701000.bin",
+   "base": 140706675953664,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0288_00007ff8d3704000.bin",
+   "base": 140706675965952,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0289_00007ff8d3707000.bin",
+   "base": 140706675978240,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0290_00007ff8d3708000.bin",
+   "base": 140706675982336,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0292_00007ff8d3920000.bin",
+   "base": 140706678177792,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0293_00007ff8d3921000.bin",
+   "base": 140706678181888,
+   "size": 36864
+  },
+  {
+   "file": "regions/r0294_00007ff8d392a000.bin",
+   "base": 140706678218752,
+   "size": 16384
+  },
+  {
+   "file": "regions/r0295_00007ff8d392e000.bin",
+   "base": 140706678235136,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0296_00007ff8d392f000.bin",
+   "base": 140706678239232,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0298_00007ff8d3c10000.bin",
+   "base": 140706681257984,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0299_00007ff8d3c11000.bin",
+   "base": 140706681262080,
+   "size": 110592
+  },
+  {
+   "file": "regions/r0300_00007ff8d3c2c000.bin",
+   "base": 140706681372672,
+   "size": 40960
+  },
+  {
+   "file": "regions/r0301_00007ff8d3c36000.bin",
+   "base": 140706681413632,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0302_00007ff8d3c37000.bin",
+   "base": 140706681417728,
+   "size": 28672
+  },
+  {
+   "file": "regions/r0304_00007ff8d3d60000.bin",
+   "base": 140706682634240,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0305_00007ff8d3d61000.bin",
+   "base": 140706682638336,
+   "size": 106496
+  },
+  {
+   "file": "regions/r0306_00007ff8d3d7b000.bin",
+   "base": 140706682744832,
+   "size": 24576
+  },
+  {
+   "file": "regions/r0307_00007ff8d3d81000.bin",
+   "base": 140706682769408,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0308_00007ff8d3d82000.bin",
+   "base": 140706682773504,
+   "size": 20480
+  },
+  {
+   "file": "regions/r0310_00007ff8d3de0000.bin",
+   "base": 140706683158528,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0311_00007ff8d3de1000.bin",
+   "base": 140706683162624,
+   "size": 409600
+  },
+  {
+   "file": "regions/r0312_00007ff8d3e45000.bin",
+   "base": 140706683572224,
+   "size": 90112
+  },
+  {
+   "file": "regions/r0313_00007ff8d3e5b000.bin",
+   "base": 140706683662336,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0314_00007ff8d3e5c000.bin",
+   "base": 140706683666432,
+   "size": 24576
+  },
+  {
+   "file": "regions/r0316_00007ff8d3e70000.bin",
+   "base": 140706683748352,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0317_00007ff8d3e71000.bin",
+   "base": 140706683752448,
+   "size": 344064
+  },
+  {
+   "file": "regions/r0318_00007ff8d3ec5000.bin",
+   "base": 140706684096512,
+   "size": 245760
+  },
+  {
+   "file": "regions/r0319_00007ff8d3f01000.bin",
+   "base": 140706684342272,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0320_00007ff8d3f02000.bin",
+   "base": 140706684346368,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0321_00007ff8d3f05000.bin",
+   "base": 140706684358656,
+   "size": 32768
+  },
+  {
+   "file": "regions/r0323_00007ff8d3f10000.bin",
+   "base": 140706684403712,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0324_00007ff8d3f11000.bin",
+   "base": 140706684407808,
+   "size": 1249280
+  },
+  {
+   "file": "regions/r0325_00007ff8d4042000.bin",
+   "base": 140706685657088,
+   "size": 1585152
+  },
+  {
+   "file": "regions/r0326_00007ff8d41c5000.bin",
+   "base": 140706687242240,
+   "size": 20480
+  },
+  {
+   "file": "regions/r0327_00007ff8d41ca000.bin",
+   "base": 140706687262720,
+   "size": 245760
+  },
+  {
+   "file": "regions/r0329_00007ff8d4210000.bin",
+   "base": 140706687549440,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0330_00007ff8d4211000.bin",
+   "base": 140706687553536,
+   "size": 671744
+  },
+  {
+   "file": "regions/r0331_00007ff8d42b5000.bin",
+   "base": 140706688225280,
+   "size": 335872
+  },
+  {
+   "file": "regions/r0332_00007ff8d4307000.bin",
+   "base": 140706688561152,
+   "size": 20480
+  },
+  {
+   "file": "regions/r0333_00007ff8d430c000.bin",
+   "base": 140706688581632,
+   "size": 118784
+  },
+  {
+   "file": "regions/r0335_00007ff8d4330000.bin",
+   "base": 140706688729088,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0336_00007ff8d4331000.bin",
+   "base": 140706688733184,
+   "size": 737280
+  },
+  {
+   "file": "regions/r0337_00007ff8d43e5000.bin",
+   "base": 140706689470464,
+   "size": 237568
+  },
+  {
+   "file": "regions/r0338_00007ff8d441f000.bin",
+   "base": 140706689708032,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0339_00007ff8d4422000.bin",
+   "base": 140706689720320,
+   "size": 57344
+  },
+  {
+   "file": "regions/r0341_00007ff8d44e0000.bin",
+   "base": 140706690498560,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0342_00007ff8d44e1000.bin",
+   "base": 140706690502656,
+   "size": 1097728
+  },
+  {
+   "file": "regions/r0343_00007ff8d45ed000.bin",
+   "base": 140706691600384,
+   "size": 229376
+  },
+  {
+   "file": "regions/r0344_00007ff8d4625000.bin",
+   "base": 140706691829760,
+   "size": 28672
+  },
+  {
+   "file": "regions/r0345_00007ff8d462c000.bin",
+   "base": 140706691858432,
+   "size": 69632
+  },
+  {
+   "file": "regions/r0347_00007ff8d4640000.bin",
+   "base": 140706691940352,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0348_00007ff8d4641000.bin",
+   "base": 140706691944448,
+   "size": 327680
+  },
+  {
+   "file": "regions/r0349_00007ff8d4691000.bin",
+   "base": 140706692272128,
+   "size": 98304
+  },
+  {
+   "file": "regions/r0350_00007ff8d46a9000.bin",
+   "base": 140706692370432,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0351_00007ff8d46ab000.bin",
+   "base": 140706692378624,
+   "size": 32768
+  },
+  {
+   "file": "regions/r0353_00007ff8d46c0000.bin",
+   "base": 140706692464640,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0354_00007ff8d46c1000.bin",
+   "base": 140706692468736,
+   "size": 45056
+  },
+  {
+   "file": "regions/r0355_00007ff8d46cc000.bin",
+   "base": 140706692513792,
+   "size": 61440
+  },
+  {
+   "file": "regions/r0356_00007ff8d46db000.bin",
+   "base": 140706692575232,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0357_00007ff8d46dc000.bin",
+   "base": 140706692579328,
+   "size": 24576
+  },
+  {
+   "file": "regions/r0359_00007ff8d49c0000.bin",
+   "base": 140706695610368,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0360_00007ff8d49c1000.bin",
+   "base": 140706695614464,
+   "size": 901120
+  },
+  {
+   "file": "regions/r0361_00007ff8d4a9d000.bin",
+   "base": 140706696515584,
+   "size": 176128
+  },
+  {
+   "file": "regions/r0362_00007ff8d4ac8000.bin",
+   "base": 140706696691712,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0363_00007ff8d4aca000.bin",
+   "base": 140706696699904,
+   "size": 90112
+  },
+  {
+   "file": "regions/r0365_00007ff8d4c80000.bin",
+   "base": 140706698493952,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0366_00007ff8d4c81000.bin",
+   "base": 140706698498048,
+   "size": 479232
+  },
+  {
+   "file": "regions/r0367_00007ff8d4cf6000.bin",
+   "base": 140706698977280,
+   "size": 102400
+  },
+  {
+   "file": "regions/r0368_00007ff8d4d0f000.bin",
+   "base": 140706699079680,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0369_00007ff8d4d11000.bin",
+   "base": 140706699087872,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0370_00007ff8d4d14000.bin",
+   "base": 140706699100160,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0371_00007ff8d4d17000.bin",
+   "base": 140706699112448,
+   "size": 28672
+  },
+  {
+   "file": "regions/r0373_00007ff8d4d20000.bin",
+   "base": 140706699149312,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0374_00007ff8d4d21000.bin",
+   "base": 140706699153408,
+   "size": 434176
+  },
+  {
+   "file": "regions/r0375_00007ff8d4d8b000.bin",
+   "base": 140706699587584,
+   "size": 229376
+  },
+  {
+   "file": "regions/r0376_00007ff8d4dc3000.bin",
+   "base": 140706699816960,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0377_00007ff8d4dc4000.bin",
+   "base": 140706699821056,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0378_00007ff8d4dc5000.bin",
+   "base": 140706699825152,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0379_00007ff8d4dc8000.bin",
+   "base": 140706699837440,
+   "size": 36864
+  },
+  {
+   "file": "regions/r0381_00007ff8d4e00000.bin",
+   "base": 140706700066816,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0382_00007ff8d4e01000.bin",
+   "base": 140706700070912,
+   "size": 61440
+  },
+  {
+   "file": "regions/r0383_00007ff8d4e10000.bin",
+   "base": 140706700132352,
+   "size": 81920
+  },
+  {
+   "file": "regions/r0384_00007ff8d4e24000.bin",
+   "base": 140706700214272,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0385_00007ff8d4e25000.bin",
+   "base": 140706700218368,
+   "size": 24576
+  },
+  {
+   "file": "regions/r0387_00007ff8d4e30000.bin",
+   "base": 140706700263424,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0388_00007ff8d4e31000.bin",
+   "base": 140706700267520,
+   "size": 593920
+  },
+  {
+   "file": "regions/r0389_00007ff8d4ec2000.bin",
+   "base": 140706700861440,
+   "size": 135168
+  },
+  {
+   "file": "regions/r0390_00007ff8d4ee3000.bin",
+   "base": 140706700996608,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0391_00007ff8d4ee5000.bin",
+   "base": 140706701004800,
+   "size": 966656
+  },
+  {
+   "file": "regions/r0393_00007ff8d5c00000.bin",
+   "base": 140706714746880,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0394_00007ff8d5c01000.bin",
+   "base": 140706714750976,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0395_00007ff8d5c03000.bin",
+   "base": 140706714759168,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0396_00007ff8d5c04000.bin",
+   "base": 140706714763264,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0397_00007ff8d5c05000.bin",
+   "base": 140706714767360,
+   "size": 12288
+  },
+  {
+   "file": "regions/r0399_00007ff8d5c20000.bin",
+   "base": 140706714877952,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0400_00007ff8d5c21000.bin",
+   "base": 140706714882048,
+   "size": 2330624
+  },
+  {
+   "file": "regions/r0401_00007ff8d5e5a000.bin",
+   "base": 140706717212672,
+   "size": 811008
+  },
+  {
+   "file": "regions/r0402_00007ff8d5f20000.bin",
+   "base": 140706718023680,
+   "size": 24576
+  },
+  {
+   "file": "regions/r0403_00007ff8d5f26000.bin",
+   "base": 140706718048256,
+   "size": 319488
+  },
+  {
+   "file": "regions/r0405_00007ff8d6050000.bin",
+   "base": 140706719268864,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0406_00007ff8d6051000.bin",
+   "base": 140706719272960,
+   "size": 528384
+  },
+  {
+   "file": "regions/r0407_00007ff8d60d2000.bin",
+   "base": 140706719801344,
+   "size": 217088
+  },
+  {
+   "file": "regions/r0408_00007ff8d6107000.bin",
+   "base": 140706720018432,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0409_00007ff8d6109000.bin",
+   "base": 140706720026624,
+   "size": 36864
+  },
+  {
+   "file": "regions/r0411_00007ff8d61a0000.bin",
+   "base": 140706720645120,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0412_00007ff8d61a1000.bin",
+   "base": 140706720649216,
+   "size": 421888
+  },
+  {
+   "file": "regions/r0413_00007ff8d6208000.bin",
+   "base": 140706721071104,
+   "size": 167936
+  },
+  {
+   "file": "regions/r0414_00007ff8d6231000.bin",
+   "base": 140706721239040,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0415_00007ff8d6232000.bin",
+   "base": 140706721243136,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0416_00007ff8d6233000.bin",
+   "base": 140706721247232,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0417_00007ff8d6235000.bin",
+   "base": 140706721255424,
+   "size": 40960
+  },
+  {
+   "file": "regions/r0419_00007ff8d62a0000.bin",
+   "base": 140706721693696,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0420_00007ff8d62a1000.bin",
+   "base": 140706721697792,
+   "size": 278528
+  },
+  {
+   "file": "regions/r0421_00007ff8d62e5000.bin",
+   "base": 140706721976320,
+   "size": 53248
+  },
+  {
+   "file": "regions/r0422_00007ff8d62f2000.bin",
+   "base": 140706722029568,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0423_00007ff8d62f3000.bin",
+   "base": 140706722033664,
+   "size": 98304
+  },
+  {
+   "file": "regions/r0425_00007ff8d66d0000.bin",
+   "base": 140706726084608,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0426_00007ff8d66d1000.bin",
+   "base": 140706726088704,
+   "size": 1163264
+  },
+  {
+   "file": "regions/r0427_00007ff8d67ed000.bin",
+   "base": 140706727251968,
+   "size": 299008
+  },
+  {
+   "file": "regions/r0428_00007ff8d6836000.bin",
+   "base": 140706727550976,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0429_00007ff8d6837000.bin",
+   "base": 140706727555072,
+   "size": 8192
+  },
+  {
+   "file": "regions/r0430_00007ff8d6839000.bin",
+   "base": 140706727563264,
+   "size": 36864
+  },
+  {
+   "file": "regions/r0431_00007ff8d6842000.bin",
+   "base": 140706727600128,
+   "size": 548864
+  },
+  {
+   "file": "regions/r0433_00007ff8d68d0000.bin",
+   "base": 140706728181760,
+   "size": 4096
+  },
+  {
+   "file": "regions/r0434_00007ff8d68d1000.bin",
+   "base": 140706728185856,
+   "size": 4096
+  }
+ ]
+}

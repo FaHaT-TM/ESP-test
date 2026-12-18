@@ -1,0 +1,26 @@
+base 0xdf0000  size 909312
+discord-nowcast.exe
+eartrumpet.exe
+everything.exe
+explorer.exe
+fnhotkeyutility.exe
+lightshot.exe
+powershell.exe
+prevhost.exe
+regorganizer.exe
+steelseriesggez.exe
+C:\Users\1vvv1\AppData\Local\NVIDIA Corporation\NVIDIA Overlay\CefCache
+Chrome_WidgetWin_0
+Chrome_WidgetWin_1
+Discord Overlay Input Trap
+DiscordDesktopOverlayInputTrap
+DiscordDesktopOverlayMessagePump
+GameOverlay
+NVIDIA GeForce Overlay
+NVIDIA GeForce Overlay DT
+Program Manager
+RateChartOverlayWindow
+SDL_app
+STALCRAFT: X
+Shell_LightDismissOverlay
+TaskListOverlayWnd

@@ -1,0 +1,2 @@
+base 0x7ff8d31aa000  size 45056
+*       *       +       +      *+                                      SYSTEM\CurrentControlSet\Services\NetBT\Parameters      NodeType        DhcpNodeType    ScopeId DhcpScopeId     EnableProxy     EnableDns       \ D e v i c e \

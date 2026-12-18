@@ -1,0 +1,176 @@
+{
+ "source": "dump_live5/image.bin",
+ "image_base": "0x7ff6cd4b0000",
+ "image_size": 30519296,
+ "sig_len": 32,
+ "anchors": 11,
+ "unique": 11,
+ "non_unique": [],
+ "items": [
+  {
+   "rva": "0x399070",
+   "va_hint": "0x7ff6cd849070",
+   "name": "inner_derive_399070",
+   "what": "EVP_PKEY_derive wrapper",
+   "note": "DYNAMIC.md step 9-14",
+   "sig_len": 40,
+   "sig_hex": "48895c240848896c2410488974241848897c2420415441564157b830000000e81c040300482be045",
+   "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "image_hits": 1,
+   "hit_rvas": [
+    "0x399070"
+   ],
+   "unique": true
+  },
+  {
+   "rva": "0x38f734",
+   "va_hint": "0x7ff6cd83f734",
+   "name": "site734_before_final_call",
+   "what": "dead hook, 0 hits in runs",
+   "note": "DYNAMIC.md step 11/12",
+   "sig_len": 16,
+   "sig_hex": "4c8b4f30498bd54c8b442448488bc841",
+   "mask": "ffffffffffffffffffffffffffffffff",
+   "image_hits": 1,
+   "hit_rvas": [
+    "0x38f734"
+   ],
+   "unique": true
+  },
+  {
+   "rva": "0x3a48ce",
+   "va_hint": "0x7ff6cd8548ce",
+   "name": "site48ce_before_call_rax",
+   "what": "enter, 5 bytes before call rax 0x3a48df",
+   "note": "DYNAMIC.md step 12",
+   "sig_len": 16,
+   "sig_hex": "4c8b4c2458498bd74c8b442440488b4f",
+   "mask": "ffffffffffffffffffffffffffffffff",
+   "image_hits": 1,
+   "hit_rvas": [
+    "0x3a48ce"
+   ],
+   "unique": true
+  },
+  {
+   "rva": "0x3a48e1",
+   "va_hint": "0x7ff6cd8548e1",
+   "name": "site48e1_after_call_rax",
+   "what": "after call rax",
+   "note": "DYNAMIC.md step 12",
+   "sig_len": 16,
+   "sig_hex": "8bd885c00f8f190200004d85ff0f851a",
+   "mask": "ffffffffffffffffffffffffffffffff",
+   "image_hits": 1,
+   "hit_rvas": [
+    "0x3a48e1"
+   ],
+   "unique": true
+  },
+  {
+   "rva": "0x3a4771",
+   "va_hint": "0x7ff6cd854771",
+   "name": "site4771_before_3fba90_setup",
+   "what": "before call 0x3fba90",
+   "note": "DYNAMIC.md step 13",
+   "sig_len": 16,
+   "sig_hex": "488b5424404c8d459f488b4d9741b950",
+   "mask": "ffffffffffffffffffffffffffffffff",
+   "image_hits": 1,
+   "hit_rvas": [
+    "0x3a4771"
+   ],
+   "unique": true
+  },
+  {
+   "rva": "0x3a4789",
+   "va_hint": "0x7ff6cd854789",
+   "name": "site4789_after_3fba90",
+   "what": "after call 0x3fba90",
+   "note": "DYNAMIC.md step 13",
+   "sig_len": 16,
+   "sig_hex": "85c07e59488d15ecda2c00488d4d9fe8",
+   "mask": "ffffffffffffffffffffffffffffffff",
+   "image_hits": 1,
+   "hit_rvas": [
+    "0x3a4789"
+   ],
+   "unique": true
+  },
+  {
+   "rva": "0x3a4681",
+   "va_hint": "0x7ff6cd854681",
+   "name": "site4681_before_call_rbx",
+   "what": "enter, 5 bytes before call rbx at 0x3a4695",
+   "note": "DYNAMIC.md step 14",
+   "sig_len": 16,
+   "sig_hex": "4c8b642438488bc8498bd4ffd3488947",
+   "mask": "ffffffffffffffffffffffffffffffff",
+   "image_hits": 1,
+   "hit_rvas": [
+    "0x3a4681"
+   ],
+   "unique": true
+  },
+  {
+   "rva": "0x3a4695",
+   "va_hint": "0x7ff6cd854695",
+   "name": "site4695_after_call_rbx",
+   "what": "after call rbx",
+   "note": "DYNAMIC.md step 14",
+   "sig_len": 16,
+   "sig_hex": "0f85c3000000e890ba02004c8d05e1db",
+   "mask": "ffffffffffffffffffffffffffffffff",
+   "image_hits": 1,
+   "hit_rvas": [
+    "0x3a4695"
+   ],
+   "unique": true
+  },
+  {
+   "rva": "0x38f360",
+   "va_hint": "0x7ff6cd83f360",
+   "name": "derivewrap_38f360",
+   "what": "EVP_PKEY_derive_init_ex (crypto/evp/exchange.c)",
+   "note": "DYNAMIC.md step 12-14",
+   "sig_len": 16,
+   "sig_hex": "e9a30cc6ff90b888000000e840a10300",
+   "mask": "ffffffffffffffffffffffffffffffff",
+   "image_hits": 1,
+   "hit_rvas": [
+    "0x38f360"
+   ],
+   "unique": true
+  },
+  {
+   "rva": "0x544fd0",
+   "va_hint": "0x7ff6cd9f4fd0",
+   "name": "method_544fd0",
+   "what": "method [r14+0x28], eddsa_sig.c",
+   "note": "DYNAMIC.md step 14",
+   "sig_len": 16,
+   "sig_hex": "48895c240857b820000000e8d044e8ff",
+   "mask": "ffffffffffffffffffffffffffffffff",
+   "image_hits": 1,
+   "hit_rvas": [
+    "0x544fd0"
+   ],
+   "unique": true
+  },
+  {
+   "rva": "0x3fba90",
+   "va_hint": "0x7ff6cd8aba90",
+   "name": "evp_param_3fba90",
+   "what": "call target of site4771 (UNDEF label)",
+   "note": "DYNAMIC.md step 13",
+   "sig_len": 16,
+   "sig_hex": "405553565741564157488dac2438ffff",
+   "mask": "ffffffffffffffffffffffffffffffff",
+   "image_hits": 1,
+   "hit_rvas": [
+    "0x3fba90"
+   ],
+   "unique": true
+  }
+ ]
+}

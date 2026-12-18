@@ -1,0 +1,3 @@
+base 0x170000  size 4096
+
+C:\Program Files (x86)\Steam\gameoverlayrenderer64.dll

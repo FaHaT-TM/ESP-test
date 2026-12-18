@@ -1,0 +1,4 @@
+base 0x7ff8ca350000  size 294912
+guidgen.exe
+ntoskrnl.exe
+

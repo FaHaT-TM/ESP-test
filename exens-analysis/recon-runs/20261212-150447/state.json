@@ -1,0 +1,11 @@
+﻿{
+    "stage":  "S2",
+    "status":  "FAIL",
+    "at":  "2026-12-12T15:04:47.6395822+07:00",
+    "gate":  {
+                 "S1":  "PASS"
+             },
+    "root":  "C:\\Users\\1vvv1\\Documents\\.freebuff\\exens-analysis\\recon-runs\\20261212-150447",
+    "failures":  1,
+    "reason":  "game exe outside install path: "
+}

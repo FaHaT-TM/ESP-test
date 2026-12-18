@@ -1,0 +1,8 @@
+﻿0x1A0912	Window Class	STALZONE	True
+0x75081C	NVOpenGLPbuffer	__wglDummyWindowFodder	False
+0xD0AE8	NVOpenGLPbuffer	NVOGLDC invisible	False
+0x510AC6	Winit Thread Event Target		True
+0x2E091E	MSCTFIME UI	MSCTFIME UI	False
+0x340AE4	IME	Default IME	False
+0x120B16	IME	Default IME	False
+0x1907D2	IME	Default IME	False

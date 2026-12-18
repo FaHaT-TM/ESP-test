@@ -1,0 +1,4 @@
+base 0x7ff8d6208000  size 167936
+0 2 x - % 0 2 x % 0 2 x % 0 2 x % 0 2 x % 0 2 x % 0 2 x                 SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   1 2 7 . 0 . 0 .
+SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   1 2 7 . 0 . 0 . 1   \ \                 S Y S T E M \ C u r r e n t C o n t r o l S e t
+q    r    s    t      I   @I    I    I    M    Q         A l i a s       System\CurrentControlSet\Services                  H        2     @ D  A        H           p      H      0 0H    $      G                  (     <       p (    H

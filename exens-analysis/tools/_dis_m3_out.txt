@@ -1,0 +1,95 @@
+r8 err 0x744120 b'ed25519_digest_signverify_init'
+rcx err 0x744070 b'D:\\work\\openssl3-win-build-3.6.0\\providers\\implementations\\signature\\eddsa_sig.c'
+
+=== 0x546860 (first 90) ===
+00546860  48895c2418           mov      qword ptr [rsp + 0x18], rbx
+00546865  57                   push     rdi
+00546866  b870000000           mov      eax, 0x70
+0054686b  e8402ce8ff           call     0x3c94b0
+00546870  482be0               sub      rsp, rax
+00546873  488b05c6182f00       mov      rax, qword ptr [rip + 0x2f18c6]
+0054687a  4833c4               xor      rax, rsp
+0054687d  4889442460           mov      qword ptr [rsp + 0x60], rax
+00546882  488bd9               mov      rbx, rcx
+00546885  488bfa               mov      rdi, rdx
+00546888  488b4a08             mov      rcx, qword ptr [rdx + 8]
+0054688c  4885c9               test     rcx, rcx
+0054688f  0f84bb010000         je       0x546a50
+00546895  33c0                 xor      eax, eax
+00546897  c644242800           mov      byte ptr [rsp + 0x28], 0
+0054689c  f6831c01000001       test     byte ptr [rbx + 0x11c], 1
+005468a3  0f57c0               xorps    xmm0, xmm0
+005468a6  88442459             mov      byte ptr [rsp + 0x59], al
+005468aa  488d442428           lea      rax, [rsp + 0x28]
+005468af  4889442420           mov      qword ptr [rsp + 0x20], rax
+005468b4  0f11442429           movups   xmmword ptr [rsp + 0x29], xmm0
+005468b9  0f11442439           movups   xmmword ptr [rsp + 0x39], xmm0
+005468be  0f11442449           movups   xmmword ptr [rsp + 0x49], xmm0
+005468c3  743d                 je       0x546902
+005468c5  e86698e8ff           call     0x3d0130
+005468ca  4c8d054fd91f00       lea      r8, [rip + 0x1fd94f]
+005468d1  ba98030000           mov      edx, 0x398
+005468d6  488d0d93d71f00       lea      rcx, [rip + 0x1fd793]
+005468dd  e86e99e8ff           call     0x3d0250
+005468e2  4533c9               xor      r9d, r9d
+005468e5  4c8d0554d91f00       lea      r8, [rip + 0x1fd954]
+005468ec  baf2000000           mov      edx, 0xf2
+005468f1  b939000000           mov      ecx, 0x39
+005468f6  e8859ae8ff           call     0x3d0380
+005468fb  33c0                 xor      eax, eax
+005468fd  e98f010000           jmp      0x546a91
+00546902  41b832000000         mov      r8d, 0x32
+00546908  488d542420           lea      rdx, [rsp + 0x20]
+0054690d  e80ed2e4ff           call     0x393b20
+00546912  85c0                 test     eax, eax
+00546914  74e5                 je       0x5468fb
+00546916  488b4c2420           mov      rcx, qword ptr [rsp + 0x20]
+0054691b  488d155ed91f00       lea      rdx, [rip + 0x1fd95e]
+00546922  e81913e9ff           call     0x3d7c40
+00546927  85c0                 test     eax, eax
+00546929  7528                 jne      0x546953
+0054692b  488b4308             mov      rax, qword ptr [rbx + 8]
+0054692f  8b931c010000         mov      edx, dword ptr [rbx + 0x11c]
+00546935  83786002             cmp      dword ptr [rax + 0x60], 2
+00546939  0f8511010000         jne      0x546a50
+0054693f  8bca                 mov      ecx, edx
+00546941  c7831801000001000000 mov      dword ptr [rbx + 0x118], 1
+0054694b  83e1e2               and      ecx, 0xffffffe2
+0054694e  e9ee000000           jmp      0x546a41
+00546953  488b4c2420           mov      rcx, qword ptr [rsp + 0x20]
+00546958  488d1529d91f00       lea      rdx, [rip + 0x1fd929]
+0054695f  e8dc12e9ff           call     0x3d7c40
+00546964  85c0                 test     eax, eax
+00546966  752b                 jne      0x546993
+00546968  488b4308             mov      rax, qword ptr [rbx + 8]
+0054696c  8b931c010000         mov      edx, dword ptr [rbx + 0x11c]
+00546972  83786002             cmp      dword ptr [rax + 0x60], 2
+00546976  0f85d4000000         jne      0x546a50
+0054697c  8bca                 mov      ecx, edx
+0054697e  c7831801000002000000 mov      dword ptr [rbx + 0x118], 2
+00546988  83e1f6               and      ecx, 0xfffffff6
+0054698b  83c914               or       ecx, 0x14
+0054698e  e9ae000000           jmp      0x546a41
+00546993  488b4c2420           mov      rcx, qword ptr [rsp + 0x20]
+00546998  488d15f9d81f00       lea      rdx, [rip + 0x1fd8f9]
+0054699f  e89c12e9ff           call     0x3d7c40
+005469a4  85c0                 test     eax, eax
+005469a6  7528                 jne      0x5469d0
+005469a8  488b4308             mov      rax, qword ptr [rbx + 8]
+005469ac  8b931c010000         mov      edx, dword ptr [rbx + 0x11c]
+005469b2  83786002             cmp      dword ptr [rax + 0x60], 2
+005469b6  0f8594000000         jne      0x546a50
+005469bc  8bca                 mov      ecx, edx
+005469be  c7831801000003000000 mov      dword ptr [rbx + 0x118], 3
+005469c8  83e1ee               and      ecx, 0xffffffee
+005469cb  83c90c               or       ecx, 0xc
+005469ce  eb71                 jmp      0x546a41
+005469d0  488b4c2420           mov      rcx, qword ptr [rsp + 0x20]
+005469d5  488d15c8d81f00       lea      rdx, [rip + 0x1fd8c8]
+005469dc  e85f12e9ff           call     0x3d7c40
+005469e1  85c0                 test     eax, eax
+005469e3  7521                 jne      0x546a06
+005469e5  488b4308             mov      rax, qword ptr [rbx + 8]
+005469e9  8b931c010000         mov      edx, dword ptr [rbx + 0x11c]
+005469ef  83786003             cmp      dword ptr [rax + 0x60], 3
+005469f3  755b                 jne      0x546a50

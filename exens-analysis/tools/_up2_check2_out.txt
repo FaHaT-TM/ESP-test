@@ -1,0 +1,146 @@
+exc dir in image.bin RVA range: 0x1cc2f60-0x1d13f9c (image.bin off==RVA)
+
+=== movabs imm64 == VA(target) ===
+ target 0x3977d0 movabs hits: []
+ target 0x48e774 movabs hits: []
+ target 0x5a3de4 movabs hits: []
+ target 0x4213d0 movabs hits: []
+ target 0x5d3853 movabs hits: []
+ target 0x3feb70 movabs hits: []
+ target 0x421fad movabs hits: []
+ target 0x3a24a0 movabs hits: []
+ target 0x420f60 movabs hits: []
+ target 0x478b20 movabs hits: []
+
+=== EB rel8 / Jcc(70-7f,0f80-8f) -> entry (targets with 0 E8) ===
+ target 0x3977d0 EB=[] Jcc8=[] Jcc32=[]
+ target 0x48e774 EB=[] Jcc8=['0x48e6fe'] Jcc32=[]
+ target 0x5a3de4 EB=[] Jcc8=[] Jcc32=[]
+ target 0x4213d0 EB=[] Jcc8=[] Jcc32=[]
+ target 0x5d3853 EB=[] Jcc8=['0x5d382a'] Jcc32=[]
+ target 0x3feb70 EB=[] Jcc8=[] Jcc32=[]
+ target 0x421fad EB=[] Jcc8=[] Jcc32=[]
+
+=== dword RVA hit classification ===
+ target 0x3977d0 dword hits=1
+    0x1ce1c2c[pdata-exc-dir] rec(begin=0x3977d0,end=0x397867,unwind=0x790924)
+ target 0x48e774 dword hits=2
+    0x1cf2cac[exc-dir-off12] ctx qwords: ['0x48e75b007a8fcc', '0x7a8fe00048e774', '0x48e7da0048e774']
+    0x1cf2cb4[pdata-exc-dir] rec(begin=0x48e774,end=0x48e7da,unwind=0x7a8ff0)
+ target 0x5a3de4 dword hits=4
+    0x7c30a0[other] ctx qwords: ['0x5a3dd5000b7405', '0x7c3080005a3de4', '0x5a3dd500000021']
+    0x7c30b0[other] ctx qwords: ['0x5a3dd500000021', '0x7c3080005a3de4', '0x5a3d8000000021']
+    0x1d06d58[exc-dir-off12] ctx qwords: ['0x5a3dd5007c3064', '0x7c3080005a3de4', '0x5a3e24005a3de4']
+    0x1d06d60[pdata-exc-dir] rec(begin=0x5a3de4,end=0x5a3e24,unwind=0x7c3094)
+ target 0x4213d0 dword hits=1
+    0x1ceba84[pdata-exc-dir] rec(begin=0x4213d0,end=0x4214cc,unwind=0x79f5f0)
+ target 0x5d3853 dword hits=4
+    0x7c7260[other] ctx qwords: ['0x5d3780000a6405', '0x7c7244005d3853', '0x5d378000000021']
+    0x7c7270[other] ctx qwords: ['0x5d378000000021', '0x7c7244005d3853', '0xe007721400062319']
+    0x1d09a88[exc-dir-off12] ctx qwords: ['0x5d3780007c7228', '0x7c7244005d3853', '0x5d390e005d3853']
+    0x1d09a90[pdata-exc-dir] rec(begin=0x5d3853,end=0x5d390e,unwind=0x7c7254)
+ target 0x3feb70 dword hits=1
+    0x1ce9324[pdata-exc-dir] rec(begin=0x3feb70,end=0x3fec31,unwind=0x79c214)
+ target 0x421fad dword hits=4
+    0x79f6e8[other] ctx qwords: ['0x421e80000b5405', '0x79f6c000421fad', '0x421e8000000021']
+    0x79f6f8[other] ctx qwords: ['0x421e8000000021', '0x79f6c000421fad', '0xe006821300052219']
+    0x1cebaf4[exc-dir-off12] ctx qwords: ['0x421e800079f6a8', '0x79f6c000421fad', '0x42231900421fad']
+    0x1cebafc[pdata-exc-dir] rec(begin=0x421fad,end=0x422319,unwind=0x79f6dc)
+ target 0x3a24a0 dword hits=4
+    0x791ae8[other] ctx qwords: ['0xe3405000ff40a', '0x3a2577003a24a0', '0x2100791ac8']
+    0x791af8[other] ctx qwords: ['0x2100791ac8', '0x3a2577003a24a0', '0x4002100791ac8']
+    0x791b10[other] ctx qwords: ['0xe3400000ff400', '0x3a2577003a24a0', '0x20f0100791ac8']
+    0x1ce2a00[pdata-exc-dir] rec(begin=0x3a24a0,end=0x3a2577,unwind=0x791ac8)
+ target 0x420f60 dword hits=1
+    0x1ceba48[pdata-exc-dir] rec(begin=0x420f60,end=0x42106e,unwind=0x79f580)
+ target 0x478b20 dword hits=1
+    0x1cf1958[pdata-exc-dir] rec(begin=0x478b20,end=0x478d5d,unwind=0x7a71f0)
+
+=== qword VA context for 0x3feb70 ===
+ slot hit at file off 0x69b9a8:
+   off 0x69b988 (+-32): 0x7ff6cd8ae3d0 
+   off 0x69b990 (+-24): 0x7ff6cd8ae590 
+   off 0x69b998 (+-16): 0x0 
+   off 0x69b9a0 (+-8): 0x0 
+   off 0x69b9a8 (++0): 0x7ff6cd8aeb70 
+   off 0x69b9b0 (++8): 0x7ff6cd8aec40 
+   off 0x69b9b8 (++16): 0x7ff6cd8aecb0 
+   off 0x69b9c0 (++24): 0x0 
+   off 0x69b9c8 (++32): 0x0 
+   off 0x69b9d0 (++40): 0x0 
+ slot hit at file off 0x69bae8:
+   off 0x69bac8 (+-32): 0x7ff6cd8ae3d0 
+   off 0x69bad0 (+-24): 0x7ff6cd8ae590 
+   off 0x69bad8 (+-16): 0x0 
+   off 0x69bae0 (+-8): 0x0 
+   off 0x69bae8 (++0): 0x7ff6cd8aeb70 
+   off 0x69baf0 (++8): 0x7ff6cd8aecf0 
+   off 0x69baf8 (++16): 0x7ff6cd8aed60 
+   off 0x69bb00 (++24): 0x0 
+   off 0x69bb08 (++32): 0x0 
+   off 0x69bb10 (++40): 0x0 
+
+=== predecessor record / fallthrough check ===
+ target 0x3977d0:
+   rec 0x397772-0x3977b6 unwind 0x790900 size 68 
+   rec 0x3977b6-0x3977ca unwind 0x790914 size 20 
+   rec 0x3977d0-0x397867 unwind 0x790924 size 151 ENTRY
+   rec 0x397870-0x397997 unwind 0x79093c size 295 
+ target 0x48e774:
+   rec 0x48e6eb-0x48e75b unwind 0x7a8fcc size 112 
+   rec 0x48e75b-0x48e774 unwind 0x7a8fe0 size 25 
+   rec 0x48e774-0x48e7da unwind 0x7a8ff0 size 102 ENTRY
+   rec 0x48e7da-0x48e8b7 unwind 0x7a9008 size 221 
+ target 0x5a3de4:
+   rec 0x5a3d80-0x5a3dd5 unwind 0x7c3064 size 85 
+   rec 0x5a3dd5-0x5a3de4 unwind 0x7c3080 size 15 
+   rec 0x5a3de4-0x5a3e24 unwind 0x7c3094 size 64 ENTRY
+   rec 0x5a3e24-0x5a3e5d unwind 0x7c30a8 size 57 
+ target 0x4213d0:
+   rec 0x4211f2-0x421250 unwind 0x79f5cc size 94 
+   rec 0x421250-0x4213c7 unwind 0x79f5dc size 375 
+   rec 0x4213d0-0x4214cc unwind 0x79f5f0 size 252 ENTRY
+   rec 0x4214d0-0x421a75 unwind 0x79f60c size 1445 
+ target 0x5d3853:
+   rec 0x5d3640-0x5d3774 unwind 0x7c7228 size 308 
+   rec 0x5d3780-0x5d3853 unwind 0x7c7244 size 211 
+   rec 0x5d3853-0x5d390e unwind 0x7c7254 size 187 ENTRY
+   rec 0x5d390e-0x5d3973 unwind 0x7c7268 size 101 
+ target 0x3feb70:
+   rec 0x3fea40-0x3fea5c unwind 0x79c1f8 size 28 
+   rec 0x3fea60-0x3feb4f unwind 0x79c200 size 239 
+   rec 0x3feb70-0x3fec31 unwind 0x79c214 size 193 ENTRY
+   rec 0x3fec40-0x3feca3 unwind 0x79c228 size 99 
+ target 0x421fad:
+   rec 0x421de0-0x421e7d unwind 0x79f6a8 size 157 
+   rec 0x421e80-0x421fad unwind 0x79f6c0 size 301 
+   rec 0x421fad-0x422319 unwind 0x79f6dc size 876 ENTRY
+   rec 0x422319-0x422352 unwind 0x79f6f0 size 57 
+ target 0x3a24a0:
+   rec 0x3a2440-0x3a248c unwind 0x791aa4 size 76 
+   rec 0x3a248c-0x3a249c unwind 0x791ab8 size 16 
+   rec 0x3a24a0-0x3a2577 unwind 0x791ac8 size 215 ENTRY
+   rec 0x3a2577-0x3a26a0 unwind 0x791adc size 297 
+ target 0x420f60:
+   rec 0x420f20-0x420f36 unwind 0x79f570 size 22 
+   rec 0x420f40-0x420f56 unwind 0x79f578 size 22 
+   rec 0x420f60-0x42106e unwind 0x79f580 size 270 ENTRY
+   rec 0x421070-0x42111d unwind 0x79f59c size 173 
+ target 0x478b20:
+   rec 0x478930-0x4789a8 unwind 0x7a7544 size 120 
+   rec 0x4789b0-0x478b19 unwind 0x7a71d4 size 361 
+   rec 0x478b20-0x478d5d unwind 0x7a71f0 size 573 ENTRY
+   rec 0x478d60-0x478e0e unwind 0x7a7208 size 174 
+
+=== independent E8 recount (find-based) ===
+ target 0x3977d0 E8 count=0 sites=[]
+ target 0x48e774 E8 count=0 sites=[]
+ target 0x5a3de4 E8 count=0 sites=[]
+ target 0x4213d0 E8 count=0 sites=[]
+ target 0x5d3853 E8 count=0 sites=[]
+ target 0x3feb70 E8 count=0 sites=[]
+ target 0x421fad E8 count=0 sites=[]
+ target 0x3a24a0 E8 count=1 sites=['0x3a178f']
+ target 0x420f60 E8 count=6 sites=['0x39e263', '0x39e43e', '0x39e5ea', '0x39e735', '0x3a0144', '0x5a3324']
+ target 0x478b20 E8 count=2 sites=['0x4220fc', '0x478334']
+done

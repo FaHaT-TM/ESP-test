@@ -1,0 +1,23 @@
+pipe bt watcher start 14:29:48 duration 900s
+[14:29:48] attach pid 5848
+[14:29:49] {'t': 'readyBT'}
+[14:29:49] hooked pid 5848
+[14:30:23] {'len': 55, 'hex': '2f00000000000000a6ce6b1cf80f000100c423abc656fd99c73d7d4816d4c9dfa3e185136ee7ee1e9766a4d414eb1c356f232164bb6d00', 'txt': '/.........k.......#..V...=}H........n....f.....5o#!d.m.', 'hits': [], 't': 'pipebt', 'fn': 'WriteFile', 'h': '0x2b0', 'bt': ['0x653ce8', '0x62c329', '0x647bc2', '0x653ea7', '0x8ed00f', '0x62c5e1', '0x629a07', '0x629910', '0x629f55', '0x1054c4e', '0x6298a6', '0xea31']}
+[14:30:23] {'len': 0, 'hex': '', 'txt': '', 'hits': [], 't': 'pipebt', 'fn': 'ReadFile', 'h': '0x3cc', 'bt': ['0xa34470', '0x911051', '0x8e8c6a', '0x8e8c3a', '0x8e8c2f', '0x8e8c2a', '0x5dc4bd', '0x901141', '0x9008d2', '0x9008c1', '0x8fa761', '0x8fa751']}
+[14:30:23] {'len': 35, 'hex': '0138d7506996b3a83ad0cbb8659de852f87fbd79cfaaa1f9744bbe8e5bb5b5d6076ced', 'txt': '.8.Pi...:...e..R...y....tK..[....l.', 'hits': [], 't': 'pipebt', 'fn': 'WriteFile', 'h': '0x3cc', 'bt': ['0xa4b05b', '0x6420dc', '0x8eb743', '0xfe26b7', '0x10503ce', '0x642ea2', '0xa01ef', '0x642485', '0x616e83', '0x7ff8d6067374', '0x7ff8d671cc91']}
+[14:31:21] attach pid 16804
+[14:31:21] attach pid 16804 failed: NotSupportedError('unexpected error while attaching to process with pid 16804 (RtlCreateUserThread returned 0xc000010a)')
+[14:31:21] attach pid 16804
+[14:31:22] attach pid 16804 failed: NotSupportedError('unexpected error allocating memory in target process (VirtualAllocEx returned 0x00000005)')
+[14:39:06] attach pid 13996
+[14:39:07] {'t': 'readyBT'}
+[14:39:07] hooked pid 13996
+[14:39:08] {'len': 45, 'hex': '2500000000000000a6ce6b1cfa1c000100c419e228c9d601ce737b59340b65cb9964886db75a326c0374d70900', 'txt': '%.........k.........(....s{Y4.e..d.m.Z2l.t...', 'hits': [], 't': 'pipebt', 'fn': 'WriteFile', 'h': '0x278', 'bt': ['0x653ce8', '0x658c49', '0x62c329', '0x647bc2', '0x653ea7', '0x8ed00f', '0x62c5e1', '0x629a07', '0x629910', '0x658c49', '0x629f55', '0x1054c4e']}
+[14:39:13] {'len': 0, 'hex': '', 'txt': '', 'hits': [], 't': 'pipebt', 'fn': 'ReadFile', 'h': '0x390', 'bt': ['0xa34470', '0xc1c06', '0x7ff8d66e9877', '0x7ff8d66e9a26', '0x7ff8d66e9993', '0x7ff8d644651f', '0x7ff8d66e9aff', '0x7ff8d670e693', '0x7ff8d672eeb4', '0x7ff8d66e7955', '0x7ff8d66e7877', '0x7ff8d66e78aa']}
+[14:39:28] {'len': 39, 'hex': '1f00000000000000a6ce6b1cfa30000100c413e368507b8d4b210728632e2465207c3165285800', 'txt': '..........k..0......hP{.K!.(c.$e |1e(X.', 'hits': [], 't': 'pipebt', 'fn': 'WriteFile', 'h': '0x278', 'bt': ['0x7ff8d66b041e', '0x653ea7', '0x62c5e1', '0x629a07', '0x629910', '0x629f55', '0x1054c4e', '0x6298a6', '0xea31', '0x12de2', '0x352638', '0xa366d9']}
+[14:39:28] {'len': 63, 'hex': '0000000000002c302a300506032b656e03210093b52b88bf971a3e2340db070a216f96151ceb25a8fe69de26226d7b58bfd7300efae6040000000100000000', 'txt': '......,0*0...+en.!...+....>#@...!o....%..i.&"m{X..0............', 'hits': [], 't': 'pipebt', 'fn': 'WriteFile', 'h': '0x390', 'bt': ['0x7ff8d66b041e', '0x6420dc', '0x8eb743', '0xfe26b7', '0x10503ce', '0x642ea2', '0xa01ef', '0x642485', '0x616e83', '0x7ff8d6067374', '0x7ff8d671cc91']}
+[14:39:28] {'len': 0, 'hex': '', 'txt': '', 'hits': [], 't': 'pipebt', 'fn': 'ReadFile', 'h': '0x390', 'bt': ['0x7ff8d66b061e', '0x901141', '0x9017f3', '0x92fe53', '0x92fe42', '0x9008d2', '0x8ed00f', '0x909cae', '0x8e578d', '0x901141', '0x9017f3', '0x92fe53']}
+[14:39:36] {'len': 0, 'hex': '', 'txt': '', 'hits': [], 't': 'pipebt', 'fn': 'ReadFile', 'h': '0x390', 'bt': ['0x7ff8d66b061e', '0x911051', '0x8e8c6a', '0x8e8c3a', '0x8e8c2f', '0x8e8c2a', '0x5dc4bd', '0x901141', '0x9008d2', '0x9008c1', '0x8fa761', '0x8fa751']}
+[14:42:17] {'len': 0, 'hex': '', 'txt': '', 'hits': [], 't': 'pipebt', 'fn': 'ReadFile', 'h': '0x390', 'bt': ['0x7ff8d66b061e', '0x90b3ed', '0x8e578d', '0x7ff8d66f5ba1', '0x7ff8d66f6491', '0xfa5b1', '0x1012165', '0x92459a', '0x8fb410', '0x8f9b7c', '0x8fa761', '0x8fa751']}
+[14:42:46] {'len': 0, 'hex': '', 'txt': '', 'hits': [], 't': 'pipebt', 'fn': 'ReadFile', 'h': '0x390', 'bt': ['0x7ff8d66b061e', '0x7ff8d66d9b1a', '0x7ff8d66ee249', '0x7ff8d66f09c4', '0x7ff8d66eead2', '0x7ff8d66d9b1a', '0x7ff8d66ee249', '0x7ff8d66f09c4', '0x7ff8d66eead2', '0x7ff8d66f5ba1', '0x7ff8d66ef35e', '0x7ff8d66ee412']}
+pipe bt watcher done

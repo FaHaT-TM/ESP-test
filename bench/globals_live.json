@@ -1,0 +1,164 @@
+{
+ "g_4db2068": {
+  "owner": "crates\\sr-render\\src\\terrain\\grass.rs",
+  "rva": 81961064,
+  "value": 74055680,
+  "n": 1
+ },
+ "g_4db2758": {
+  "owner": "unknown",
+  "rva": 81962840,
+  "value": 71501056,
+  "n": 1
+ },
+ "g_4db27c8": {
+  "owner": "unknown",
+  "rva": 81962952,
+  "value": 244534112,
+  "n": 1
+ },
+ "g_4db6140": {
+  "owner": "crates\\sr-client\\src\\net\\regions.rs",
+  "rva": 82002304,
+  "value": 71239040,
+  "n": 1
+ },
+ "g_4db89e8": {
+  "owner": "crates\\sr-client\\src\\features\\eac\\mod.rs",
+  "rva": 82000056,
+  "value": 587218688,
+  "n": 1
+ },
+ "g_4db8a40": {
+  "owner": "unknown",
+  "rva": 82000120,
+  "value": 587202560,
+  "n": 1
+ },
+ "g_4db8a90": {
+  "owner": "crates\\sr-client\\src\\features\\gameobjects\\audio.rs",
+  "rva": null,
+  "value": null,
+  "n": 0
+ },
+ "g_4dbc720": {
+  "owner": "crates\\sr-client\\src\\net\\regions.rs",
+  "rva": null,
+  "value": null,
+  "n": 0
+ },
+ "g_4dbc730": {
+  "owner": "crates\\sr-client\\src\\features\\anomaly\\mod.rs",
+  "rva": 81969328,
+  "value": 71501792,
+  "n": 1
+ },
+ "g_4dbc7a8": {
+  "owner": "unknown",
+  "rva": 81973800,
+  "value": 71172432,
+  "n": 1
+ },
+ "g_4dbcd58": {
+  "owner": "crates\\sr-client\\src\\screens\\inventory\\textures.rs",
+  "rva": null,
+  "value": null,
+  "n": 0
+ },
+ "g_4dbcd68": {
+  "owner": "unknown",
+  "rva": 82005352,
+  "value": 71394432,
+  "n": 1
+ },
+ "g_4dbcdb0": {
+  "owner": "crates\\sr-anim\\src\\graph\\blend_space.rs",
+  "rva": 82005424,
+  "value": 0,
+  "n": 1
+ },
+ "g_4dbce80": {
+  "owner": "crates\\sr-game\\src\\controller\\camera_view.rs",
+  "rva": null,
+  "value": null,
+  "n": 0
+ },
+ "g_4dbf0c0": {
+  "owner": "crates\\sr-world\\src\\gameobject\\world.rs",
+  "rva": 82014400,
+  "value": 140699592767280,
+  "n": 1
+ },
+ "g_4dcba80": {
+  "owner": "unknown",
+  "rva": 82066048,
+  "value": 71319408,
+  "n": 1
+ },
+ "g_4dcba88": {
+  "owner": "unknown",
+  "rva": 82066056,
+  "value": 71452864,
+  "n": 1
+ },
+ "g_4dcdd10": {
+  "owner": "crates\\sr-client\\src\\features\\external_images.rs",
+  "rva": 82074896,
+  "value": 1109341696,
+  "n": 1
+ },
+ "g_4dcdd28": {
+  "owner": "crates\\sr-client\\src\\screens\\inventory\\stack_view.rs",
+  "rva": 82074920,
+  "value": 72942336,
+  "n": 1
+ },
+ "g_4dd83a0": {
+  "owner": "crates\\sr-client\\src\\world\\inventory\\views\\services.rs",
+  "rva": 82117536,
+  "value": 780042240,
+  "n": 1
+ },
+ "g_4dd8440": {
+  "owner": "crates\\sr-client\\src\\world\\inventory\\views\\actions.rs",
+  "rva": null,
+  "value": null,
+  "n": 0
+ },
+ "g_4dd8458": {
+  "owner": "crates\\sr-render\\src\\scene\\sun_shadow_cache.rs",
+  "rva": 82117728,
+  "value": 5022039360,
+  "n": 1
+ },
+ "g_4dd8460": {
+  "owner": "crates\\sr-render\\src\\scene\\sun_shadow_cache.rs",
+  "rva": 82117736,
+  "value": 71763952,
+  "n": 1
+ },
+ "g_4dd8468": {
+  "owner": "crates\\sr-render\\src\\scene\\sun_shadow_cache.rs",
+  "rva": 82117744,
+  "value": 706806464,
+  "n": 1
+ },
+ "g_4dd8470": {
+  "owner": "crates\\sr-client\\src\\app\\startup_display.rs",
+  "rva": 82117712,
+  "value": 14293651161088,
+  "n": 1
+ },
+ "g_4dd8490": {
+  "owner": "crates\\sr-world\\src\\gameobject\\behaviour\\mod.rs",
+  "rva": null,
+  "value": null,
+  "n": 0
+ },
+ "g_4ddb600": {
+  "owner": "unknown",
+  "rva": 82130432,
+  "value": 66650112,
+  "n": 1
+ }
+}

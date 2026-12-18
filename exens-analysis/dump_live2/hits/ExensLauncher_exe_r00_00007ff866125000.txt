@@ -1,0 +1,106 @@
+base 0x7ff866125000  size 421888
+awesomium_process.exe
+ccvideoplayer.exe
+cefsharp.browsersubprocess.exe
+coherentui_host.exe
+core.exe
+devenv.exe
+dmc-devilmaycry.exe
+falloutnv.exe
+link2ea.exe
+lpp_broker.exe
+notepad.exe
+nvngx_update.exe
+oblivion.exe
+photoshop.exe
+planetcoaster.exe
+processcapturer.exe
+spelunky.exe
+spoolsv.exe
+steamerrorreporter.exe
+tesv.exe
+unitycrashhandler64.exe
+vconsole2.exe
+virtualmidisynth.exe
+vrcompositor.exe
+vrdashboard.exe
+vrmonitor.exe
+vrserver.exe
+vrstartup.exe
+x64launcher.exe
+x86launcher.exe
+"%ls" -hproc %x -hthread %x -baseoverlayname %ls
+%ls\logs\gameoverlay_renderer.previous.txt
+%ls\logs\gameoverlay_renderer.txt
+BOverlayNeedsPresent
+C:\buildworker\steam_rel_client_win64\build\src\overlay\common\renderer\asynccaptured3d.cpp
+C:\buildworker\steam_rel_client_win64\build\src\overlay\gameoverlayrenderer\win64\Release\GameOverlayRenderer64.pdb
+CBaseOverlayRenderer
+COverlayGLRenderer
+COverlayGLRenderer::ValveDrawSharedHandleTexture - failed to get texture from handle
+Corrupt render stream: k_EOverlayForceDisplayScale
+Detected device removed at end of overlay frame
+Detected hot-key via base input, now requesting overlay %s
+Detected hot-key via dinput7 (buffered), now requesting overlay %s
+Detected hot-key via dinput7 (unbuffered), now requesting overlay %s
+Detected hot-key via dinput8 (buffered), now requesting overlay %s
+Disabling overlay for 10 seconds (%d seconds since last frame from ui process was seen)
+Disabling overlay for 2 seconds (%d seconds since last frame from ui process was seen)
+Disabling overlay for 20 minutes (%d seconds since last frame from ui process was seen)
+Disabling overlay for 30 seconds (%d seconds since last frame from ui process was seen)
+ESC press detected, requesting overlay disable
+Failed opening D3D10Overlay.fxo for reading
+Forcing internal overlay disable and requesting ui disable
+GDetected hot-key via dinput8 (unbuffered), now requesting overlay %s
+GLOVERLAYCOREPROFILE
+GameID = %llu, OverlayGameID = %llu
+GameOverlayRender_DetourErrorStream
+GameOverlayRender_PIDStream
+GameOverlayRender_PaintCmdStream_%d
+GameOverlayRender_SharedTexRead_%d_%d
+GameOverlayRender_SharedTexWrite_%d_%d
+GameOverlayRender_SharedTex_%d_%d
+GameOverlayRenderer.dll detaching
+GameOverlayRenderer64.dll
+GameOverlay_AudioStream_%u
+GameOverlay_BlockOculusSDK
+GameOverlay_CompatMode
+GameOverlay_GameExitingEvent_%d
+GameOverlay_InGameRenderingCompleted_%d
+GameOverlay_InputEventStream_%d
+GameOverlay_MovieStream_%u
+GameOverlay_ScreenshotStream_%d
+GameOverlay_SerializedWorkQueued_%d
+GameOverlay_TestMode
+GameOverlay_VGUIPaintingCompleted_%d
+Hiding overlay and restoring cursor show count: %d
+IsDebuggerPresent
+IsOverlayEnabled
+Modules at GameOverlayRenderer.dll attach
+OpenGL ES version: %d.%d (%s) (overlay is not supported)
+OpenGL version: %d.%d (%s) %s (overlay will use %s)
+Overlay not running hooks for this executable.
+OverlayHookD3D3
+OverlayHookD3D3 called!
+Received un-duplicated shared paint buffer handle, and failed to open overlayui and duplicate into game locally
+STEAM_OVERLAY_DISABLE_WAIT_FOR_CEF_FRAME
+Showing overlay and saving cursor show count: %d
+SteamDisableOverlayDPIScaling
+SteamNoOverlayUIDrawing
+SteamNoOverlayUIDrawing was set
+SteamOverlayDisableDX12
+SteamOverlayGameId
+SteamOverlayIsUsingGamepad
+SteamOverlayIsUsingKeyboard
+SteamOverlayIsUsingMouse
+SteamOverlayRunning_%llu
+VR_Compositor_OverlayVSync_%u
+VulkanSteamOverlayDestroySwapChain
+VulkanSteamOverlayPresent
+VulkanSteamOverlayProcessCapturedFrame
+VulkanSteamOverlayProcessSharedPlanarFrame
+VulkanSteamOverlaySetWindowType
+\bin\shaders\D3D10Overlay.fxo
+gameoverlayrenderer64.dll
+logs\gameoverlay_renderer.previous.txt
+logs\gameoverlay_renderer.txt

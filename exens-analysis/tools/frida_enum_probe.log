@@ -1,0 +1,8 @@
+[21:17:49] probe start
+[21:17:49] device ok
+[21:17:49] enum count 124
+[21:17:49] seen pid=18844 name=ExensLauncher.exe
+[21:17:49] seen pid=15440 name=stalzoner.exe
+[21:17:49] try attach pid 5740
+[21:17:49] attach FAIL pid 5740: PermissionDeniedError('unable to access process with pid 5740')
+[21:17:49] probe done

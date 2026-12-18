@@ -1,0 +1,20 @@
+seq to je start=0x3a449e
+ 0x3a449e:	scasb al, byte ptr [rdi]             ae
+ 0x3a449f:	add eax, 0xcd8b4100                  f3 05 00 41 8b cd
+ 0x3a44a5:	sub ecx, 1                           83 e9 01
+ 0x3a44a8:	je 0x3a4584                          0f 84 d6 00 00 00
+ 0x3a44ae:	cmp ecx, 1                           83 f9 01
+ 0x3a44b1:	je 0x3a44c1                          74 0e
+ 0x3a44b3:	test rbx, rbx                        48 85 db
+
+seq to call rbx start=0x3a4684
+ 0x3a4684:	and al, 0x38                         24 38
+ 0x3a4686:	mov rcx, rax                         48 8b c8
+ 0x3a4689:	mov rdx, r12                         49 8b d4
+ 0x3a468c:	call rbx                             ff d3
+ 0x3a468e:	mov qword ptr [rdi + 0x30], rax      48 89 47 30
+ 0x3a4692:	test rax, rax                        48 85 c0
+ 0x3a4695:	jne 0x3a475e                         0f 85 c3 00 00 00
+
+bytes 0x3a4490..0x3a44b0: 00498bcee847040600488b4d97e8aef30500418bcd83e9010f84d600000083f9
+bytes 0x3a4660..0x3a4695: 00b8800000004c897728b9000100000f45c18907498b4e18498b5e28e85fe002004c8b642438488bc8498bd4ffd3488947304885c0

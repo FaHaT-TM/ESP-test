@@ -1,0 +1,4 @@
+base 0x7ff8ce5aa000  size 352256
+wwahost.exe
+(No kernel debugger is present.) Respond with:
+ApiCallCountsWithDebuggerPresent

@@ -1,0 +1,3 @@
+base 0x7ff8d62e5000  size 53248
+ws2ifsl.sys
+

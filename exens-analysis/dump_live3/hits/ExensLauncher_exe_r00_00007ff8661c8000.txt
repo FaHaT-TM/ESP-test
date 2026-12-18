@@ -1,0 +1,6 @@
+base 0x7ff8661c8000  size 110592
+
+GameOverlayRenderer
+GameOverlayRenderer (buildbot_steam-relclient-w64.build.valve.org_steam_rel_client_win64@steam-relclient-w64)
+GameOverlayRenderer.dll
+Steam Game Overlay Renderer

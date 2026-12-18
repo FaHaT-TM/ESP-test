@@ -1,0 +1,150 @@
+=== LEA 0x69bb60 context ===
+site 0x3ff4d0 container=[] bytes=488d0589c62900
+  at site: 0x3ff4d0 lea rax, [rip + 0x29c689] len=7
+site 0x3ff4d1 container=[] bytes=8d0589c62900c3
+  at site: 0x3ff4d1 lea eax, [rip + 0x29c689] len=6
+ no pdata container; disasm window from aligned start:
+  aligned start 0x3ff4d0
+  0x3ff4d0:	lea rax, [rip + 0x29c689]            48 8d 05 89 c6 29 00
+  0x3ff4d7:	ret                                  c3
+  0x3ff4d8:	int3                                 cc
+  0x3ff4d9:	int3                                 cc
+  0x3ff4da:	int3                                 cc
+  0x3ff4db:	int3                                 cc
+  0x3ff4dc:	int3                                 cc
+  0x3ff4dd:	int3                                 cc
+  0x3ff4de:	int3                                 cc
+  0x3ff4df:	int3                                 cc
+  0x3ff4e0:	lea rax, [rip + 0x29c779]            48 8d 05 79 c7 29 00
+  0x3ff4e7:	ret                                  c3
+  0x3ff4e8:	int3                                 cc
+  0x3ff4e9:	int3                                 cc
+  0x3ff4ea:	int3                                 cc
+  0x3ff4eb:	int3                                 cc
+  0x3ff4ec:	int3                                 cc
+  0x3ff4ed:	int3                                 cc
+  0x3ff4ee:	int3                                 cc
+  0x3ff4ef:	int3                                 cc
+  0x3ff4f0:	lea rax, [rip + 0x29c869]            48 8d 05 69 c8 29 00
+  0x3ff4f7:	ret                                  c3
+  0x3ff4f8:	int3                                 cc
+  0x3ff4f9:	int3                                 cc
+  0x3ff4fa:	int3                                 cc
+  0x3ff4fb:	int3                                 cc
+  0x3ff4fc:	int3                                 cc
+  0x3ff4fd:	int3                                 cc
+  0x3ff4fe:	int3                                 cc
+  0x3ff4ff:	int3                                 cc
+  0x3ff500:	lea rax, [rip + 0x29c959]            48 8d 05 59 c9 29 00
+  0x3ff507:	ret                                  c3
+  0x3ff508:	int3                                 cc
+  0x3ff509:	int3                                 cc
+  0x3ff50a:	int3                                 cc
+  0x3ff50b:	int3                                 cc
+  0x3ff50c:	int3                                 cc
+  0x3ff50d:	int3                                 cc
+  0x3ff50e:	int3                                 cc
+  0x3ff50f:	int3                                 cc
+  0x3ff510:	mov qword ptr [rsp + 8], rbx         48 89 5c 24 08
+  0x3ff515:	mov qword ptr [rsp + 0x10], rbp      48 89 6c 24 10
+  0x3ff51a:	mov qword ptr [rsp + 0x18], rsi      48 89 74 24 18
+ table qwords 0x69bb60-0x69bbe0:
+  off 0x69bb60: 0x40a 
+  off 0x69bb68: 0x0 
+  off 0x69bb70: 0x0 
+  off 0x69bb78: 0x0 
+  off 0x69bb80: 0x0 
+  off 0x69bb88: 0x0 
+  off 0x69bb90: 0x0 
+  off 0x69bb98: 0x7ff6cd8aeeb0 code RVA 0x3feeb0
+  off 0x69bba0: 0x0 
+  off 0x69bba8: 0x0 
+  off 0x69bbb0: 0x0 
+  off 0x69bbb8: 0x0 
+  off 0x69bbc0: 0x0 
+  off 0x69bbc8: 0x0 
+  off 0x69bbd0: 0x0 
+  off 0x69bbd8: 0x0 
+
+=== fallthrough candidates: full pred disasm reaches end? ===
+target 0x5a3de4 pred 0x5a3dd5-0x5a3de4: insns=3 last=mov rbx, qword ptr [rbp + 0x168] @0x5a3ddd end_ok=True
+  0x5a3dd5:	mov qword ptr [rsp + 0x60], rbx      48 89 5c 24 60
+  0x5a3dda:	mov rcx, r13                         49 8b cd
+  0x5a3ddd:	mov rbx, qword ptr [rbp + 0x168]     48 8b 9d 68 01 00 00
+  op0xe8 -> pred entry 0x5a3dd5: []
+  op0xe9 -> pred entry 0x5a3dd5: []
+target 0x421fad pred 0x421e80-0x421fad: insns=71 last=mov eax, dword ptr [rsp + 0x38] @0x421fa9 end_ok=True
+  0x421e80:	push rbx                             40 53
+  0x421e82:	push rsi                             56
+  0x421e83:	push rdi                             57
+  0x421e84:	push r12                             41 54
+  0x421e86:	push r13                             41 55
+  0x421e88:	push r14                             41 56
+  0x421e8a:	push r15                             41 57
+  0x421e8c:	mov eax, 0x60                        b8 60 00 00 00
+  0x421e91:	call 0x3c94b0                        e8 1a 76 fa ff
+  0x421e96:	sub rsp, rax                         48 2b e0
+  0x421e99:	mov rax, qword ptr [rip + 0x4162a0]  48 8b 05 a0 62 41 00
+  0x421ea0:	xor rax, rsp                         48 33 c4
+  0x421ea3:	mov qword ptr [rsp + 0x48], rax      48 89 44 24 48
+  0x421ea8:	mov r15, qword ptr [rsp + 0xc0]      4c 8b bc 24 c0 00 00 00
+  0x421eb0:	mov r13, rcx                         4c 8b e9
+  0x421eb3:	xor r14d, r14d                       45 33 f6
+  0x421eb6:	mov qword ptr [rsp + 0x30], r9       4c 89 4c 24 30
+  0x421ebb:	mov rcx, r15                         49 8b cf
+  0x421ebe:	mov qword ptr [rsp + 0x40], r14      4c 89 74 24 40
+  0x421ec3:	mov rsi, r8                          49 8b f0
+  0x421ec6:	mov r12, rdx                         4c 8b e2
+  0x421ec9:	mov ebx, 0xffffffff                  bb ff ff ff ff
+  0x421ece:	call 0x3cc9f0                        e8 1d ab fa ff
+  0x421ed3:	mov rcx, rax                         48 8b c8
+  0x421ed6:	call 0x38d3a0                        e8 c5 b4 f6 ff
+  0x421edb:	mov rdi, rax                         48 8b f8
+  0x421ede:	test rax, rax                        48 85 c0
+  0x421ee1:	jne 0x421f17                         75 34
+  0x421ee3:	call 0x3d0130                        e8 48 e2 fa ff
+  0x421ee8:	lea r8, [rip + 0x27ead1]             4c 8d 05 d1 ea 27 00
+  0x421eef:	mov edx, 0x7b                        ba 7b 00 00 00
+  0x421ef4:	lea rcx, [rip + 0x27ea8d]            48 8d 0d 8d ea 27 00
+  0x421efb:	call 0x3d0250                        e8 50 e3 fa ff
+  0x421f00:	xor r8d, r8d                         45 33 c0
+  0x421f03:	mov edx, 0xc0102                     ba 02 01 0c 00
+  0x421f08:	mov ecx, 0xd                         b9 0d 00 00 00
+  0x421f0d:	call 0x3d0380                        e8 6e e4 fa ff
+  0x421f12:	jmp 0x422333                         e9 1c 04 00 00
+  0x421f17:	cmp dword ptr [rsi + 4], 3           83 7e 04 03
+  0x421f1b:	jne 0x421f57                         75 3a
+  0x421f1d:	test byte ptr [rsi + 0x10], 7        f6 46 10 07
+  0x421f21:	je 0x421f57                          74 34
+  0x421f23:	call 0x3d0130                        e8 08 e2 fa ff
+  0x421f28:	lea r8, [rip + 0x27ea91]             4c 8d 05 91 ea 27 00
+  0x421f2f:	mov edx, 0x80                        ba 80 00 00 00
+  0x421f34:	lea rcx, [rip + 0x27ea4d]            48 8d 0d 4d ea 27 00
+  0x421f3b:	call 0x3d0250                        e8 10 e3 fa ff
+  0x421f40:	xor r8d, r8d                         45 33 c0
+  0x421f43:	mov edx, 0xdc                        ba dc 00 00 00
+  0x421f48:	mov ecx, 0xd                         b9 0d 00 00 00
+  0x421f4d:	call 0x3d0380                        e8 2e e4 fa ff
+  0x421f52:	jmp 0x422333                         e9 dc 03 00 00
+  0x421f57:	mov rcx, qword ptr [r12]             49 8b 0c 24
+  0x421f5b:	call 0x3ca8c0                        e8 60 89 fa ff
+  0x421f60:	mov ecx, eax                         8b c8
+  0x421f62:	lea r8, [rsp + 0x3c]                 4c 8d 44 24 3c
+  0x421f67:	lea rdx, [rsp + 0x38]                48 8d 54 24 38
+  0x421f6c:	call 0x4230b0                        e8 3f 11 00 00
+  0x421f71:	test eax, eax                        85 c0
+  0x421f73:	jne 0x421fa9                         75 34
+  0x421f75:	call 0x3d0130                        e8 b6 e1 fa ff
+  0x421f7a:	lea r8, [rip + 0x27ea3f]             4c 8d 05 3f ea 27 00
+  0x421f81:	mov edx, 0x86                        ba 86 00 00 00
+  0x421f86:	lea rcx, [rip + 0x27e9fb]            48 8d 0d fb e9 27 00
+  0x421f8d:	call 0x3d0250                        e8 be e2 fa ff
+  0x421f92:	xor r8d, r8d                         45 33 c0
+  0x421f95:	mov edx, 0xc7                        ba c7 00 00 00
+  0x421f9a:	mov ecx, 0xd                         b9 0d 00 00 00
+  0x421f9f:	call 0x3d0380                        e8 dc e3 fa ff
+  0x421fa4:	jmp 0x422319                         e9 70 03 00 00
+  0x421fa9:	mov eax, dword ptr [rsp + 0x38]      8b 44 24 38
+  op0xe8 -> pred entry 0x421e80: ['0x421ae1', '0x421e3a']
+  op0xe9 -> pred entry 0x421e80: []
+done

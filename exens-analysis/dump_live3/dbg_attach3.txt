@@ -1,0 +1,7 @@
+stalzoner.exe pid 21092
+driver EasyAntiCheat_EOS.sys    \??\C:\Program Files (x86)\EasyAntiCheat_EOS\EasyAntiCheat_EOS.sys
+drivers total 245, anti-cheat 1
+OpenProcess ALL_ACCESS -> True error 0
+CreateToolhelp32Snapshot error 5
+module base 0x0
+ReadProcessMemory(16 at 0x0) -> False error 5 bytes 0

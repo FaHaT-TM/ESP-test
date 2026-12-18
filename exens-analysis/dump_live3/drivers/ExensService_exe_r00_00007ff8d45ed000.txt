@@ -1,0 +1,3 @@
+base 0x7ff8d45ed000  size 229376
+P a r s e E r r o r     1.3.6.1.4.1.311.2.1.22  1.3.6.1.4.1.311.2.1.21  SYSTEM\CurrentControlSet\Services\KDC   CRLValidityExtensionPeriod      N T A u t h     r o o t         K e y P i n E r r o r   K e y P i n W a r n i n g       Error:
+lW       I_CryptNetSetUrlCacheFlushInfo  I_CryptNetGetHostNameFromUrl    SYSTEM\CurrentControlSet\Services\crypt32       DebugFlags      . c r t                 C a l l _ C r y p t S v c _ A D D _ T H I R D _ P A R T Y _ R O O T     H y g i

@@ -1,0 +1,14 @@
+== FF call [reg+disp] sites in cluster bodies ==
+ 0x3977d0-cluster 0x397590-0x397b98:
+ 0x5a3d80-cluster 0x5a3860-0x5a4101:
+
+== dword RVA hit context ==
+ tgt 0x3977d0 at 0x1ce1c2c ctx=00097900b6773900ca77390014097900d0773900677839002409790070783900977939003c097900
+ tgt 0x5a3d80 at 0x7c3088 ctx=54e53700480000002105020005340c00803d5a00d53d5a0064307c002105020005740b00d53d5a00
+ tgt 0x5a3d80 at 0x7c30bc ctx=d53d5a00e43d5a0080307c0021000000803d5a00d53d5a0064307c001927080018920bf009e007c0
+ tgt 0x5a3d80 at 0x1d06d40 ctx=d03b5a00553d5a0044307c00603d5a00803d5a005c307c00803d5a00d53d5a0064307c00d53d5a00
+ tgt 0x5a3d80 at 0x1d06d48 ctx=44307c00603d5a00803d5a005c307c00803d5a00d53d5a0064307c00d53d5a00e43d5a0080307c00
+
+== cluster op strings ==
+ 0x397590-0x397b98: ['encoded-pub-key', 'EVP_PKEY_set_params', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\evp\\p_lib.c']
+ 0x5a3860-0x5a4101: ['OCSP_check_validity', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\ocsp\\ocsp_cl.c', 'OCSP_basic_add1_status', 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\ocsp\\ocsp_srv.c', 'SHA1', 'OCSP_basic_sign_ctx']

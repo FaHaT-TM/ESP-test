@@ -1,0 +1,7 @@
+04:37:23.179 armed waiting for C:\Users\1vvv1\Documents\.freebuff\exens-analysis\tools\combined47_go.txt (timeout 600s)
+04:37:23.903 trigger_rcvd content=[test 8]
+04:37:23.928 test_start dur=8s
+04:37:31.936 test_done exit0
+04:40:04.960 armed waiting for C:\Users\1vvv1\Documents\.freebuff\exens-analysis\tools\combined47_go.txt (timeout 600s)
+04:41:57.087 trigger_rcvd content=[live 180]
+04:41:57.126 live_started watcher_pid=16736 dur=180s

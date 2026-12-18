@@ -1,0 +1,6 @@
+mypid=20124 getpid=20124
+OpenProcess(self,QUERY)=288 err=0
+OpenProcessToken(real) ok=1 err=0 handle=8
+TokenElevation=1
+OpenProcessToken(-1) ok=1 err=0 handle=288
+NtOpenProcessToken st=0x00000000 err=0 handle=8

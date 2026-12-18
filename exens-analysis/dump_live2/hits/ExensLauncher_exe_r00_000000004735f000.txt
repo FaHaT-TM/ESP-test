@@ -1,0 +1,4 @@
+base 0x4735f000  size 61440
+startmenuexperiencehost.exe
+startupcheckingservice.exe
+

@@ -1,0 +1,5 @@
+[21:20:51] enable debug...
+[21:20:51] OpenProcessToken err=6
+[21:20:51] OpenProcess QUERY+VMREAD=0 err=5
+[21:20:51] frida FAIL PermissionDeniedError('unable to access process with pid 5740')
+[21:20:51] done

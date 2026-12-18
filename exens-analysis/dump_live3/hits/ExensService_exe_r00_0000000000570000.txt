@@ -1,0 +1,31 @@
+base 0x570000  size 1044480
+applicationframehost.exe
+brave.exe
+conhost.exe
+dax3api.exe
+discord.exe
+discordsystemhelper.exe
+easyanticheat_eos.exe
+emhelper.exe
+eriencehost.exe
+everything.exe
+exenslauncher.exe
+fnhotkeycapslknumlk.exe
+freebuff.exe
+gamebar.exe
+ipoverusbsvc.exe
+lenovoutilityservice.exe
+nvcontainer.exe
+nvsphelper64.exe
+officeclicktorun.exe
+overlay.exe
+powershell.exe
+rv.exe
+searchapp.exe
+shellexperiencehost.exe
+start_protected_game.exe
+steamwebhelper.exe
+svchost.exe
+ystemhelper.exe
+C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe
+C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_2.34.28001.0_x64__8wekyb3d8bbwe\GameBar.exe

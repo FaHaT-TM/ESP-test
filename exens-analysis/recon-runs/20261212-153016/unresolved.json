@@ -1,0 +1,7 @@
+﻿{
+    "reason":  "game module list unavailable read-only (EAC err=5): EnumProcessModulesEx failed err=5",
+    "pid":  11956,
+    "item":  "game_modules",
+    "stage":  "S3",
+    "at":  "2026-12-12T15:30:23.7772888+07:00"
+}

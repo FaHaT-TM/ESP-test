@@ -1,0 +1,51 @@
+# decisions.log — S7 module scoring, run 20261212-153122
+# score 3: non-Microsoft signer (Exbo); score 1: no company field; else 0
+# game modules: unavailable, EAC err=5 (unresolved.json)
+S7 score=3 0x7FF6CD4B0000 ExensService.exe company=EXBO reason=Exbo North LLC signer
+S7 score=0 0x7FF8D66D0000 ntdll.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D6050000 KERNEL32.DLL company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D3F10000 KERNELBASE.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D4D20000 ADVAPI32.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D4C80000 msvcrt.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D61A0000 sechost.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D49C0000 RPCRT4.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D3D60000 bcrypt.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D4E00000 GDI32.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D46C0000 win32u.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D4210000 gdi32full.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D3E70000 msvcp_win.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8CF980000 WTSAPI32.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D3C10000 USERENV.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8CACB0000 VERSION.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D4330000 ucrtbase.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D4E30000 USER32.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8CF210000 WINHTTP.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8CA010000 dbghelp.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D62A0000 WS2_32.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D4640000 WINTRUST.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D44E0000 CRYPT32.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D3180000 IPHLPAPI.DLL company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D19C0000 dwmapi.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D5C20000 combase.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D3920000 MSASN1.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D3700000 CRYPTBASE.DLL company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D3DE0000 bcryptPrimitives.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D6310000 SHLWAPI.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x1C0000 LZ32.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8C1FA0000 Cabinet.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8B7590000 WININET.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D31D0000 DNSAPI.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D5C00000 NSI.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D5780000 PSAPI.DLL company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D5010000 SHELL32.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D6420000 ole32.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8C1FD0000 WINMM.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D1BD0000 kernel.appcore.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D34F0000 mswsock.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8CD310000 WINNSI.DLL company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8CD7A0000 dhcpcsvc6.DLL company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8CD780000 dhcpcsvc.DLL company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8A98D0000 dbgcore.DLL company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D36E0000 CRYPTSP.dll company=Microsoft Corporation reason=Microsoft component
+S7 score=0 0x7FF8D2DA0000 rsaenh.dll company=Microsoft Corporation reason=Microsoft component
+summary modules=47 score3=1 score1=0 score0=46

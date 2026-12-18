@@ -1,0 +1,20 @@
+base 0x7ff8d6842000  size 548864
+
+An exception is raised so a debugger can load, unload or track symbols and breakpoints within these 16-bit segments.
+Debugger Inactive: Windows may have been started without kernel debugging enabled.
+Debugger cannot provide handle.
+Debugger command communication exception.
+Debugger continued
+Debugger did not handle the exception.
+Debugger did not perform a state change.
+Debugger got control C.
+Debugger handled exception
+Debugger has found the application is not idle.
+Debugger printed exception on control C.
+Debugger received RIP exception.
+Debugger received control break.
+Debugger terminated process.
+Debugger terminated thread.
+Debugger will reply later.
+the system debugger was awakened by an interrupt.
+{Kernel Debugger Awakened}

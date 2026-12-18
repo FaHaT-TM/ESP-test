@@ -1,0 +1,44 @@
+== FILL5 chain bodies ==
+ site 0x48fa25 body=0x48f888-0x48fc9b (1043 b)
+   strings: [(4782272, 'PKCS7_dataFinal'), (4782670, 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\pkcs7\\pk7_doit.c'), (4782826, 'do_pkcs7_signed_attrib'), (4782833, 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\pkcs7\\pk7_doit.c'), (4782860, 'do_pkcs7_signed_attrib'), (4782872, 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\pkcs7\\pk7_doit.c')]
+   E8 callers of body entry 0x48f888: 0 []
+ site 0x49069d body=0x490670-0x4906c6 (86 b)
+   strings: []
+   E8 callers of body entry 0x490670: 3 ['0x48f796', '0x48f8ee', '0x48fff9']
+     site 0x48f796 body=(4781846, 4782180, 8032456)
+     site 0x48f8ee body=(4782216, 4783259, 8032520)
+     site 0x48fff9 body=(4783809, 4785662, 8032624)
+ site 0x4909fc body=0x4909c0-0x490af9 (313 b)
+   strings: []
+   E8 callers of body entry 0x4909c0: 1 ['0x48f11d']
+     site 0x48f11d body=(4779914, 4781542, 8032376)
+ site 0x490a4c body=0x4909c0-0x490af9 (313 b)
+   strings: []
+   E8 callers of body entry 0x4909c0: 1 ['0x48f11d']
+     site 0x48f11d body=(4779914, 4781542, 8032376)
+
+0x48e690 tail bytes: 4bf7ff4c8bf84885c074704889ac2498000000e808
+ 0x48e6d4 mov ecx, eax
+ 0x48e6d6 call 0x3ca890
+ 0x48e6db mov rcx, rax
+ 0x48e6de call 0x403220
+ 0x48e6e3 mov r15, rax
+ 0x48e6e6 test rax, rax
+ 0x48e6e9 je 0x48e75b
+ 0x48e6eb mov qword ptr [rsp + 0x98], rbp
+ 0x48e6f3 call 0x3a0e00
+ 0x48e6f8 mov rbp, rax
+ 0x48e6fb test rax, rax
+ 0x48e6fe jne 0x48e774
+
+== 0x5a3bd0 (OCSP) callers ==
+ 0x5a3bd0 strings: [(5913785, 'OCSP_basic_add1_status'), (5913797, 'D:\\work\\openssl3-win-build-3.6.0\\crypto\\ocsp\\ocsp_srv.c')]
+0x5a3d60 body: (5913952, 5913984, 8138844)
+
+== LEA to 0x69b900-0x69bc00 (0x3feb70 tables) ==
+  0x3ff4d0 lea -> 0x69bb60 body=None
+ count 1
+ qword VA of 0x69b988: 0 []
+ qword VA of 0x69bac8: 0 []
+ qword VA of 0x69b980: 0 []
+ qword VA of 0x69bac0: 0 []

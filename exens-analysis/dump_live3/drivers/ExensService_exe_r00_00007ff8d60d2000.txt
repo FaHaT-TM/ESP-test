@@ -1,0 +1,3 @@
+base 0x7ff8d60d2000  size 217088
+ow64Process2 api-ms-win-core-wow64-l1-1-1.IsWow64Process2 K32EmptyWorkingSet K32EnumDeviceDrivers K32EnumPageFilesA K32EnumPageFilesW K32EnumProcessModules K32EnumProcessModulesEx K32EnumProcesses K32GetDeviceDriverBaseNameA K32GetDeviceDri
+sForWsWatch    K32GetWsChanges   K32GetWsChangesEx   K32GetMappedFileNameW   K32EnumDeviceDrivers    K32GetDeviceDriverBaseNameW   K32GetDeviceDriverFileNameW   K32GetProcessMemoryInfo   K32GetPerformanceInfo   K32EnumPageFilesW   K32GetPro

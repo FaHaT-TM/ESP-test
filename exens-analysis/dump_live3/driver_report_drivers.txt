@@ -1,0 +1,43 @@
+source dump_live3/drivers
+files 30
+
+== driver_link (0) ==
+
+== driver_request (0) ==
+
+== enum_call (27) ==
+ExensLauncher_exe_r00_00007ff8ca350000.bin +0x451af  EnumDeviceDrivers
+ExensLauncher_exe_r00_00007ff8ca350000.bin +0x46504  NtQuerySystemInformation
+ExensLauncher_exe_r00_00007ff8cff68000.bin +0x151f4  EnumDeviceDrivers
+ExensLauncher_exe_r00_00007ff8d31aa000.bin +0x1860  NtQuerySystemInformation
+ExensLauncher_exe_r00_00007ff8d42b5000.bin +0x4ea2a  NtQuerySystemInformation
+ExensLauncher_exe_r00_00007ff8d45ed000.bin +0x37342  NtQuerySystemInformation
+ExensLauncher_exe_r00_00007ff8d4691000.bin +0x17b60  NtQuerySystemInformation
+ExensLauncher_exe_r00_00007ff8d4a9d000.bin +0x284aa  NtQuerySystemInformation
+ExensLauncher_exe_r00_00007ff8d4d8b000.bin +0x3638c  NtQuerySystemInformation
+ExensLauncher_exe_r00_00007ff8d5782000.bin +0x7b0  EnumDeviceDrivers
+ExensLauncher_exe_r00_00007ff8d5782000.bin +0xc5e  EnumDeviceDrivers
+ExensLauncher_exe_r00_00007ff8d60d2000.bin +0x24f31  EnumDeviceDrivers
+ExensLauncher_exe_r00_00007ff8d60d2000.bin +0x2c6c8  NtQuerySystemInformation
+ExensLauncher_exe_r00_00007ff8d60d2000.bin +0x32e14  EnumDeviceDrivers
+ExensLauncher_exe_r00_00007ff8d6208000.bin +0x10ab0  NtQuerySystemInformation
+ExensLauncher_exe_r00_00007ff8d6208000.bin +0x284e6  NtQuerySystemInformation
+ExensService_exe_r00_00007ff8d31aa000.bin +0x1860  NtQuerySystemInformation
+ExensService_exe_r00_00007ff8d42b5000.bin +0x4ea2a  NtQuerySystemInformation
+ExensService_exe_r00_00007ff8d45ed000.bin +0x37342  NtQuerySystemInformation
+ExensService_exe_r00_00007ff8d4691000.bin +0x17b60  NtQuerySystemInformation
+ExensService_exe_r00_00007ff8d4a9d000.bin +0x284aa  NtQuerySystemInformation
+ExensService_exe_r00_00007ff8d4d8b000.bin +0x3638c  NtQuerySystemInformation
+ExensService_exe_r00_00007ff8d60d2000.bin +0x24f31  EnumDeviceDrivers
+ExensService_exe_r00_00007ff8d60d2000.bin +0x2c6c8  NtQuerySystemInformation
+ExensService_exe_r00_00007ff8d60d2000.bin +0x32e14  EnumDeviceDrivers
+ExensService_exe_r00_00007ff8d6208000.bin +0x10ab0  NtQuerySystemInformation
+ExensService_exe_r00_00007ff8d6208000.bin +0x284e6  NtQuerySystemInformation
+
+== sys_name (2) ==
+ExensLauncher_exe_r00_00007ff8d62e5000.bin +0x3bd0  ws2ifsl.sys
+ExensService_exe_r00_00007ff8d62e5000.bin +0x3bd0  ws2ifsl.sys
+
+== driver_object (0) ==
+
+== services_key (0) ==

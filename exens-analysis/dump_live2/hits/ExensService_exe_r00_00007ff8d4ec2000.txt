@@ -1,0 +1,4 @@
+base 0x7ff8d4ec2000  size 135168
+hh.exe
+winhlp32.exe
+NotifyOverlayWindow

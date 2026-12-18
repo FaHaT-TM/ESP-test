@@ -1,0 +1,14 @@
+base 0x7ff8c9756000  size 49152
+
+WIN32U.NtGdiDdDDICheckMultiPlaneOverlaySupport
+WIN32U.NtGdiDdDDICheckMultiPlaneOverlaySupport2
+WIN32U.NtGdiDdDDICheckMultiPlaneOverlaySupport3
+WIN32U.NtGdiDdDDICreateOverlay
+WIN32U.NtGdiDdDDIDestroyOverlay
+WIN32U.NtGdiDdDDIFlipOverlay
+WIN32U.NtGdiDdDDIGetMultiPlaneOverlayCaps
+WIN32U.NtGdiDdDDIGetOverlayState
+WIN32U.NtGdiDdDDIPresentMultiPlaneOverlay
+WIN32U.NtGdiDdDDIPresentMultiPlaneOverlay2
+WIN32U.NtGdiDdDDIPresentMultiPlaneOverlay3
+WIN32U.NtGdiDdDDIUpdateOverlay

@@ -1,0 +1,3 @@
+base 0x7df4fde90000  size 20480
+scrnsave.exe
+

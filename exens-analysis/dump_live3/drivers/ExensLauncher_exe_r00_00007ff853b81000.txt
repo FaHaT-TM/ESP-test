@@ -1,0 +1,5 @@
+base 0x7ff853b81000  size 299008
+\Registry\Machine\System\CurrentControlSet\Control\Video\{B3235053-6C82-11F0-98A5-806E6F6E6963}\0000                                 \\.\DISPLAY2
+\Registry\Machine\System\CurrentControlSet\Control\Video\{B3235053-6C82-11F0-98A5-806E6F6E6963}\0001                                 \\.\DISPLAY3
+\Registry\Machine\System\CurrentControlSet\Control\Video\{B3235053-6C82-11F0-98A5-806E6F6E6963}\0002                                 \\.\DISPLAY4
+\Registry\Machine\System\CurrentControlSet\Control\Video\{B3235053-6C82-11F0-98A5-806E6F6E6963}\0003

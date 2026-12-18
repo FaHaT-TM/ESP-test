@@ -1,0 +1,196 @@
+
+=== 0x546180 ===
+00546180  48895c2408           mov      qword ptr [rsp + 8], rbx
+00546185  48896c2410           mov      qword ptr [rsp + 0x10], rbp
+0054618a  4889742418           mov      qword ptr [rsp + 0x18], rsi
+0054618f  48897c2420           mov      qword ptr [rsp + 0x20], rdi
+00546194  4156                 push     r14
+00546196  b830000000           mov      eax, 0x30
+0054619b  e81033e8ff           call     0x3c94b0
+005461a0  482be0               sub      rsp, rax
+005461a3  488bda               mov      rbx, rdx
+005461a6  4c8bf1               mov      r14, rcx
+005461a9  4885c9               test     rcx, rcx
+005461ac  0f84c0000000         je       0x546272
+005461b2  0f57c0               xorps    xmm0, xmm0
+005461b5  0f11442420           movups   xmmword ptr [rsp + 0x20], xmm0
+005461ba  4885d2               test     rdx, rdx
+005461bd  746e                 je       0x54622d
+005461bf  488b3a               mov      rdi, qword ptr [rdx]
+005461c2  4885ff               test     rdi, rdi
+005461c5  7466                 je       0x54622d
+005461c7  488b742428           mov      rsi, qword ptr [rsp + 0x28]
+005461cc  488b6c2420           mov      rbp, qword ptr [rsp + 0x20]
+005461d1  0fb607               movzx    eax, byte ptr [rdi]
+005461d4  3c63                 cmp      al, 0x63
+005461d6  7427                 je       0x5461ff
+005461d8  3c69                 cmp      al, 0x69
+005461da  7544                 jne      0x546220
+005461dc  488d5701             lea      rdx, [rdi + 1]
+005461e0  488d0d31e01f00       lea      rcx, [rip + 0x1fe031]
+005461e7  e864b81100           call     0x661a50
+005461ec  85c0                 test     eax, eax
+005461ee  7530                 jne      0x546220
+005461f0  4885f6               test     rsi, rsi
+005461f3  7547                 jne      0x54623c
+005461f5  488bf3               mov      rsi, rbx
+005461f8  48895c2428           mov      qword ptr [rsp + 0x28], rbx
+005461fd  eb21                 jmp      0x546220
+005461ff  488d5701             lea      rdx, [rdi + 1]
+00546203  488d0ddedf1f00       lea      rcx, [rip + 0x1fdfde]
+0054620a  e841b81100           call     0x661a50
+0054620f  85c0                 test     eax, eax
+00546211  750d                 jne      0x546220
+00546213  4885ed               test     rbp, rbp
+00546216  7577                 jne      0x54628f
+00546218  488beb               mov      rbp, rbx
+0054621b  48895c2420           mov      qword ptr [rsp + 0x20], rbx
+00546220  488b7b28             mov      rdi, qword ptr [rbx + 0x28]
+00546224  4883c328             add      rbx, 0x28
+00546228  4885ff               test     rdi, rdi
+0054622b  75a4                 jne      0x5461d1
+0054622d  488d542420           lea      rdx, [rsp + 0x20]
+00546232  498bce               mov      rcx, r14
+00546235  e826060000           call     0x546860
+0054623a  eb38                 jmp      0x546274
+0054623c  e8ef9ee8ff           call     0x3d0130
+00546241  ba83030000           mov      edx, 0x383
+00546246  4c8d05abdf1f00       lea      r8, [rip + 0x1fdfab]
+0054624d  488d0d1cde1f00       lea      rcx, [rip + 0x1fde1c]
+00546254  e8f79fe8ff           call     0x3d0250
+00546259  4c8bcf               mov      r9, rdi
+0054625c  4c8d059dcb1600       lea      r8, [rip + 0x16cb9d]
+00546263  bafc000000           mov      edx, 0xfc
+00546268  b939000000           mov      ecx, 0x39
+0054626d  e80ea1e8ff           call     0x3d0380
+00546272  33c0                 xor      eax, eax
+00546274  488b5c2440           mov      rbx, qword ptr [rsp + 0x40]
+00546279  488b6c2448           mov      rbp, qword ptr [rsp + 0x48]
+0054627e  488b742450           mov      rsi, qword ptr [rsp + 0x50]
+00546283  488b7c2458           mov      rdi, qword ptr [rsp + 0x58]
+00546288  4883c430             add      rsp, 0x30
+0054628c  415e                 pop      r14
+0054628e  c3                   ret      
+
+=== 0x546580 ===
+00546580  4053                 push     rbx
+00546582  56                   push     rsi
+00546583  57                   push     rdi
+00546584  b860000000           mov      eax, 0x60
+00546589  e8222fe8ff           call     0x3c94b0
+0054658e  482be0               sub      rsp, rax
+00546591  488b05a81b2f00       mov      rax, qword ptr [rip + 0x2f1ba8]
+00546598  4833c4               xor      rax, rsp
+0054659b  4889442458           mov      qword ptr [rsp + 0x58], rax
+005465a0  488bda               mov      rbx, rdx
+005465a3  488bf1               mov      rsi, rcx
+005465a6  33ff                 xor      edi, edi
+005465a8  e8630ff1ff           call     0x457510
+005465ad  85c0                 test     eax, eax
+005465af  7434                 je       0x5465e5
+005465b1  4885db               test     rbx, rbx
+005465b4  7536                 jne      0x5465ec
+005465b6  e8759be8ff           call     0x3d0130
+005465bb  4c8d0506db1f00       lea      r8, [rip + 0x1fdb06]
+005465c2  baf8000000           mov      edx, 0xf8
+005465c7  488d0da2da1f00       lea      rcx, [rip + 0x1fdaa2]
+005465ce  e87d9ce8ff           call     0x3d0250
+005465d3  4533c0               xor      r8d, r8d
+005465d6  ba72000000           mov      edx, 0x72
+005465db  b939000000           mov      ecx, 0x39
+005465e0  e89b9de8ff           call     0x3d0380
+005465e5  33c0                 xor      eax, eax
+005465e7  e982010000           jmp      0x54676e
+005465ec  488bcb               mov      rcx, rbx
+005465ef  e8acb9eaff           call     0x3f1fa0
+005465f4  85c0                 test     eax, eax
+005465f6  7536                 jne      0x54662e
+005465f8  e8339be8ff           call     0x3d0130
+005465fd  4c8d05c4da1f00       lea      r8, [rip + 0x1fdac4]
+00546604  bafd000000           mov      edx, 0xfd
+00546609  488d0d60da1f00       lea      rcx, [rip + 0x1fda60]
+00546610  e83b9ce8ff           call     0x3d0250
+00546615  4533c0               xor      r8d, r8d
+00546618  ba03010c00           mov      edx, 0xc0103
+0054661d  b939000000           mov      ecx, 0x39
+00546622  e8599de8ff           call     0x3d0380
+00546627  33c0                 xor      eax, eax
+00546629  e940010000           jmp      0x54676e
+0054662e  83a61c010000e2       and      dword ptr [rsi + 0x11c], 0xffffffe2
+00546635  488d5610             lea      rdx, [rsi + 0x10]
+00546639  4889ac2490000000     mov      qword ptr [rsp + 0x90], rbp
+00546641  488d4c2420           lea      rcx, [rsp + 0x20]
+00546646  41b800010000         mov      r8d, 0x100
+0054664c  4c89b42498000000     mov      qword ptr [rsp + 0x98], r14
+00546654  4889be20020000       mov      qword ptr [rsi + 0x220], rdi
+0054665b  48895e08             mov      qword ptr [rsi + 8], rbx
+0054665f  4889be10010000       mov      qword ptr [rsi + 0x110], rdi
+00546666  e8957aecff           call     0x40e100
+0054666b  8b4b60               mov      ecx, dword ptr [rbx + 0x60]
+0054666e  83e902               sub      ecx, 2
+00546671  746d                 je       0x5466e0
+00546673  83f901               cmp      ecx, 1
+00546676  744c                 je       0x5466c4
+00546678  e8b39ae8ff           call     0x3d0130
+0054667d  4c8d0544da1f00       lea      r8, [rip + 0x1fda44]
+00546684  ba1b010000           mov      edx, 0x11b
+00546689  488d0de0d91f00       lea      rcx, [rip + 0x1fd9e0]
+00546690  e8bb9be8ff           call     0x3d0250
+00546695  4533c0               xor      r8d, r8d
+00546698  ba03010c00           mov      edx, 0xc0103
+0054669d  b939000000           mov      ecx, 0x39
+005466a2  e8d99ce8ff           call     0x3d0380
+005466a7  488bcb               mov      rcx, rbx
+005466aa  e881b8eaff           call     0x3f1f30
+005466af  488d4c2420           lea      rcx, [rsp + 0x20]
+005466b4  48897e08             mov      qword ptr [rsi + 8], rdi
+005466b8  e87384ecff           call     0x40eb30
+005466bd  33c0                 xor      eax, eax
+005466bf  e99a000000           jmp      0x54675e
+005466c4  85c0                 test     eax, eax
+005466c6  0f8483000000         je       0x54674f
+005466cc  4c8bc3               mov      r8, rbx
+005466cf  488d4c2420           lea      rcx, [rsp + 0x20]
+005466d4  baffffffff           mov      edx, 0xffffffff
+005466d9  e872ec0700           call     0x5c5350
+005466de  eb16                 jmp      0x5466f6
+005466e0  85c0                 test     eax, eax
+005466e2  746b                 je       0x54674f
+005466e4  4c8bc3               mov      r8, rbx
+005466e7  488d4c2420           lea      rcx, [rsp + 0x20]
+005466ec  baffffffff           mov      edx, 0xffffffff
+005466f1  e8eaeb0700           call     0x5c52e0
+005466f6  85c0                 test     eax, eax
+005466f8  7455                 je       0x54674f
+005466fa  488d4c2420           lea      rcx, [rsp + 0x20]
+005466ff  e8cc7aecff           call     0x40e1d0
+00546704  85c0                 test     eax, eax
+00546706  741e                 je       0x546726
+00546708  488d9610010000       lea      rdx, [rsi + 0x110]
+0054670f  488d4c2420           lea      rcx, [rsp + 0x20]
+00546714  e86783ecff           call     0x40ea80
+00546719  488d4c2420           lea      rcx, [rsp + 0x20]
+0054671e  e8ad83ecff           call     0x40ead0
+00546723  488bf8               mov      rdi, rax
+00546726  488d4c2420           lea      rcx, [rsp + 0x20]
+0054672b  e80084ecff           call     0x40eb30
+00546730  4885ff               test     rdi, rdi
+00546733  7424                 je       0x546759
+00546735  4c8b8610010000       mov      r8, qword ptr [rsi + 0x110]
+0054673c  4d85c0               test     r8, r8
+0054673f  7418                 je       0x546759
+00546741  488bd7               mov      rdx, rdi
+00546744  488d4e10             lea      rcx, [rsi + 0x10]
+00546748  e8c3a81100           call     0x661010
+0054674d  eb0a                 jmp      0x546759
+0054674f  488d4c2420           lea      rcx, [rsp + 0x20]
+00546754  e8d783ecff           call     0x40eb30
+00546759  b801000000           mov      eax, 1
+0054675e  488bac2490000000     mov      rbp, qword ptr [rsp + 0x90]
+00546766  4c8bb42498000000     mov      r14, qword ptr [rsp + 0x98]
+0054676e  488b4c2458           mov      rcx, qword ptr [rsp + 0x58]
+00546773  4833cc               xor      rcx, rsp
+00546776  e8957ee3ff           call     0x37e610
+0054677b  4883c460             add      rsp, 0x60
+0054677f  5f                   pop      rdi
+00546780  5e                   pop      rsi

@@ -1,0 +1,50 @@
+"AppState"
+{
+	"appid"		"1818450"
+	"Universe"		"1"
+	"LauncherPath"		"C:\\Program Files (x86)\\Steam\\steam.exe"
+	"name"		"STALZONE"
+	"StateFlags"		"4"
+	"installdir"		"STALZONE"
+	"LastUpdated"		"1797046980"
+	"LastPlayed"		"1797062588"
+	"SizeOnDisk"		"50223064194"
+	"StagingSize"		"0"
+	"buildid"		"27301183"
+	"LastOwner"		"76561198814916315"
+	"DownloadType"		"1"
+	"UpdateResult"		"0"
+	"BytesToDownload"		"41803406800"
+	"BytesDownloaded"		"41803406800"
+	"BytesToStage"		"50223064194"
+	"BytesStaged"		"50223064194"
+	"TargetBuildID"		"27301183"
+	"AutoUpdateBehavior"		"1"
+	"AllowOtherDownloadsWhileRunning"		"0"
+	"ScheduledAutoUpdate"		"0"
+	"InstalledDepots"
+	{
+		"1818452"
+		{
+			"manifest"		"2851810044127952461"
+			"size"		"49648236518"
+		}
+		"1818454"
+		{
+			"manifest"		"4354600167507245432"
+			"size"		"574827676"
+		}
+	}
+	"InstallScripts"
+	{
+		"1818452"		"InstallScript.vdf"
+	}
+	"UserConfig"
+	{
+		"language"		"russian"
+	}
+	"MountedConfig"
+	{
+		"language"		"russian"
+	}
+}

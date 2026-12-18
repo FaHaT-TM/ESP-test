@@ -1,0 +1,99 @@
+
+== 0x3977d0 neighbours ==
+  rec 0x397720-0x397772 (82 b unwind 0x7908ec)  first=405657b838000000e8831d0300482be0
+  rec 0x397772-0x3977b6 (68 b unwind 0x790900)  first=48895c24304885c07507bbfeffffffeb
+  rec 0x3977b6-0x3977ca (20 b unwind 0x790914)  first=488b4c24284833cce84d6efeff4883c4
+  rec 0x3977d0-0x397867 (151 b unwind 0x790924)  <-- first=48895c240848896c2410488974241848
+  rec 0x397870-0x397997 (295 b unwind 0x79093c)  first=4053b8b0000000e8341c0300482be048
+  rec 0x3979a0-0x397a97 (247 b unwind 0x790950)  first=48895c241048896c241856574156b830
+  rec 0x397aa0-0x397ada (58 b unwind 0x790964)  first=b848000000e8061a0300482be0488b44
+  gap before containing/entry: prev_end=0x3977ca entry=0x3977d0 gap=6 bytes=cccccccccccc
+
+== 0x4213d0 neighbours ==
+  rec 0x42111d-0x4211f2 (213 b unwind 0x79f5b8)  first=48895c24788bf80f1f40000f1f840000
+  rec 0x4211f2-0x421250 (94 b unwind 0x79f5cc)  first=498bcce856fcf7ff41b96b0000004c8d
+  rec 0x421250-0x4213c7 (375 b unwind 0x79f5dc)  first=e8dbeefaff4c8d05a4f62700ba460000
+  rec 0x4213d0-0x4214cc (252 b unwind 0x79f5f0)  <-- first=48895c240848896c2410488974241848
+  rec 0x4214d0-0x421a75 (1445 b unwind 0x79f60c)  first=40555356574154415541564157488dac
+  rec 0x421a80-0x421b24 (164 b unwind 0x79f62c)  first=48895c240848896c2410488974241848
+  rec 0x421b30-0x421c4c (284 b unwind 0x79f644)  first=40535657415441554156b858000000e8
+  gap before containing/entry: prev_end=0x4213c7 entry=0x4213d0 gap=9 bytes=cccccccccccccccccc
+
+== 0x48e6eb neighbours ==
+  rec 0x48e5c0-0x48e604 (68 b unwind 0x7a8fa4)  first=4053b820000000e8e4aef3ff482be048
+  rec 0x48e630-0x48e68c (92 b unwind 0x7a8fac)  first=b828000000e876aef3ff482be0488b49
+  rec 0x48e690-0x48e6eb (91 b unwind 0x7a8fb4)  first=4053415441564157b868000000e80eae
+  rec 0x48e6eb-0x48e75b (112 b unwind 0x7a8fcc)  <-- first=4889ac2498000000e80827f1ff488be8
+  rec 0x48e75b-0x48e774 (25 b unwind 0x7a8fe0)  first=488b4c24584833cce8a8feeeff4883c4
+  rec 0x48e774-0x48e7da (102 b unwind 0x7a8ff0)  first=4889b424a0000000488bcb498b763848
+  rec 0x48e7da-0x48e8b7 (221 b unwind 0x7a9008)  first=498b5e18e8cd87f9ff4c8bc0488d5424
+  gap before containing/entry: prev_end=0x48e6eb entry=0x48e6eb gap=0 bytes=
+
+== 0x5a3d80 neighbours ==
+  rec 0x5a3b20-0x5a3bc5 (165 b unwind 0x7c3034)  first=48895c2408488974241057b820000000
+  rec 0x5a3bd0-0x5a3d55 (389 b unwind 0x7c3044)  first=48895c2408488974241048897c24184c
+  rec 0x5a3d60-0x5a3d80 (32 b unwind 0x7c305c)  first=b828000000e84657e2ff482be04883c1
+  rec 0x5a3d80-0x5a3dd5 (85 b unwind 0x7c3064)  <-- first=4055564154415541564157b868000000
+  rec 0x5a3dd5-0x5a3de4 (15 b unwind 0x7c3080)  first=48895c2460498bcd488b9d6801000048
+  rec 0x5a3de4-0x5a3e24 (64 b unwind 0x7c3094)  first=48897c2458488bbd60010000e8fb87e2
+  rec 0x5a3e24-0x5a3e5d (57 b unwind 0x7c30a8)  first=488bcee824d0dfff33c0eb288b8424c8
+  gap before containing/entry: prev_end=0x5a3d80 entry=0x5a3d80 gap=0 bytes=
+
+== 0x3feb70 neighbours ==
+  rec 0x3fe9c0-0x3fea38 (120 b unwind 0x79c1e8)  first=48895c2408488974241057b820000000
+  rec 0x3fea40-0x3fea5c (28 b unwind 0x79c1f8)  first=b828000000e866aafcff482be041b80a
+  rec 0x3fea60-0x3feb4f (239 b unwind 0x79c200)  first=48895c240848896c2410488974241857
+  rec 0x3feb70-0x3fec31 (193 b unwind 0x79c214)  <-- first=48895c241057b850000000e830a9fcff
+  rec 0x3fec40-0x3feca3 (99 b unwind 0x79c228)  first=4053b820000000e864a8fcff482be0b9
+  rec 0x3fecb0-0x3fece2 (50 b unwind 0x79c230)  first=b838000000e8f6a7fcff482be033d2c7
+  rec 0x3fecf0-0x3fed53 (99 b unwind 0x79c238)  first=4053b820000000e8b4a7fcff482be0b9
+  gap before containing/entry: prev_end=0x3feb4f entry=0x3feb70 gap=33 bytes=ccb840000000c3ccccccccccccccccccccb872000000c3cccccccccccccccccccc
+
+== LEA/mov to table slots 0x69b9a8 / 0x69bae8 and bases ==
+
+ table at 0x69b980:
+  0x69b980: 0x0
+  0x69b988: 0x7ff6cd8ae3d0
+  0x69b990: 0x7ff6cd8ae590
+  0x69b998: 0x0
+  0x69b9a0: 0x0
+  0x69b9a8: 0x7ff6cd8aeb70
+  0x69b9b0: 0x7ff6cd8aec40
+  0x69b9b8: 0x7ff6cd8aecb0
+  0x69b9c0: 0x0
+  0x69b9c8: 0x0
+  0x69b9d0: 0x0
+  0x69b9d8: 0x7ff6cd8ae5b0
+
+ table at 0x69bac0:
+  0x69bac0: 0x0
+  0x69bac8: 0x7ff6cd8ae3d0
+  0x69bad0: 0x7ff6cd8ae590
+  0x69bad8: 0x0
+  0x69bae0: 0x0
+  0x69bae8: 0x7ff6cd8aeb70
+  0x69baf0: 0x7ff6cd8aecf0
+  0x69baf8: 0x7ff6cd8aed60
+  0x69bb00: 0x0
+  0x69bb08: 0x0
+  0x69bb10: 0x0
+  0x69bb18: 0x7ff6cd8ae5b0
+
+ 0x48e6eb-0x48e75b tail disasm:
+  0x48e734 mov r8d, 0x3e6 (41b8e6030000)
+  0x48e73a lea rdx, [rip + 0x231167] (488d1567112300)
+  0x48e741 mov rcx, rax (488bc8)
+  0x48e744 call 0x3a0400 (e8b71cf1ff)
+  0x48e749 mov rcx, rbp (488bcd)
+  0x48e74c call 0x3a0e50 (e8ff26f1ff)
+  0x48e751 xor eax, eax (33c0)
+  0x48e753 mov rbp, qword ptr [rsp + 0x98] (488bac2498000000)
+
+ 0x5a3d80-0x5a3de4 tail disasm:
+  0x5a3dc0 mov qword ptr [rsp + 0x40], 0 (48c744244000000000)
+  0x5a3dc9 mov rsi, rax (488bf0)
+  0x5a3dcc test rax, rax (4885c0)
+  0x5a3dcf je 0x5a3e5d (0f8488000000)
+  0x5a3dd5 mov qword ptr [rsp + 0x60], rbx (48895c2460)
+  0x5a3dda mov rcx, r13 (498bcd)
+  0x5a3ddd mov rbx, qword ptr [rbp + 0x168] (488b9d68010000)

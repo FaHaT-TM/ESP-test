@@ -1,0 +1,3 @@
+base 0x7ff8d4d8b000  size 229376
+SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   l o c a l h o s t       1 2 7 . 0 . 0 . 1   \ \                         S Y S T E M \ C
+n c a c n _ s p x       \ P I P E \ I n i t S h u t d o w n             SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters      SYSTEM\CurrentControlSet\Services\Netlogon\Parameters   NeutralizeNt4Emulator   l o c a l h o s

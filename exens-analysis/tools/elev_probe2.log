@@ -1,0 +1,7 @@
+[21:18:15] pid=5740 user=1vvv1
+[21:18:15] OpenProcess QUERY+VM_READ...
+[21:18:15] OpenProcess result=0 err=5
+[21:18:15] OpenProcess ALL_ACCESS result=0 err=5
+[21:18:15] frida version 17.31.1
+[21:18:15] frida attach FAIL PermissionDeniedError('unable to access process with pid 5740')
+[21:18:15] done

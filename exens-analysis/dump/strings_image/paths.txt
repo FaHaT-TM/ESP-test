@@ -1,0 +1,8 @@
+    20  https://github.com/dot-asm>
+     1  https://016f8d5d58b74dbcab7a5d04126d4baa@sentry.exbo.net/65
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Exens
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall
+     1  \\.\pipe
+     1  SOFTWARE\Classes
+     1  Software\Classes\

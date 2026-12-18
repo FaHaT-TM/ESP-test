@@ -1,0 +1,7 @@
+base 0x7ff8d67ed000  size 299008
+csrss.exe
+sppsvc.exe
+LanguageOverlayKeyName
+OverlayPackages
+Software\Microsoft\LanguageOverlay
+Wow64PrepareForDebuggerAttach

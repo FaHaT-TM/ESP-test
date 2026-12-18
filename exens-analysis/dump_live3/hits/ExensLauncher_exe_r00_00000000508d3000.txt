@@ -1,0 +1,45 @@
+base 0x508d3000  size 372736
+audiodg.exeexer.exe
+brave.exe.container.exe
+brave.exe.exerun.exe
+brave.execktorun.exe
+brave.exeer.exeiner.exe
+brave.exeexexeainer.exe
+brave.exelityservice.exe
+brave.exerieee64.exe
+brave.exervice64.exe
+brave.exesvc.exeost.exe
+brave.exexe4.exe
+brave.exexeeeupdate.exe
+brave.exexeexe.exe
+brave.exexefity.exe
+brave.exexesonar.exe
+brave.exexetorun.exe
+brave.exexetxe.exe
+brave.exexexe.exe
+brave.exexexeez.exe
+brave.exexexegine.exe
+conhost.exegr.exelk.exe
+everything.exepdate.exe
+freebuff.exer.exe
+freebuff.exexeelper.exe
+lightshot.exeism.exe.exe
+localservice.exe
+lockapp.exe
+lseriesggez.exe.exe
+ner.exe
+overlay.exe.exe
+runtimebroker.exee.exe
+stalzoner.exeexeate.exe
+stalzoner.exeknumlk.exe
+start_protecngine.exe
+steelseriesmoments.exe
+steelseriessonar.exe.exe
+svchost.exeemhelper.exe
+svchost.exeon.exe
+svchost.exexe.exes.exe
+useroobebroker.exer.exe
+"title": "STALCRAFT: X",
+NVIDIA Overlay.exe.exe
+NVIDIA Overlay.exeR
+NVIDIA Overlay.exeee

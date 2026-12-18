@@ -1,0 +1,20 @@
+base 0x7ff8d26b3000  size 143360
+
+CheckMultiplaneOverlaySupport
+CheckMultiplaneOverlaySupportFail
+CheckOverlayColorSpaceSupport
+DXGIMultiplaneOverlayBlend
+DXGIMultiplaneOverlayFlags
+DXGIMultiplaneOverlayStretchQuality
+DXGIOverlayCaps
+DXGIOverlayColorSpaceFlags
+DXGI_OVERLAY_COLOR_SPACE_SUPPORT_FLAG_PRESENT
+GetMultiplaneOverlayCaps
+LEGACY_OVERLAY
+OverlayCaps
+OverlayMaxRGBPlanes
+OverlayMaxYUVPlanes
+OverlayStretchBilinear
+OverlayStretchHigh
+PresentMultiplaneOverlay
+PresentMultiplaneOverlayChange

@@ -1,0 +1,3 @@
+base 0x7ff8d4dec000  size 32768
+
+Microsoft.Windows.DebuggingTools.DebuggerEngine

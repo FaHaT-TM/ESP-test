@@ -1,0 +1,3 @@
+base 0x7ff8cb67f000  size 143360
+
+Windows.UI.WindowManagement.CompactOverlayPresentationConfiguration

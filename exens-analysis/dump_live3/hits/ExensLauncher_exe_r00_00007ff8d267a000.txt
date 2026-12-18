@@ -1,0 +1,22 @@
+base 0x7ff8d267a000  size 212992
+
+CheckMultiplaneOverlaySupportInternal failed: Invalid ClipRect
+CheckMultiplaneOverlaySupportInternal failed: Invalid DstRect
+CheckMultiplaneOverlaySupportInternal failed: Invalid PlaneAttributes.Flags
+CheckMultiplaneOverlaySupportInternal failed: Invalid SrcRect
+CheckMultiplaneOverlaySupportInternal failed: Invalid Swapchain Colorspace
+CheckMultiplaneOverlaySupportInternal failed: Invalid plane blend
+CheckMultiplaneOverlaySupportInternal failed: Invalid plane stretch quality
+CheckMultiplaneOverlaySupportInternal failed: PreferredOutput is null
+CheckMultiplaneOverlaySupportInternal failed: Process is not DWM nor a fullscreen app
+CheckMultiplaneOverlaySupportInternal failed: SrcRect must be within plane surface
+CheckMultiplaneOverlaySupportInternal failed: Unspecified Rotation is not allowed
+CheckMultiplaneOverlaySupportInternal failed: buffers creation failed allocation, no buffers available
+CheckMultiplaneOverlaySupportInternal failed: failed to GetDesc from source resource
+CheckMultiplaneOverlaySupportInternal failed: fullscreen post composition is not allowed for planes other than 0
+D3DKMTCheckMultiPlaneOverlaySupport
+D3DKMTCheckMultiPlaneOverlaySupport2
+D3DKMTGetMultiPlaneOverlayCaps
+D3DKMTPresentMultiPlaneOverlay
+D3DKMTPresentMultiPlaneOverlay2
+XboxGetMultiplaneOverlayPriority

@@ -1,0 +1,10 @@
+== control: own child process ==
+child pid 3336
+child: DebugActiveProcess -> True error 0
+== stalzoner.exe ==
+pid 21092
+game: DebugActiveProcess -> False error 5
+NtDebugActiveProcess -> NTSTATUS 0xc0000022
+NtDebugActiveProcess(port=-1) -> NTSTATUS 0xc0000022
+NtQueryInformationProcess(ProcessDebugObjectHandle) -> NTSTATUS 0xc0000022 handle None
+ReadProcessMemory(16 bytes at 0x0) -> False error 5

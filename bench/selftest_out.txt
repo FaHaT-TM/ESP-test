@@ -1,0 +1,10 @@
+selftest env dwm=1 seterr=0 state=WDA_EXCLUDEFROMCAPTURE affinity=0x00000011
+selftest window=400x300+640+375 class=SysTrayHostWnd clickthrough=1 toolwindow=1 noactivate=1 layered=0
+selftest layered-affinity=0x00000011 (kept)
+selftest desktop            r= 16 g= 17 b= 18
+selftest cleared-window     r= 16 g= 17 b= 18
+selftest drawn-magenta      r=255 g=  0 b=255
+selftest after-affinity     r= 16 g= 17 b= 18
+selftest magenta-srccopy    r=255 g=  0 b=255
+selftest excluded-srccopy   r= 16 g= 17 b= 18
+selftest transparent=1 visible=1 excluded=1 affinity_ok=1 layered_ok=1 verdict=PASS

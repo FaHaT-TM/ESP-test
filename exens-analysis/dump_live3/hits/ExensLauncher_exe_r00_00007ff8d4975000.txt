@@ -1,0 +1,9 @@
+base 0x7ff8d4975000  size 180224
+chsime.exe
+hvsirdpclient.exe
+icardagt.exe
+mstsc.exe
+ppishell.exe
+rdpshell.exe
+youdaodict.exe
+Chrome_WidgetWin_

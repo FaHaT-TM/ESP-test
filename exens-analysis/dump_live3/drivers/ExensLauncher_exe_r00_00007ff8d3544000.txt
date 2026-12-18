@@ -1,0 +1,2 @@
+base 0x7ff8d3544000  size 57344
+SP_getservbyport  5  6/ 0NCRJ  (GNULL Hostent ptr.             ~7    6? qSystem\CurrentControlSet\Services\Winsock\Parameters    AcceptExBufferTableSize  }6         _H   }6         _H   }6         _H  WSHEnumProtocols        h o s t n a m e

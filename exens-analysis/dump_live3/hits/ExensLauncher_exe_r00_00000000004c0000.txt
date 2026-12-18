@@ -1,0 +1,14 @@
+base 0x4c0000  size 1044480
+0.1.0e.exe
+cmd.exe
+exenslauncher.exe
+stalzoner.exe
+stalzonew.exe
+tame.exe
+ENABLE_VK_LAYER_VALVE_steam_overlay_1=1
+GameOverlayRender_PaintCmdStream_19280
+GameOverlay_InputEventStream_19280
+GameOverlay_ScreenshotStream_19280
+SteamOverlay
+SteamOverlayGameId=1818450
+exbo.stalcraft.engine.clientcore.Main

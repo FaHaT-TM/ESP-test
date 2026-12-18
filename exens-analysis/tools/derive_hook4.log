@@ -1,0 +1,6 @@
+[13:28:10] {'t': 'base', 'base': '0x7ff6cd4b0000'}
+[13:28:10] {'t': 'ready'}
+[13:28:55] {'t': 'caller', 'ret': '0x7ff6cd896db9', 'rva': '0x3e6db9', 'name': 'helper'}
+[13:28:55] {'t': 'ctx', 'ret': '0x7ff6cd896db9', 'hex': '               0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F  0123456789ABCDEF\n7ff6cd896d99  c1 7e 33 e8 8f 93 fe ff 4c 8d 05 28 28 2b 00 ba  .~3.....L..((+..\n7ff6cd896da9  5f 00 00 00 48 8d 0d 2c 28 2b 00 e8 97 94 fe ff  _...H..,(+......\n7ff6cd896db9  45 33 c0 ba 9b 00 00 00 b9 0d 00 00 00 e8 b5 95  E3..............\n7ff6cd896dc9  fe ff 0f ba ee 07 0b fe 49 89 1e 8b c7 e9 2d ff  ........I.....-.'}
+[13:28:55] {'t': 'caller', 'ret': '0x7ff6cd849af1', 'rva': '0x399af1', 'name': 'helper'}
+[13:28:55] {'t': 'ctx', 'ret': '0x7ff6cd849af1', 'hex': '               0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F  0123456789ABCDEF\n7ff6cd849ad1  f6 75 36 e8 57 66 03 00 4c 8d 05 28 80 2d 00 ba  .u6.Wf..L..(.-..\n7ff6cd849ae1  44 06 00 00 48 8d 0d 24 7e 2d 00 e8 5f 67 03 00  D...H..$~-.._g..\n7ff6cd849af1  45 33 c0 ba 9c 00 00 00 b9 06 00 00 00 e8 7d 68  E3............}h\n7ff6cd849b01  03 00 33 c0 e9 d0 00 00 00 48 85 db 0f 84 c2 00  ..3......H......'}

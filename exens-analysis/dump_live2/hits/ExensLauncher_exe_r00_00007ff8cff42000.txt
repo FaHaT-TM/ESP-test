@@ -1,0 +1,11 @@
+base 0x7ff8cff42000  size 143360
+container32bitcompatmodeentry.exe
+csrstub.exe
+dxgusewarprenderingentry.exe
+installerdetectionsetuplayer.exe
+java.exe
+javaw.exe
+javaws.exe
+ntvdm.exe
+pcaui.exe
+

@@ -1,0 +1,18 @@
+base 0x7ff8d60d2000  size 217088
+microsoftedgebchost.exe
+microsoftedgecp.exe
+microsoftedgedevtools.exe
+werfault.exe
+werfaultsecure.exe
+DebuggerProtectionLevel
+ProtectedDebugger
+WER/CrashAPI:%u: ERROR Debugger spawn failed: 0x%x
+WER/CrashAPI:%u: ERROR StringCchPrintf failed while printing the debugger path with 0x%x
+WER/CrashAPI:%u: ERROR StringCchPrintf failed while printng the debugger commandline with 0x%x
+WER/CrashAPI:%u: ERROR Stringcchcopy failed while copying the debugger path 0x%x
+WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.AutoEnabled: %u
+WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.Available: %u
+WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.Debugger: %S
+WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.Protected: %u
+WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.ProtectionLevel: %08X
+WerpGetDebugger

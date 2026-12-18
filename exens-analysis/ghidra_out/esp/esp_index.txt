@@ -1,0 +1,3505 @@
+# functions with informative strings: 593 of 3306
+
+## 0009f650  FUN_18009f650  size=11775 strings=0
+   00243a40  Three axes instead of fifteen single sliders. They do not say how strongly the aid intervenes, but how good the player is that it portrays.
+   00243710  How many windows have been written since startup and how many points they hold. The files live in berichte\analyse as mausbahn_<date>.csv.
+   002471c0  Hard-wired and not bindable - they have to work even when nothing else does. Aim assist and triggerbot carry their key in the card header.
+   00247bb0  Only needed when a game update takes the bone field names away and the skeletons lie down or stand sideways.\nApplies to this session only.
+   00246420  The stance the game gives the NPC towards you: friendly, hostile, or neither.\nIn the safe zone they all carry "Neutral" or "Unspecified".
+   00243090  A second window with the same log, in its own process.\nWhat only it can do: stay up after a crash. Everything else is on the "Log" page.
+   0023dae0  An: oben ist die Blickrichtung, das Radar dreht sich mit.\nAus: oben ist Norden, und ein Strich aus der Mitte zeigt, wohin du schaust.
+   0023ea30  An: der Abzug friert das Spiel zuerst ein und taut auf, sobald er fertig ist. Wesen, Kamera und Speicher passen dann zum Screenshot.
+   002412e0  Full dump of the game's memory to D:\stalcraft_dumps.\nAbout half a minute; a low tone means running, three rising tones mean done.
+   002445a0  How much the share per frame grows for each meter a target is closer, at most up to 1. At 20 m and 0.010 that is 0.15 more at 5 m.
+   00247650  The game's screenshots folder is located at runtime so the path is not baked into the code. A folder per day is created below it.
+   002476e0  Every card and row returns to where it sits by default. The switch values stay.\nCards you emptied only come back after a restart.
+   00246d00  Which body parts count at all is set on the combat page under "Zones".\nVisibility check and aim assist share the same selection.
+   00244310  Raises the aim point on its own, from your own hits. After 30 hits that dealt damage the height settles and is adjusted slowly.
+
+## 000345a0  FUN_1800345a0  size=13197 strings=0
+   001f37d0  Opcode %02X unbekannt (pc %u)
+   001f34f0  lokale Variable %u ungesetzt
+   001f3780  IJFDLBCSBudget erschoepft
+   001f3800  resolved_references #%lld
+   001f3858  instanceof unaufgeloest
+   001f37b8  Mischer abgeschnitten
+   001f3880  Opcode %s (pc %u)
+   001f37a0  pc %u ausserhalb
+   001f3840  Division durch 0
+   001f37f0  Operand fehlt
+   001f3870  Arrayzugriff
+   001f26c8  arraylength
+   001f34d0  Stapel voll
+   001f34e0  Stapel leer
+
+## 00030aa0  FUN_180030aa0  size=547 strings=0
+   001ee758  WrAlertByThreadId (SRW-Sperre/kritischer Abschnitt)
+   001ee5f8  WrLpcReply (wartet auf Debugger/LPC)
+   001ee5a8  WrUserRequest (Ereignis/Mutex/Wait)
+   001ee530  WrPageIn (Seite von der Platte)
+   001ee4a8  PageIn (Seite von der Platte)
+   001ee568  WrDelayExecution (Sleep)
+   001ee588  WrSuspended (angehalten)
+   001ee4e8  Suspended (angehalten)
+   001ee790  WrDeferredPreempt
+   001ee550  WrPoolAllocation
+   001ee680  WrCpuRateControl
+   001ee710  WrYieldExecution
+   001ee620  WrVirtualMemory
+   001ee670  WrProcessInSwap
+
+## 0007e690  FUN_18007e690  size=1866 strings=0
+   0022bc20  Tiefensicht: %s - bleibt bei der Blockwelt (Versuch %d von %d%s).
+   00238598  glGetFramebufferAttachmentParameteriv
+   0022bbd8  Tiefensicht: GL-Funktionen gebunden.
+   0022da68  Speicher fuer die Tiefenkarten fehlt
+   00238630  glGetRenderbufferParameteriv
+   00238770  wglCreateContextAttribsARB
+   00238500  glFramebufferRenderbuffer
+   00238480  glCheckFramebufferStatus
+   002386e0  glGetTexLevelParameteriv
+   002386b8  glFramebufferTexture2D
+   002384b8  glDeleteRenderbuffers
+   002384e8  glRenderbufferStorage
+   0022da40  , naechster in %lu s
+   0022dab8  GL-Funktionen FEHLEN
+
+## 0009a4c0  FUN_18009a4c0  size=7839 strings=0
+   0023c170  Steht nur die Schulter oder ein Zipfel frei, zielt die Hilfe dorthin statt auf die Mitte.
+   0023ba00  Spieler der eigenen Fraktion und NPCs, die als freundlich gelten.
+   0023b9d0  Zielhilfe und Trigger
+   0023c1d0  Freien Teil nehmen
+   0023b4a8  Ein Ziel je Druck
+   0023b558  trigger_verhalten
+   0023bf90  Dynamic smooth ab
+   001e4f28  rueckstossAllein
+   0023b768  ziel_rueckstoss
+   0023bb30  ZONEN ZIELHILFE
+   0023c050  Smooth je Meter
+   0023b1b8  ziel_verhalten
+   0023b9b0  RCS Standalone
+   0023bda0  Dynamic FOV ab
+
+## 000a6d80  FUN_1800a6d80  size=3874 strings=0
+   002482d8  %s: hoch = break (%d), x = catch (%d), z = byte (%d)%s
+   00248310  %s: Faktor %.2f, Abweichung %+.0f %%, %d Proben
+   00242378  Noch kein Stand vom Wesenfaden.
+   002423b8  Skelett aus den Feldnamen
+   0022aa58  getauscht und gespiegelt
+   00247b98  Noch nicht eingemessen.
+   002478f8  , Gier aus static/new
+   00241e48  SKELETT-NOTNAGEL
+   002423f0  Skelett gemessen
+   0023eae0  Konsolenfenster
+   00242218  Spiel anhalten
+   00242340  Vorausrechnung
+   002483a8  ##diag_rechts
+   00248408  ##namensliste
+
+## 000190c0  FUN_1800190c0  size=4003 strings=0
+   001e9b90  Abzug: Bereichstabelle voll (%d) - %d weitere lesbare Bereiche am oberen Ende fehlen im Abzug.
+   001e9de0  Schreiben nach %s abgebrochen - WriteFile schrieb weniger als angefordert, ohne Fehlercode.
+   001e9c40  Abzug: ohne Dateipuffer nicht zu oeffnen (Fehler %lu) - gepuffert weiter.
+   001e9f30  Abzug: %.2f GB unlesbar uebersprungen; Datei %s geschrieben, Speicher %s.
+   001e9cf0  Abzug: das Standbild ist weg - ab hier ueber die Zwischenkopie.
+   001e9ab8  Abzug: %s nicht anlegbar (Fehler %lu) - Abzug geht nach %s.
+   001e9d30  laeuft: %.2f von %.2f GB (%.0f %%), %.0f MB/s, noch ~%.0f s
+   001e9ec8  ueber den Zwischenpuffer (kein oder abgelaufenes Standbild)
+   001e9bf0  laeuft: %d Bereiche, %.2f GB werden geschrieben ...
+   001e9d70  Abzug: %.1f %%, %.2f GB, %.0f MB/s, noch ~%.0f s.
+   001e9e70  Abzug fertig: %.2f GB in %.0f s (%.0f MB/s) -> %s
+   001e9da8  Schreiben nach %s abgebrochen (Fehler %lu: %s).
+   001e9e40  speicher.idx in %s unvollstaendig geschrieben.
+   001e9b20  Ordner %s nicht anlegbar (Fehler %lu).
+
+## 000bc6e0  FUN_1800bc6e0  size=3712 strings=0
+   00249520  Restores the eight built-in themes with their factory colors.\nThemes you created and colors you changed are lost.
+   00249430  A theme is not tied to a profile.\nSwitching profiles keeps the colors; a theme applies to all profiles.
+   00249110  Reset all themes to factory?
+   00248f00  Kennung schon vergeben
+   00248ed0  geschlossene Liste
+   00248e78  drop here, bottom
+   00248ee8  ID already in use
+   00248f28  unbekannte Karte
+   00248e20  nichts gefunden
+   00248e58  drop here, top
+   00248e90  hierher, unten
+   00249080  Durchscheinend
+   00249090  Center opacity
+   002490c0  Deckung Rahmen
+
+## 00091cc0  FUN_180091cc0  size=4838 strings=0
+   00239330  Auch den zweiten Waffenplatz, meist die Pistole. Aus: nur den ersten - gleich, welche gerade in der Hand ist.
+   002392d0  Die Panzerung als zweiter, schmalerer Balken unter dem Leben.
+   00238f58  Aus: immer die erste Farbe, egal ob das Wesen frei liegt.
+   00238d88  Farbe sichtbar / verdeckt
+   00238f20  Entfernung zeigen
+   00239460  waffeEigeneFarbe
+   00238e58  Haltung zeigen
+   002392b0  Leben als Zahl
+   00238f48  Auf dem Radar
+   00238c48  Eigene Farbe
+   00239220  Lebensbalken
+   00239310  Panzerplatte
+   002395d0  Waffe zeigen
+   00238d68  Transparenz
+
+## 00097a10  FUN_180097a10  size=6835 strings=0
+   0023a290  Kulissen, Requisiten und Unbekanntes in einer Zeile. Zum Sichten, nicht zum Spielen.
+   0023a1d8  Kisten mit Belohnung und die Nester der Mutanten.
+   0023a218  Leichenbeutel und Mutantenreste.
+   0023a540  Angebrochene ausblenden
+   0023a460  Ohne Angabe ausblenden
+   0023a568  gegen_anomalie_arten
+   0023a830  Nur sichtbare zeigen
+   0023ac50  gegen_behaelterliste
+   0023a380  Geleerte ausblenden
+   0023a6d8  Wirkkreis zeichnen
+   0023a930  Nicht hineinlaufen
+   0023a5a8  Andere Anomalien
+   0023a008  gegenstaende
+   0023a558  angebrochene
+
+## 000ddb90  FUN_1800ddb90  size=8048 strings=0
+   00249dc0        "glas": %s,\n      "deckung": %.1f,\n      "deckungRahmen": %.1f,\n      "farben": {\n
+   00249e60    "theme_gilt": %d,\n  "menuesprache": "%s"\n}\n
+   00249c28          "%s": "%s"
+   00249ca8  \n    {"bereich": "
+   00249c90    "anordnung": [
+   00249d48    "schnell": [
+   00249cf8    "zeilen": [
+   00249d08  ", "folge": [
+   00249d18  ", "karte": "
+   00249d58    "seiten": [
+   00249d88    "themes": [
+   00249e50        }\n    }
+   00249cd0   "rechts": [
+   00249d30    "offen": [
+
+## 000593a0  FUN_1800593a0  size=1684 strings=0
+   00213470  Wesen: erst %d Klassen und keine Wesenliste - das Spiel ist noch nicht in der Welt. Weiter alle %lu s, jeder vierte Versuch mit Meldung.
+   00213500  Wesen: %d Versuche ohne Wesenliste - weiter alle %lu s, die Klassen jeden sechsten Versuch neu. Es wird nicht aufgegeben.
+   002131a0  Speicher: Nachmessung der Verweise gescheitert - Klassenscan mit der gemessenen Lage und der angenommenen Kodierung.
+   00212fd0  Wesen: Rollen nicht neu bestimmt - die Klassen aus wesen_klasse.txt bleiben (NPC %08X, Spieler %08X, Ich %08X).
+   00213040  Wesen: Rollen-Klassen aus wesen_klasse.txt waren ueberholt - jetzt NPC %08X, Spieler %08X, Ich %08X, Tier %08X.
+   00213270  Speicher: Messung gescheitert (%d) - kein Klassenscan mit den Festwerten, Notlauf nach jedem %d. Fehlschlag.
+   002133b0  Wesen: Versuch %d - noch keine Wesenliste. Es wird alle %lu s weitergesucht, ab Versuch %d alle %lu s.
+   002130e0  Speicher: Verweiskodierung beim Start nur angenommen - Messung vor dem Klassenscan wiederholt.
+   00213140  Speicher: Lage beim Start nicht vermessen - Messung vor dem Klassenscan wiederholt.
+   00213220  Speicher: Messung %d-mal gescheitert - Notlauf, Klassenscan mit den Festwerten.
+   00213420  Wesen: Versuch %d - noch keine Wesenliste. Es wird alle %lu s weitergesucht.
+   00212da0  Wesen: Zellen aus wesen_klasse.txt - Breite +0x%X, Gier +0x%X, Nick +0x%X.
+   00213310  Wesen: gemerkte Ankerkette traegt (Versuch %d) - Anker %llX, %d Glieder.
+   00213360  Wesen: die gemerkte Ankerkette traegt nicht mehr - es wird neu gesucht.
+
+## 0002c5e0  FUN_18002c5e0  size=4568 strings=0
+   001ee2f0  Trigger: AKTIV, Kreuz trifft %s auf %.0f m - %s (%d/%d im Burst, %d gesamt, %d Nachschuss, %d ausgelassen, Wartezeit %.0f ms%s)%s
+   001ee030  Trigger: bereit (%s), %d Schuesse bisher (%d bestaetigt, %d gestrichen, %d von Hand), Munition %d
+   001ee170  Trigger: AKTIV, Kreuz trifft %s auf %.0f m - wartet, Kreuz bei %.0f %% des Radius (bis %.0f)
+   001ee210  Trigger: AKTIV, Kreuz trifft %s auf %.0f m - wartet auf die Kugel des letzten Drueckers
+   001ee270  Trigger: AKTIV, Kreuz trifft %s auf %.0f m - der Spieler haelt die Taste selbst
+   001ee1d0  Trigger: AKTIV, Kreuz trifft %s auf %.0f m - Magazin leer
+   001edfb0  Trigger: AKTIV, Nachschuss - noch %d Kugeln (%d bisher)
+   001ee130  Trigger: AKTIV, wartet%s%s (Kreuz: %s)
+   001ee0f8  kein Ziel (Freund, Art aus)
+   001ee0a8  drei Schuesse ohne Abfall
+   001ee158  , Chance %.0f %% (%s)
+   001edf98  keine Waffe gezogen
+   001edfe8  keine Taste belegt
+   001ee0e0  Zone nicht erlaubt
+
+## 00063110  FUN_180063110  size=1419 strings=0
+   00234550  World objects: effect radius of anomaly "%s" (%s) from the definition - explosionRange %.2f m.
+   001ec870  Weltobjekte: Wirkkreis der Anomalie "%s" (%s) aus der Definition - explosionRange %.2f m.
+   002145f0  Skelett: Lesung der Mutantenklasse %08X (%s) verworfen - %s (%d bisher, %d genommen).
+   00210900  Enums: %d nachgetragene Klassen, %d Konstanten im Heap, %d mit Namen aufgenommen%s
+   0022f780  Skeleton: reading of mutant class %08X (%s) discarded - %s (%d so far, %d taken).
+   002164b0  Monitor: %s queried for the first time, answer %d instead of %d, called from %s
+   0021b830  Enums: %d classes added, %d constants in the heap, %d recorded with names%s
+   00228640  Recoil: %s%s, strength %.0f %%%s, threshold %.2f degrees, cap %.1f degrees.
+   001f4d30  Rueckstoss: %s%s, Staerke %.0f %%%s, Schwelle %.2f Grad, Deckel %.1f Grad.
+   00216460  Monitor: %s zum ersten Mal gefragt, Antwort %d statt %d, gerufen aus %s
+   002225b0  Liste: Rollen-Klassen nicht bestimmt (Verwalter %08X, NPC %08X).
+   002225f8  List: role classes not determined (manager %08X, NPC %08X).
+
+## 000b3340  FUN_1800b3340  size=1360 strings=0
+   00230190  Trefferbuch: Lernstand nach %s nicht geschrieben (%s) - er gilt nur bis zum Neustart.
+   001e0d38  Ersetzen gescheitert, Fehler %lu
+   001e0d18  Schreiben gescheitert, errno %d
+   00248938  %strefferbuch_lernstand.txt
+   00230550  nicht zu oeffnen, errno %d
+   00230510  Pfad zu lang, %d Zeichen
+   00248a30  verhaeltnis %d %ld %ld\n
+   001e0d00  keine Nebendatei
+   00248a48  %s %d %ld %ld\n
+   00230488  Streuung
+
+## 0009d350  FUN_18009d350  size=4591 strings=0
+   0023dae0  An: oben ist die Blickrichtung, das Radar dreht sich mit.\nAus: oben ist Norden, und ein Strich aus der Mitte zeigt, wohin du schaust.
+   0023dc90  Getrennt vom Bild: Das Radar kann jemanden zeigen, dessen Kasten aus ist.
+   0023dd60  Andere Fraktion rot
+   00239700  Eigene Fraktion
+   00239718  Andere Fraktion
+   0023dc48  WER AUFS RADAR
+   0023dac0  rechts unten
+   0023dc28  Frei ziehbar
+   0023da60  radar_radar
+   0023daa0  rechts oben
+   0023dab0  links unten
+   001e6758  Reichweite
+   00238d08  reichweite
+   0023da90  links oben
+
+## 000a37c0  FUN_1800a37c0  size=6271 strings=0
+   002396d0  Eigene Figur zeichnen
+   002399d0  Fraktion anzeigen
+   00239700  Eigene Fraktion
+   00239718  Andere Fraktion
+   00239bf0  Zone und Meter
+   00239728  spielerseiten
+   00239af0  sicht_treffer
+   00239b00  AM FADENKREUZ
+   002396e8  wesen_seiten
+   00239b68  Trefferpunkt
+   00239608  wesen_arten
+   00239778  Ohne Angabe
+   00239ae0  Automatisch
+   001e6fb8  fraktionen
+
+## 0003cf80  FUN_18003cf80  size=564 strings=0
+   001f41c0  Mauslauscher: GetRawInputData nicht gehakt (%s) - es bleiben die eigene Anmeldung und die Schleife des Spiels.
+   001f42c0  Mauslauscher: RegisterRawInputDevices nicht gehakt (%s) - wer das Fenster verdraengt, bleibt unsichtbar.
+   001f4250  Mauslauscher: RegisterRawInputDevices in %d Stellen gehakt - fremde Anmeldungen werden gemeldet.
+   001f4130  Mauslauscher: GetRawInputData in %d Stellen gehakt - es wird mitgelesen, was das Spiel abholt.
+   001f4370  Mauslauscher: %s in %d Stellen gehakt - WM_INPUT wird aus der Schleife des Spiels mitgelesen.
+   001f43d0  Mauslauscher: %s nicht gehakt (%s) - die Schleife des Spiels bleibt auf diesem Weg stumm.
+   001f4230  RegisterRawInputDevices
+   001f4190  nirgends importiert
+   001f4348  NtUserPeekMessage
+   001f4330  NtUserGetMessage
+   001f4108  GetRawInputData
+   001f41a8  nicht gefunden
+   001f4118  user32.dll
+   001f4360  win32u.dll
+
+## 00015210  FUN_180015210  size=1514 strings=0
+   001e7be8  Overlay: DirectComposition-Ziel abgelehnt (%08lX).
+   001e7c20  Overlay: DirectComposition-Bild abgelehnt (%08lX).
+   001e7d20  Overlay: Grafik steht (DirectComposition, D3D11).
+   001e7bb8  Overlay: DirectComposition abgelehnt (%08lX).
+   001e7c58  Overlay: Inhalt nicht zu setzen (%08lX).
+   001e7c88  Overlay: Wurzel nicht zu setzen (%08lX).
+   001e7918  IBM Plex Sans SemiBold (von der Platte)
+   001e7988  IBM Plex Mono SemiBold (von der Platte)
+   001e7b90  Overlay: Tauschkette abgelehnt (%08lX).
+   001e78d0  IBM Plex Sans SemiBold (eingebaut)
+   001e7940  IBM Plex Mono SemiBold (eingebaut)
+   001e7d00  Zeichensatz dicktengleich: %s
+   001e7b30  Overlay: kein D3D11-Geraet.
+   001e7b70  Overlay: keine DXGI-Fabrik.
+
+## 0007b070  FUN_18007b070  size=2501 strings=0
+   002247b0   KEINE MAUSZEILE: %d Nachrichten in der Schleife, %d davon WM_INPUT, %d verworfen, %d fremde An-/Abmeldungen%s; %s.
+   00224270  Mausbahn: %s hat %lld MB, eine neue Datei liess sich nicht anlegen - es geht in derselben weiter.
+   002243b0  Mausbahn: %s nicht zu oeffnen (errno %d) - dieses Fenster fehlt in der Datei.
+   00224460  Mausbahn: Fenster %d nicht vollstaendig geschrieben (Schreibfehler in %s).
+   002241a0  Mausbahn: Datei liess sich nicht anlegen - es wird nichts aufgezeichnet.
+   002248a0   - EIGENES FENSTER VERDRAENGT, nur der Haken traegt
+   00224340  Mausbahn: %s hat %lld MB erreicht - weiter in %s.
+   00224740  verkuerzt (Aufzeichnung lief noch nicht so lange)
+   00238228  %d;bild;%.3f;;;;;%.0f;%.0f;%.2f;%.4f;%.4f;
+   00238200  %d;maus;%.3f;%s;%ld;%ld;%lu;;;;;;;;;\n
+   002246f8  UNVOLLSTAENDIG (Ring uebergelaufen)
+   00224230  Mausbahn: zeichnet nach %s auf.
+   002381e0  # Fenster %d: Vorlauf %s\n
+   00238258  %.2f;%.2f;%u;%s\n
+
+## 0001a070  FUN_18001a070  size=1027 strings=0
+   001e98e0  Abzug: Klassenscan noch nicht fertig - klassen_cpp.txt fehlt, pruefen.exe kann sie am Abzug nachholen.
+   001e9880  Abzug: klassen_cpp.txt nicht geschrieben (%s) - pruefen.exe kann sie am Abzug nachholen.
+   001e99b0  verwalter %08X\nnpc %08X\nspieler %08X\nich %08X\ntier %08X\npose %08X\nhalter %08X\nloot %08X\n
+   001e9960  # Rollen-Klassen dieses Spielstarts (Nummer hex = (Adresse - %llX) >> %d)\n
+   001e9810  aus dem laufenden Spiel, von der Bibliothek beim Abzug
+   001e9848  Abzug: %d Klassen nach klassen_cpp.txt geschrieben.
+   001e9a88  Abzug: Beilagen nicht geschrieben:%s.
+   001e9a48  Gier %.1f Nick %.1f Sichtfeld %.1f\n
+   001e9a30  GL Ort %.2f/%.2f/%.2f\n
+   001e97f8  %s\klassen_cpp.txt
+   001e9790  wesen_klasse.txt
+   001e9948  %s\rollen.txt
+   001e9a20  %s\kamera.txt
+   001e97d8  %s\wesen.txt
+
+## 00093400  FUN_180093400  size=3344 strings=0
+   0023f120  Legt jedes abgefangene Bild als BMP ab. Wohin, sagt die Zeile darunter.
+   0023f290  Fehlt der Ordner, wird er beim ersten Bild angelegt.
+   0023f228  Screenshots des Spiels
+   0023f268  Abgriffe ablegen in
+   0023f240  berichte\abgriffe
+   0023f168  Abgriffe ablegen
+   0023f650  Abgriffe erkannt
+   0023f258  Anderer Ordner
+   0023f5b8  Haken gefeuert
+   0023f100  sys_abgriffe
+   0023f488  Haken stehen
+   0023f8d8  Fremde Haken
+   0023f5c8  abg_aufrufe
+   0023f668  abg_erkannt
+
+## 00026990  FUN_180026990  size=4032 strings=0
+   001ed8c0  Weltobjekte: Register nicht erreichbar - Welt %llX, Kette %s; nach %d leeren Durchlaeufen in Folge wird neu gelernt.
+   001eda10  Weltobjekte: Definitionstabelle voll (%d von %d) - %d Definitionen abgewiesen, ihre Objekte fehlen im Stand.
+   001ed810  Weltobjekte: kein Bezugspunkt - ohne ihn gibt es keine Entfernungsschranke, es wird nichts gesammelt.
+   001ed940  Weltobjekte: Register %d Durchlaeufe in Folge nicht erreichbar - es wird neu gelernt
+   001ed878  Weltobjekte: Bezugspunkt wieder da - es wird wieder gesammelt.
+   001ecea0  Unter dem Kreuz: %s (%s, %.1f m) - %s
+   001ece68  Unter dem Kreuz: nichts gefunden.
+   001ed9c0  Anomalienart ist aus
+   001ed7b0  Weapon Container
+   001ed7d0  Cardboard Box
+   001ed9d8  Sorte ist aus
+   001ece90  wird gezeigt
+   001ed790  Wooden Crate
+   001ed998  Art ist aus
+
+## 000955a0  FUN_1800955a0  size=2709 strings=0
+   0023ee70  Deutet die Blickrichtung der Mutanten um, wenn Kopfkreis und Skelett verkehrt herum sitzen.
+   0023ec60  Die Zielhilfe misst danach neu ein, was eine Mausbewegung an Kameradrehung bewirkt.
+   0023eef0  Nach so vielen Sekunden taut das eingefrorene Spiel von selbst wieder auf.
+   0023ecc8  Maus-Einmessung verwerfen
+   0023ecf8  Hauptfaden untersuchen
+   0023ec38  Blick neu suchen
+   0023ee50  gespiegelt + 180
+   0023ebc0  sys_rueckfaelle
+   0023ee18  Leistungsprobe
+   0023ee28  leistungsprobe
+   0023eed0  Mutanten-Blick
+   0023ee40  Getter + 180
+   0023ef48  Einfrierzeit
+   0023ece8  untersuchen
+
+## 000aa6d0  FUN_1800aa6d0  size=798 strings=0
+   0022b630  Spielbild: angeforderter Screenshot ohne Bild (Fenster %dx%d, %u mal seit Start) - kein Screenshot.
+   0022b268  Spielbild: glReadPixels %s, Pixelpuffer %s, Zaun %s.
+   00248498  glGetBufferParameteriv
+   00238708  wglGetCurrentContext
+   00248480  glBindFramebufferEXT
+   00237e18  wglGetProcAddress
+   00238468  glBindFramebuffer
+   002385d0  glClientWaitSync
+   00237df8  glGetIntegerv
+   00238588  glUnmapBuffer
+   00238010  glReadPixels
+   00238538  glGenBuffers
+   00238558  glBindBuffer
+   00238568  glBufferData
+
+## 000ebf20  FUN_1800ebf20  size=1200 strings=0
+   0024ae00  Calling PopStyleColor() too many times!
+   0024b250  Calling PopFocusScope() too many times!
+   0024b1a8  Calling PopItemFlag() too many times!
+   0024b1d0  Calling EndDisabled() too many times!
+   0024b308  Calling PopID() too many times!
+   0024bcb8  Missing EndMultiSelect()
+   0024bd48  Missing PopStyleColor()
+   0024bda8  Missing PopFocusScope()
+   0024bd30  Missing EndDisabled()
+   0024bd60  Missing PopItemFlag()
+   0024bd78  Missing PopStyleVar()
+   0024bcd8  Missing EndMenuBar()
+   0024bca0  Missing EndTabBar()
+   0024bc60  Missing EndTable()
+
+## 0008a6b0  FUN_18008a6b0  size=2878 strings=0
+   0021c9d0  Gegenstaende: Deckel Definitionsklassen erreicht (%d) - %d weitere unter %s uebergangen, ihre Gegenstaende bleiben ohne Namen.
+   0021d060  Gegenstaende: Klassen nicht gefunden (Artefaktdefinition %s, Text %s) - werkzeuge\bodenobjekte_klartext.py an einem Abzug
+   0021d200  Gegenstaende: %d Definitionsklassen unter %s, %d Namen in der Texttabelle%s; Stapel am ersten Bodenobjekt
+   0021cab0  Gegenstaende: Deckel Textinstanzen erreicht (%d) - weitere Texteintraege bleiben ungelesen.
+   0021cb60  Gegenstaende: Deckel Texttabelle erreicht (%d Namen) - weitere Namen fehlen in der Tabelle.
+   0021cc20  Gegenstaende: Anomalie-Metadaten = Klasse %s (%08X), %d Halter der Konstante ANOMALY_SPAWN.
+   0021d150  Gegenstaende: nur %d Definitionsklassen unter %s
+   0021cfd0  , Anomalie-Metadaten nicht gefunden
+   0021d1b8  Gegenstaende: Bytecode nicht bereit
+   00238ba0  Artefaktdefinition
+   001ea568  java/lang/String
+   001f38f0  java/lang/Object
+   001ed0a8  Textklasse
+
+## 000eb1d0  FUN_1800eb1d0  size=1592 strings=0
+   0024b090  [io] Calling Platform_SetImeDataFn(): WantVisible: %d, InputPos (%.2f,%.2f) for Viewport 0x%08X\n
+   0024bf60  Set io.ConfigDebugHighlightIdConflicts=false to disable this warning in non-programmers builds.
+   0024bf00  Empty label e.g. Button("") == same ID as parent widget/node. Use Button("##xx") instead!
+   0024bea0  Code should use PushID()/PopID() in loops, or append "##xx" to same-label identifiers!
+   0024c020  https://github.com/ocornut/imgui/blob/master/docs/FAQ.md#qa-usage
+   0024be60  Programmer error: %d visible items with conflicting ID!
+   0024b068  Forgot to call ImGui::NewFrame()?
+   0024bfe8   to break in item call-stack, or 
+   0024c068  read FAQ "About ID Stack System"
+   0024bfc0  (Hold Ctrl to: use 
+   0024bc60  Missing EndTable()
+   0024bc78  Missing EndChild()
+   0024c010  (Hold Ctrl to: 
+   0024c090  Enable Asserts
+
+## 00043e50  FUN_180043e50  size=2858 strings=0
+   00210780  Waffendefinition: %llX - Name "%s", Kaliber "%s", Feuerrate %.0f (nach %d stillen Anlaeufen).
+   00210530  Waffendefinition: Waffe gewechselt, aber %d Mal kein lesbarer Name an %llX - neu suchen.
+   00210300  Waffendefinition: Hand geaendert - die festgehaltene "%s" wird losgelassen, neu suchen.
+   00210380  Waffendefinition: aus der Ausruestung - %llX, Name "%s", Kaliber "%s", Feuerrate %.0f.
+   00210590  Waffendefinition: Waffe gewechselt - %llX, Name "%s", Kaliber "%s", Feuerrate %.0f.
+   002106c0  Waffendefinition: Suche fand "%s" %s, die Hand ist aber unveraendert - "%s" bleibt.
+   00210620  Waffendefinition: Kette gerissen (Waffe weggesteckt oder Figur neu) - neu suchen.
+   002104d0  Waffendefinition: Kette zeigt auf %llX, die Hand ist unveraendert - "%s" bleibt.
+   00210720  Waffendefinition: Kandidat %llX "%s" %s - wird beim naechsten Anlauf bestaetigt.
+   00210420  Waffendefinition: Kette haelt nach Umzug der Figur (%llX) - keine neue Suche.
+   002103d8  Waffendefinition: Hand geaendert - "%s" verworfen, neu suchen.
+   00210678  Waffendefinition: %s %s (festgehalten, Hand unveraendert).
+   00210498  Waffendefinition: Kaliber nachgelesen - "%s" %s.
+   002105e8  Waffendefinition: Kette gerissen - neu suchen.
+
+## 000995c0  FUN_1800995c0  size=3839 strings=0
+   0023d680  Alles auf die sichere Einstellung?
+   0023da30  Humanized Consistency
+   001e4f40  rueckstossMenschlich
+   0023d928  Humanized Reaction
+   0023d6a8  Alles auf sicher
+   0023d4e0  Shifting Form
+   0023d858  Humanized Aim
+   0023d180  humanization
+   0023d190  Humanization
+   0023d1a0  human_profil
+   0023d5b8  Humanize RCS
+   0023d6c8  human_achsen
+   0023da48  bestaendig
+   0023d4f0  schwanken
+
+## 0002f000  FUN_18002f000  size=2423 strings=0
+   001ee930  Waechter:   ZUSTELLUNG EINER AUSNAHME: Code %08lX (%s) an %s - der Behandler im Prozess hat sie noch nicht gesehen.
+   001ee9e0  Waechter:   %d RIP-Proben: %d in der Ausnahmezustellung, %d in ntdll, %d in JIT-Code (zuletzt %llX), %d anderswo.
+   001eebf0  Waechter: Hauptfaden %lu: Anhaltezaehler vorher %lu, RIP %s%s, RSP %llX, Dr7 %llX Dr6 %llX, EFlags %lX (RF %s).
+   001eee30  Waechter: Hauptfaden war %lu-fach angehalten - fortgesetzt (Zaehler danach %lu).
+   001eeb90  Waechter: Hauptfaden %lu liess sich nicht ablesen (Fehler %lu).
+   001eea58  Waechter: kein Spielfenster, kein Hauptfaden zu untersuchen.
+   001eed98  Waechter:   Aufrufe: keine Rueckverfolgung moeglich.
+   001eeb58  Waechter: Hauptfaden %lu - keine Auskunft vom Kern.
+   001ee9a8  Waechter:   Ausnahmeadresse laut Satz: %s.
+   001ee8c8  KiUserExceptionDispatcher
+   001eebd0   - STEHT AUF UNSEREM DR%d
+   001ee8e8  Einzelschritt/Haltepunkt
+   001eed80  Waechter:   Aufrufe: %s
+   001ee908  Zugriffsverletzung
+
+## 00079010  FUN_180079010  size=4168 strings=0
+   002270b0  Pruefliste: keine Eintragsklasse - kein Halter, dessen Instanzen Modul, Funktion und Sollbytes tragen.
+   00227380  %d Namen (%d volle, %d Modulnamen) in %d Haltern, %d Nachbarn, %d Sollprologe, keine Eintragsklasse%s
+   00227640  Pruefliste: DIE LISTE - Eintragsklasse %s (%08X), %d Instanzen, %d lesbar, %d mit Sollbytes:
+   00226c20  Pruefliste: java/lang/String nicht im Klassenscan - nichts zu suchen.
+   002272c0  Liste: %d Eintraege (%d mit Sollbytes) in Klasse %08X, %d Instanzen%s
+   00227220  kein Name der Form modul.dll im Heap (%d Rohtreffer, %d Strings)
+   002275c0  Pruefliste: ohne Halter (kein Objekt haelt den String):
+   00227558  Pruefliste: Sollprologe unter %p, %d Stueck:
+   002274f8  Pruefliste: Nachbarn unter %p, %d Strings:
+   002271c8  java/lang/String nicht im Klassenscan
+   002274a8  Pruefliste: Halter %s @%p, %d Namen:
+   00227460   - TABELLE VOLL, der Rest fehlt
+   001ea568  java/lang/String
+   00227358   (Tabelle voll)
+
+## 00053cb0  FUN_180053cb0  size=11761 strings=0
+   00212a30  Wesen: Liste gehoert zu einem anderen Gebiet (%d Wesen mit Ort, keins in Reichweite) - neu suchen.
+   00212750  Wesen: eigene Figur ist eine neue Instanz (%llX statt %llX) - Waffe wird neu gesucht.
+   002129b0  Wesen: eigene Figur %llX traegt nicht mehr ihre Klasse - verworfen, wird neu gesucht.
+   00212ab0  Gier: Getter %llX trifft nur noch %d von %d Menschen - verworfen, wird neu gelernt.
+   00212860  Haltung: die NPCs lesen sich nicht mehr - der bekannte Weg wird nachgeprueft.
+   00212810  Fraktion: die eigene Figur liest sich nicht mehr - der Weg wird neu gelernt.
+   00212960  Skelett: Lesung abgebrochen - %s, Pose sagt %d Knochen an, gelesen %d.
+   00212690  Wesen: Loot-Basis %08X (%s) - Oberklasse der Leichenbeutel %08X (%s).
+   002127b0  Leben: liest sich an keinem Wesen mehr - der Weg wird neu gelernt.
+   002126d8  Wesen: Loot-Basis %08X (%s) aus klassen_rollen.txt.
+   00212710  Wesen: Anker aus der Wurzel neu gelesen - %llX.
+   00212a98  Gier: kein Getter (%s)
+   002127f8  corpse_bag
+   0017adb0  unbekannt
+
+## 00140180  FUN_180140180  size=516 strings=0
+   00254d78  XInputGetCapabilities
+   00254d10  imgui_impl_win32
+   00254d48  xinput9_1_0.dll
+   00254d90  XInputGetState
+   00254d28  xinput1_4.dll
+   00254d38  xinput1_3.dll
+   00254d58  xinput1_2.dll
+   00254d68  xinput1_1.dll
+
+## 00042000  FUN_180042000  size=2584 strings=0
+   0020fbc0  Waffe: %d Verweise auf die Konstanten (je %d/%d/%d), %d ohne Objektkopf%s, %d in der eigenen Tabelle, %d Arrays/JDK, %d Halterklassen.
+   0020fd40  Waffe: %d Klassen mit genau einem Verweis - nichts gezogen. Ueber die Feldtabelle: Klasse %s bei %llX.
+   0020fc80  Waffe: %d Klassen mit genau einem Verweis - nichts gezogen, zweiter Anker pausiert noch %ld s.
+   0020fed0  Waffe: gefunden - Klasse %s bei %llX, Feuermodus +0x%X, %d Kandidaten fuer die Munition%s, %s.
+   0020fce0  Waffe: zweiter Anker gemessen - Feldtabelle ueber %d Klassen %.1f ms, Instanzsuche %.1f ms.
+   0020fb30  Waffe: keine Konstante heisst SINGLE, BURST oder RAPID (%s).
+   0020fe40  Munitionsart "%s" (Feld +0x%X, Schluessel +0x%X, Text +0x%X)
+   0020ff30  Waffe: %s bei %llX, Munition noch offen (%d Kandidaten).
+   0020fb70  Waffe: %d Feuermodus-Konstanten, Klasse %s.
+   0020fc48  Waffe: Klasse %s haelt %d Modus-Verweis(e).
+   0020fea0   (Feldtabelle leer - aus den Zellen)
+   0020fe80  Munitionsart nicht gefunden
+   0028d750  Waffe: noch nicht gesucht.
+   001ec968  Ljava/lang/String;
+
+## 0007f880  FUN_18007f880  size=2670 strings=0
+   0022d550  Tiefensicht: %ld Karten ausgelassen seit der letzten Kostenmessung - keine frei (alle aktiv oder von Lesern festgehalten).
+   0022d760  Tiefensicht: Bild %u - %d Tiefenloeschungen im Welt-FBO:%s; kopiert bei %s%d.
+   0022e5b8  , aus dem Standardpuffer beim Loeschen
+   0022e568  , Umweg ueber 1:1 (Mehrfachabtastung)
+   0022e2d8  , FEHLERDECKEL %d mal
+   0022e2a8  Tiefenkarte gewollt
+   0022c220  Tiefensicht: %s.
+   0022e288  neuer Versuch
+   0022e328  steht (lernt)
+   0022e630  Bildwechsel 
+   0022e618  Loeschung 
+   0022e650  gar nicht 
+   0022da00  24/8 roh
+   0022da20  uint roh
+
+## 00002400  FUN_180002400  size=1010 strings=0
+   001d7900  Bericht: Laufprotokoll %s nicht anlegbar (Fehler %lu) - es gilt nur die Uebersicht.
+   001d7738  C:\Users\Shadow\VisualStudioProjects\stalzone\StalcraftESP_v9\
+   001d7800  KEIN Ordner anzulegen - Bericht bleibt im Arbeitsordner
+   001d78a0  Protokoll NICHT geleert - alte Zeilen stehen darueber
+   001d78d8  Eingeschleust. Ordner: %s (%s, %s)
+   001d7860  %s%04d-%02d-%02d_%02d%02d%02d
+   001d7790  ueber das eigene Modul
+   001d77e8  Notnagel LOCALAPPDATA
+   001d77a8  Bauort der Quelle
+   001d7838  %sesp_bericht.txt
+   001d77d0  %s\StalcraftESP\
+   001d7888  Protokoll frisch
+   001d77c0  LOCALAPPDATA
+   001d7850  %slaeufe\
+
+## 000aa290  FUN_1800aa290  size=978 strings=0
+   00245d50  Eine HashMap der Welt, je Zone ein paar tausend Requisiten.
+   00245dc8  Kopie der Tiefenkarte je Bild, Vergleich Punkt gegen Wand.
+   00245c60  Ort, Name, Fraktion und Skelett je Wesen aus dem Heap.
+   00241dc8  WOHER DIE DATEN KOMMEN
+   00244f10  Bildrate des Overlays
+   00241df8  WAS GERADE STEHT
+   002149a8  Tiefenpuffer
+   00245aa8  Entity-Liste
+   00245ae8  Weltregister
+   00248238  ##wiw_rechts
+   00248218  ##wiw_links
+   00248228  wiw_quellen
+   00245b08  Weltkette
+   00248248  wiw_stand
+
+## 0009c420  FUN_18009c420  size=3663 strings=0
+   0023ddb0  der Block mit den Zahlen
+   0023dd90  overlay_anzeige
+   0023dda0  ANZEIGE IM BILD
+   0023ddd0  Anzeige im Bild
+   0023dec8  overlay_ampel
+   0023dac0  rechts unten
+   0023dc28  Frei ziehbar
+   0023daa0  rechts oben
+   0023dab0  links unten
+   0023ded8  STATUSAMPEL
+   0023df48  Statusampel
+   0023da90  links oben
+   0023e008  nurAerger
+   0023dde0  bildrate
+
+## 000230c0  FUN_1800230c0  size=3033 strings=0
+   001ed4c0  Weltobjekte: die unverschleierten Klassen fehlen (Transform %s, Vector3f %s, HashMap %s, Node %s) - laeuft der Klassenscan noch?
+   001ed720  Weltobjekte: Register da, Typfeld der Definitionsklasse %08X nicht gelernt - der Grund steht in der Zeile davor
+   001ed650  Weltobjekte: Klassen da, aber keine Welt mit Register - Verwalter %llX, Ankerkette %d Glieder, Weltklasse %s
+   001ec540  Weltobjekte: Weltklasse %s an ihrer Rolle gelernt - Glied %d der Ankerkette (%llX) traegt das Register.
+   001ed6c0  Weltobjekte: Register gelernt (%d Glieder), aber die Map dahinter ist leer - Welt %llX
+   001ec368  com/bulletphysics/collision/shapes/BoxShape
+   001ec398  com/bulletphysics/linearmath/Transform
+   001ed560  implicitShapeDimensions
+   001ec3c0  javax/vecmath/Vector3f
+   001ec3f0  java/util/HashMap$Node
+   001ed630  noch nicht gelernt
+   001ec3d8  java/util/HashMap
+
+## 0009eb30  FUN_18009eb30  size=1998 strings=0
+   0023ef90  Wie tief das Overlay sich vor Bildschirmaufnahmen versteckt. Das Overlay selbst ist immer ausgeschlossen.
+   0023f0c0  Bei Aufnahme verstecken
+   0023f098  Aufnahmeerkennung
+   0023f060  Monitorauskunft
+   0023ef78  AUFNAHMESCHUTZ
+   0023f050  ein Bildschirm
+   0023ef68  sys_schutz
+   0023f000  nur melden
+   0023f0d8  verstecken
+   0023f010  Game only
+   0023f0b0  erkennung
+   0023f028  abweisen
+   0023f038  Eingriff
+
+## 0000be90  FUN_18000be90  size=2030 strings=0
+   001e6d70  Das Teilwort wird im Namen gesucht, Gross- und Kleinschreibung egal. Die erste passende Zeile gewinnt.
+   001e71e8  Wird sofort nach berichte/wesen_fraktionen.txt geschrieben.
+   001e6e00  Textfelder nach einem Fraktionsfeld durchsuchen
+   001e7108  Im Spiel gesehen, noch ohne Zuordnung
+   001e6dd8  Textfelder werden untersucht ...
+   001e7038  Ganze Arten auf einmal:
+   001e7008  Teilwort, z. B. Bandit
+   001e6c90  alle Spieler
+   001e7028  Hinzufuegen
+   001e6fb8  fraktionen
+   001e6c80  *Spieler
+   001e6fc8  Teilwort
+
+## 0007ede0  FUN_18007ede0  size=581 strings=0
+   0022d038  Tiefensicht: Haken auf glClear steht (DR1) - %s.
+   0022e220  Kopie am Bildwechsel, Rueckweg im Lesefaden
+   0022e1b0  Kopie vor der versteckten Loeschung
+   0022df28  Tiefenkopie aufgegeben, Ruhezeit
+   0022d0a0  Tiefensicht: DR1 geloest - %s.
+   0022ded8  keine Tiefenkarte gewollt
+   0022e160  Kopie an einer Loeschung
+   0022e1f8  ohne Lesefaden
+   0022e190  Loeschzensus
+
+## 00072f00  FUN_180072f00  size=3219 strings=0
+   002193a0  Blockwelt: Klasse %s (%08X), %d Chunks, cx +0x%X cz +0x%X, Abschnitte +0x%X, Bloecke +0x%X, Basis +0x%X, Ordnung %s, Grenzfehler %lld.
+   002191f0  Blockwelt: Anker %.0f/%.0f liegt in Chunk (%d,%d) - x ist das Feld +0x%X.
+   00219290  Blockwelt: Anker %.0f/%.0f trennt die Zuordnung nicht (%d zu %d Treffer).
+   002190f8  Blockwelt: Kandidat %s - Abschnittsaufbau nicht erkannt.
+   00219178  Blockwelt: Kandidat %s - nur %d Chunks mit Blockdaten.
+   00219330  Blockwelt: Felder %s, Index %s -> Grenzfehler %lld
+   00218f78  Blockwelt: keine Klasse sieht wie ein Chunk aus.
+   00219098  Blockwelt: Kandidat %s - kein Koordinatenpaar.
+   002194b8  Blockwelt: kein Kandidat hat sich bestaetigt.
+   00219030  Blockwelt: Kandidat %s hat nur %d Instanzen.
+   00218fe0  Blockwelt: %d Kandidat(en) nach Form.
+   00219660  wie gelesen
+   00219648  getauscht
+
+## 0003b1e0  FUN_18003b1e0  size=4128 strings=0
+   001f3e10  Ortsbytecode: Klasse %08X, X Getter %llX +%llX (%d/%d), Y Getter %llX +%llX (%d/%d), Z Getter %llX +%llX (%d/%d), %u ms
+   001f3c70  Ortsbytecode: Getter %llX +%llX: X %d Y %d Z %d plausibel von %d, Ich %c%c%c%s, Hoehenmitte %.1f m neben der Kamera%s
+   001f3c00  Ortsbytecode: Getter %llX: %d von %d ausgefuehrt, zuletzt: %s
+   001f3db0  X %d Y %d Z %d von %d; %d Getter, %d Laeufe%s%s
+   001f3bd8  keine ()D-Getter in der Kette von %08X
+   001f3de0  Ortsbytecode: kein Profil (%s, %u ms)
+   001f3ba0  Klasse der Lernfigur unlesbar
+   001f3c50   - als Hoehe VERWORFEN
+   001f3a70  keine Speicherkarte
+   001f3bc0  Methodenzensus leer
+   001f3c40   (Figur %.1f)
+   001f3b90  keine Wesen
+   001f3da0  ; zuletzt: 
+
+## 0003df00  FUN_18003df00  size=1125 strings=0
+   001f4a40  Schussspur: Zustandsfeld nicht gefunden (seed +0x%X, value +0x%X) - naechster Anlauf beim ersten Schuss nach %lu s.
+   001f49a0  Schussspur: java.util.Random noch nicht in der Klassentabelle - naechster Anlauf beim ersten Schuss nach %lu s.
+   001f4ae0  Schussspur: %d Generatoren (von %d gefundenen%s), seed +0x%X, value +0x%X -> %s
+   0028d4b0  Schussspur: noch kein Schuss beobachtet.
+   001f4a18  java/util/concurrent/atomic/AtomicLong
+   001f4988  java/util/Random
+   001f4ac8  , ABGESCHNITTEN
+   001f4ab8  keine Datei
+
+## 00017140  FUN_180017140  size=3988 strings=0
+   001e9200  Klassenrollen: kein Einzelstueck in der Liste ist mit den Spielern verwandt - Ich bleibt offen.
+   001e90b0  Klassenrollen: keine gemerkten Namen (erster Start oder Spiel-Update) - Erkennung an der Form.
+   001e8f50  Klassenrollen: Bestimmen laeuft schon in einem anderen Faden - die stehenden Rollen gelten.
+   001e91a0  Klassenrollen: ich = %s (%08X), Spieler = %s (%08X) - Verwandte ueber %d Stufen.
+   001e9330  Klassenrollen: klassen_rollen.txt nicht geschrieben - die alte Datei bleibt.
+   001e9380  Klassenrollen: vorlaeufig - ohne Wesen in der Liste wird nichts gemerkt.
+   001e8fb0  Klassenrollen: Namen tragen - Verwalter %s, NPC %s, Spieler %s, Ich %s.
+   001e92e0  Klassenrollen: Namen dieses Builds nach klassen_rollen.txt geschrieben.
+   001e9150  Klassenrollen:   %08X %s - %d in der Liste, %d im Heap, %u Byte.
+   001e9110  Klassenrollen: Wesenliste mit %d Eintraegen, %d Klassen.
+   001e9260  Klassenrollen: npc = %s (%08X) - %d in der Liste.
+   001e92b0  Klassenrollen: Tier = %s (Basis %s).
+   001e9298  keine in der Liste
+
+## 00004f50  FUN_180004f50  size=1072 strings=0
+   001e5ec8  Nicht gespeichert: %d Felder passen nicht in %d Byte
+   001e5e98  Nicht gespeichert: Feld %s nicht zu formatieren
+   001e0d38  Ersetzen gescheitert, Fehler %lu
+   001e0d18  Schreiben gescheitert, errno %d
+   001e5f10  Nicht schreibbar (errno %d): %s
+   001e5f30  Nicht gespeichert (%s): %s
+   001e5f50  Gespeichert: %d Felder, %s
+   001e5e68    "%s": %.3f%s
+   001e5e80    "%s": "%s"%s
+   001e0d90  %ssettings.json
+   001e5e48    "%s": %s%s
+   001e5e58    "%s": %d%s
+   001e0d60  _werkswerte
+
+## 000ea720  FUN_1800ea720  size=683 strings=0
+   0024ba88  [io] %s: MousePos (-FLT_MAX, -FLT_MAX)\n
+   0024bb10  [io] %s: MouseWheel (%.3f, %.3f) (%s)\n
+   0024bab0  [io] %s: MousePos (%.1f, %.1f) (%s)\n
+   0024bae8  [io] %s: MouseButton %d %s (%s)\n
+   0024bb50  [io] %s: Text: '%s' (U+%08X)\n
+   0024bb70  [io] %s: AppFocused %d\n
+   0024bb38  [io] %s: Key "%s" %s\n
+   0024ba78  TouchScreen
+
+## 00096e10  FUN_180096e10  size=2400 strings=0
+   0023c900  Angeschlagene bevorzugen
+   0023cb18  Suchkreis zeigen
+   0023cae8  wechselSchwelle
+   0023c9f8  Ziele bewerten
+   0023caf8  Ziel markieren
+   0023c920  schwachZuerst
+   0023c6b8  ziel_auswahl
+   0023c788  Loslassen ab
+   0023cb30  kreisZeigen
+   0023cb08  markieren
+   0023c6c8  ZIELWAHL
+   0023c798  loesenAb
+   0023ca08  bewerten
+
+## 00059a40  FUN_180059a40  size=2275 strings=0
+   00213700  Wesen: Liste eingebrochen - %d Eintraege statt %d, Kette steht. Heap nach einer Liste mit der eigenen Figur an der Kamera absuchen.
+   002138a0  Wesen: Kontrolle - %s mit der eigenen Figur an der Kamera: Verwalter %llX mit %d Wesen in der Naehe statt %d. Gewechselt.
+   002136a0  Wesen: Rollen nach der Zaehlung im neuen Gebiet - NPC %08X, Spieler %08X, Ich %08X, Tier %08X.
+   00213800  Wesen: vollere Liste gefunden - Verwalter %llX mit %d Wesen in der Naehe statt %d.
+   002137b0  Wesen: Liste gewechselt - Verwalter %llX mit %d Wesen in der Naehe statt %d%s.
+   00213618  Wesen: Kette traegt nicht mehr - Liste neu suchen.
+   00213870  die eigene Liste traegt keine Figur, die andere
+   00213788  , mit der eigenen Figur an der Kamera
+   00213650  Wesen: Liste neu suchen (Anlauf %d).
+   00213678  keine Wesenliste (Anlauf %d)
+   00213858  deutlich vollere Liste
+
+## 0002e6a0  FUN_18002e6a0  size=1438 strings=0
+   001ef020  Waechter: %d Faeden%s: %d mit Dr7 gesetzt, %d in der Ausnahmezustellung, %d angehalten [%s], %d im eigenen Modul [%s]%s.
+   001eef60  , getarnte Probe: Dr7 %llX - SAGT NICHTS (DR3 hat nicht ausgeloest, der lesende Faden traegt ihn gerade nicht)
+   001eee90  Waechter: keine Fadenliste vom Kern - kein Ueberblick ueber alle Faeden.
+   001eef30  , getarnte Probe: keine (kein Faden mit Dr7)
+   001eef10   (von %d im Prozess, Deckel %d)
+   001eeff8  , getarnte Probe: Dr7 %llX%s
+   001ee8c8  KiUserExceptionDispatcher
+   001eefd0   - TARNUNG AUSGEFALLEN
+   001eeef0  StalcraftESP9
+   001eefe8   (0 erwartet)
+   001eeee0  %s%lu(%lu)
+   001eef00  %s%lu:%s
+
+## 0006ca10  FUN_18006ca10  size=3132 strings=0
+   00229af0  Skelett %08X: Rueckwaertsweg - Halter %08X (%s), Entity bei +0x%X, Pose%s%s, %d Knochen, an %d Wesen bestaetigt%s.
+   002298b0  Skelett %08X: Rueckwaertsweg fuehrt bei %d Wesen zur geteilten Vorlagenpose %llX - suche dahinter.
+   00229990  Skelett %08X: kein Rueckwaertsweg ueber %s (%d Halter, %d Bewerber, %d Wesen gesucht; %s).
+   00229a50  Skelett %08X: Hochachse %d (Kopf ueber Wurzel %.2f/%.2f/%.2f an %d Wesen%s).
+   0022a090  %s%s%d Wesen/%d Posen bei +0x%X%s%s
+   0022a048  keiner zeigt auf zwei der Wesen
+   0022a008  %s%d Wesen/%d Posen bei +0x%X
+   0022a100   (als Arrayelement)
+   0022a0e0  ; Bewerber: 
+   00237520   (Array)
+
+## 00030300  FUN_180030300  size=855 strings=0
+   001ef500  Waechter: Bilder laufen wieder - %.1f s Stillstand, erstes Bild %ld ms nach dem Befund, OHNE Notbremse.
+   001ef4a0  Waechter: Bilder laufen wieder - %.1f s Stillstand, erstes Bild %ld ms nach der Notbremse.
+   001ef5a0  %d Stillstand/-staende, der letzte %.1f s lang%s - Befund im Bericht
+   001ef730  Waechter: %.1f s nach dem Befund immer noch kein Bild - Notbremse.
+   001ef658  Stillstand Nr. %d laeuft seit %.1f s - Befund im Bericht
+   001ef600  von Hand untersucht - Befund im Bericht
+   001ef638  STILLSTAND (Fenster vorn)
+   001ef5e8  Untersuchung von Hand
+   001ef580   (ohne Notbremse)
+   001ef568   (mit Notbremse)
+   001ef628  STILLSTAND
+
+## 0002d8d0  FUN_18002d8d0  size=131 strings=0
+   001edf10  nichts unter dem Kreuz
+   001edee0  Taste nicht gedrueckt
+   001edf50  kein erlaubtes Ziel
+   001edf80  trifft, wartet noch
+   001edf98  keine Waffe gezogen
+   001edef8  keine Tiefenkarte
+   001edf68  Spiel nicht vorne
+   001edf28  HINDERNIS davor
+   001edf40  Zone abgewaehlt
+   001eded0  Trigger aus
+   001edec0  geschossen
+   0017adb0  unbekannt
+
+## 000ae1e0  FUN_1800ae1e0  size=2048 strings=0
+   0021f550  Klassenscan: %d Tabellen ohne Passung (beste Restwertung genommen) - z. B. Klasse %s (%u Byte): Wertung %d, Kandidat %lld Byte vom Pool.
+   0021f470  Klassenscan fertig: %d Klassen, davon %d mit Namen und %d mit Feldtabelle; %d Felder, %.1f MB Text, %llu s.
+   0021f300  Klassenscan: keine jvm.dll geladen (Abzugsbetrieb) - vtables werden nur auf Lage geprueft.
+   0021f080  Klassenscan: %d Pools zugeordnet (vtable %llu ms, Scan %llu ms, %llu MB durchsucht).
+   0021ee30  Klassenscan: %d weitere ueber die vtables (tiefe Hierarchien).
+   0021f000  Klassenscan: Pool-vtable %p (bekannte Stelle in jvm.dll).
+   0021edc0  Klassenscan: %d Klassen mit Selbstverweis, %d vtables.
+   0021f400  Klassenscan: %d von %d gelesen (%.0f %%, %llu s).
+   0021f2a8  Klassenscan: jvm.dll bei %p, %.1f MB.
+   0021f3b8  Klassenscan: keine Klassen gefunden.
+   0021f268  Klassenscan: kein Speicher.
+
+## 0004d9a0  FUN_18004d9a0  size=6258 strings=0
+   002117e0  Zielwahl: %ld geprueft, %ld erlaubt; abgelehnt: %ld Art, %ld verdeckt, %ld ohne Modell, %ld eingefroren, %ld Freund, %ld neutral%s%s.
+   00211730  Abstand %.0f px (%.2f/%.2f Grad), Kopfkreis %.0f px, %s, Vorsteuerung %.2f/%.2f %s, Zug %.2f/%.2f %s, Schritt %.1f ms, %s%s
+   00211600  Zielhilfe: Ueberschwingen eingerastet (%.0f -> %.0f px) - Faktor bleibt, er steht auf %d gesammelten Proben.
+   00211670  Zielhilfe: Ueberschwingen eingerastet (%.0f -> %.0f px) - Einmessung verworfen, wieder Mausfaktor.
+   002117b0  Zielhilfe: %s | %s
+   002117c8  ; letzter Mutant: 
+   002116d8  , GEWECHSELT
+   002116e8  eingemessen
+   00211710  EINGERASTET
+   002116f8  Mausfaktor
+
+## 0001aaa0  FUN_18001aaa0  size=1143 strings=0
+   001e9650  # kennung verweis entity art name fraktion x y z entfernung sichtbar belebt skelett knochen leben/hoechst eintrag5 eintrag6 platte\n
+   001e9720  %04X %08X %09llX %s %s %s %.2f %.2f %.2f %.1f %s %s %s %d %.1f/%.1f %.1f %.1f %.3f\n
+   001e9620  # Kamera %.2f %.2f %.2f, Gier %.1f Nick %.1f\n
+   001e96f0  eingefroren
+   001e96e0  animiert
+   001e9708  verdeckt
+
+## 00009a60  FUN_180009a60  size=1467 strings=0
+   001e69e0  Zeichnung %s: %ld im Stand, %ld gezeichnet (%ld Kasten statt Skelett); ausgelassen: %s.%s
+   001e6798  Ecke hinter der Kamera
+   001e6768  ausserhalb des Bildes
+   001e6780  Seite oder Haltung
+   001e69c0   -- %ld UNGEZAEHLT
+   001e6740  hinter der Kamera
+   001e67b0  %.0f m (%s)
+   001e67c8  keine Figur
+   001e6758  Reichweite
+   001e6730  versteckt
+   001e69b0  %s%s %ld
+
+## 00061e10  FUN_180061e10  size=1542 strings=0
+   00214e60  Wesen: noch nicht zugeordnet - Klasse %08X, Name "%s", %d Wesen. Steht in %s.
+   00214db8  Klasse %08X  Name "%s"  %d Wesen  (%s)\n
+   00214c18  Wesen: %s nicht geschrieben%s.
+   00214e38      (keine Instanz lesbar)\n
+   00214de0  Ort nicht zu deuten
+   00214c38  %swesen_arten.txt
+   00214df8  %.1f m entfernt
+   00214e08  %.0f/%.0f/%.0f
+   00214e28      %-24s %s\n
+   00214e18  (namenlos)
+   00214c08   (%s %lu)
+
+## 0003a940  FUN_18003a940  size=943 strings=0
+   001f3970  Bytecode: Methodenzensus %d Methoden%s in %d Bereichen, vtable %llX, %u ms
+   001f3938   (VOLL - Methoden an hoeheren Adressen fehlen)
+   001f3908  Bytecode: Method-vtable nicht bestimmbar
+   001efb68  java/lang/Boolean
+   001ea568  java/lang/String
+   001f38f0  java/lang/Object
+
+## 00065f80  FUN_180065f80  size=2221 strings=0
+   00222720  Liste: kein Verwalter haelt eine Liste mit NPCs - noch nicht in der Welt?
+   00222640  Liste: Verwalter %08X, NPC %08X, Spieler %08X, Ich %08X, Tier %08X.
+   002225b0  Liste: Rollen-Klassen nicht bestimmt (Verwalter %08X, NPC %08X).
+   00222920  Liste: Stufe %d - %d Halter, keiner davon frueh und einmalig.
+   002227b0  Liste: %d Verwalter mit NPC-Liste.
+   002229a0  Liste: keine Ankerkette gefunden.
+   00222dd8  Liste: Anker %llX (%s), Kette
+   002226d8  Liste: %d Verwalter im Heap.
+   00222e18   -> %llX mit %d Wesen.
+   00222e50  Liste: Stufe %d -
+   00237178   %llX %s(%d)
+
+## 0001bda0  FUN_18001bda0  size=2779 strings=0
+   001ea598  Fraktion: String- oder ArrayList-Klasse nicht im Klassenscan.
+   001ea620  Fraktion: weder eigene Figur noch Spieler in der Wesenliste.
+   001ea760   VORLAEUFIG (kein zweiter Spieler, Wert oder Vorgabe offen)
+   001ea5e8  Fraktion: java/util/ArrayList ohne elementData-Feld.
+   001ea708   -> Zwischenobjekt +0x%X
+   001ea580  java/util/ArrayList
+   001ea738  der eigenen Figur
+   001ea568  java/lang/String
+   001ea728  noch unbekannt
+   001ea750  einem Spieler
+   001ea5d8  elementData
+
+## 00033ab0  FUN_180033ab0  size=1831 strings=0
+   001f36e0  Aufruf %s.%s%s nicht aufgeloest
+   001f3730  Methode %s.%s%s nicht gefunden
+   001f3700  null-Empfaenger bei %s.%s
+   001f36b0  Aufruf #%u unaufloesbar
+   001f3768  Code von %s.%s unlesbar
+   001f3720  Aufrufart %02X
+   001f3750  abstract %s.%s
+   001f36c8  Deskriptor %s
+   001f34d0  Stapel voll
+   001f34e0  Stapel leer
+
+## 00096770  FUN_180096770  size=1687 strings=0
+   0023cdf0  Menschlich (Abzug)
+   0023cb40  trigger_rueckfall
+   0023cce0  Menschlich (Zug)
+   0023ce08  menschlichAbzug
+   0023d170  hoechstDrehung
+   0023ccf8  menschlichZug
+   0023d0f0  Nachschuss
+   0023d100  nachschuss
+   0023d0e0  %d Kugeln
+   0023cf58  nahkampf
+
+## 00090cb0  FUN_180090cb0  size=3282 strings=0
+   00248000  STALZONE ESP
+   00241788  Was ist was
+   0023b0e0  wasistwas
+   00241718  Zielhilfe
+   00239628  Mutanten
+   0023b0f0  diagnose
+   0023dc60  mutanten
+   0023ffe8  Register
+   002417a8  Diagnose
+   002459e8  Tote aus
+
+## 00023ca0  FUN_180023ca0  size=1208 strings=0
+   001ed350  ; HUELLE FEHLT (BoxShape-Klasse %s, Collider->BoxShape +0x%X, implicitShapeDimensions +0x%X) - keine Anomalie bekommt einen Wirkkreis
+   001ed270  ; Behaelterzustand +0x%X -> Wert +0x%X (Worte: %s; gezaehlt closed %d, not_empty %d, empty %d, anderes %d)
+   001ed2e0  ; Behaelterzustand nicht gelernt (Worte: %s)
+   001ed240   (Feld +0x%X, x/y/z +0x%X/+0x%X/+0x%X)
+   001ed310  ; Huelle BoxShape +0x%X -> dims +0x%X
+   001ed120  gelernt, Modell gelernt
+   001ed150  keiner, Modell gelernt
+   001ed138  gelernt, Modell keins
+   001ed168  keiner, Modell keins
+   001ed110  nicht gelernt
+
+## 000b49d0  FUN_1800b49d0  size=767 strings=0
+   002307a0  Trefferbuch: %ld Schuesse, aber KEIN LESBARES LEBEN - nichts auswertbar. Leben-Klassen pruefen (leben.cpp, werkzeuge\hpfeld.py).
+   00230aa0  Trefferbuch: %ld Schuesse, %ld getroffen (%.0f %%), %ld Zeilen%s; Nickversatz %s; Antwortzeit %s%s.
+   00230a38  ; %ld auf tote/verschwundene Ziele (nicht gelernt)
+   002308b0  Trefferbuch: noch kein Schuss ausgewertet.
+   002309d8  ; %ld OHNE LESBARES LEBEN (nicht gelernt)
+   00230938  noch offen (%d von 30 Treffern)
+   00230900  %+.2f Grad aus %d Treffern
+   00230970  %.0f ms aus %d Messungen
+   002309a8  noch offen (%d von 20)
+   00230b70   (Datei VOLL)
+
+## 00096040  FUN_180096040  size=1826 strings=0
+   0023ad20  An: jede Art hat zwei Farben, sichtbar und verdeckt.\nAus gilt jedes Wesen als frei, und der Trigger hat keine Grundlage.
+   0023ae10  Blattwerk steht im Tiefenpuffer wie eine Wand, die Kugel geht aber durch.
+   0023ada0  Wer hinter einem Spieler steht, gilt trotzdem als sichtbar.
+   0023b0b0  Trefferzonen zeichnen
+   0023ade0  Wesen durchlassen
+   0023af30  Tote ausblenden
+   0023afb0  Kopfzone Radius
+   0023ad08  sicht_pruefung
+   0023adf8  durchWesen
+   0023ae78  gestruepp
+
+## 0007f030  FUN_18007f030  size=1112 strings=0
+   0022ce40  Tiefensicht: DR2 nach %d gleichen Bildern geloest - Welt-FBO %d, Ausschnitt %dx%d, Kopie bei Loeschung %d, Programm %u.
+   0022cf40  Tiefensicht: DR2 nach %d gleichen Bildern geloest - Welt-FBO %d, Ausschnitt %dx%d, Kopie am Bildwechsel, Programm %u.
+   0022e000  Kopie am Bildwechsel statt an einer Loeschung wie zuvor, neu lernen
+   0022e098  Kopie am Bildwechsel ohne versteckte Loeschung, neu lernen
+   0022dfb8  Fenstergroesse gewechselt, neu lernen
+   0022df70  Weltprogramm gewechselt, neu lernen
+   0022df28  Tiefenkopie aufgegeben, Ruhezeit
+   0022cdf8  Tiefensicht: DR2 geloest - %s.
+   0022e110  keine Karte mehr, neu lernen
+   0022ded8  keine Tiefenkarte gewollt
+
+## 000b7d50  FUN_1800b7d50  size=247 strings=0
+   00216880    Monitor: %d von %d Haken stehen, Stufe 1 - sie MELDEN nur. Die Zaehler sagen, ob ein Vorspiegeln ueberschaubar waere.
+   002167b0    Monitor: %d von %d Haken stehen, Stufe 0 - sie reichen durch, das Spiel sieht beide Bildschirme.
+   00216980    Monitor: %d von %d Haken stehen, Stufe 2 - dem Spiel wird ein einziger Bildschirm vorgespiegelt.
+   002166d0    Monitor: %s gefunden, aber nirgends importiert - kein Haken.
+   00216750    Monitor: %s nicht gefunden - kein Haken.
+   00216680    Monitor: %s in %d Stellen gehakt.
+   00238098  EnumDisplayMonitors
+   00238080  GetSystemMetrics
+   001f4118  user32.dll
+
+## 0001dd70  FUN_18001dd70  size=2493 strings=0
+   001eaff0  Leben: Trageprobe nicht deutlich genug (%d mit drei oder mehr Traegern, %d mit ein oder zwei) - keiner genommen.
+   001eaf80  Leben: Trageprobe ist eindeutig - ein Kandidat haengt an %d Klassen, die uebrigen an keiner. Der wird genommen.
+   001eada0  Leben: Formsuche - Waechter %s (Liste +0x%X), Eintrag %s (Kennung +0x%X, Wert +0x%X, Besitzer +0x%X).
+   001eaf20  Leben: Formsuche durch - %d Kandidat(en), %d nach Gang 2, %d nach der Trageprobe, %lu ms%s.
+   001eae10  Leben: Kandidat %d - Eintrag %s wird von %d Klasse(n) getragen.
+   001eaef0   - MEHR ALS PLATZ, nicht eindeutig
+   001ead38  Ljava/lang/Number;
+   001ead50  Ljava/lang/Object;
+   001ead20  Ljava/lang/Float;
+   001ead80  Ljava/util/List;
+
+## 00075ba0  FUN_180075ba0  size=1149 strings=0
+   00228d70  SichtGl: Ansicht aus P%u seit %d Bildern unlesbar - Programme werden neu gesucht.
+   00228d08  SichtGl: Funktionen %s.
+   00237e30  glGetUniformLocation
+   00237e18  wglGetProcAddress
+   00237e48  glGetUniformfv
+   00237df8  glGetIntegerv
+   00237e08  glPixelStorei
+   00237e58  glIsProgram
+   00237de8  glGetError
+   002290d8  gebunden
+
+## 00094bf0  FUN_180094bf0  size=1405 strings=0
+   0023c640  So lange bleibt die Hilfe auf einem Ziel, das hinter einer Kante verschwindet.
+   0023c5d8  Vielfaches des Kopfkreises, in dem er nicht mehr nachzieht.
+   0023c5b8  Auf dem Ziel bleiben
+   0023c690  Nachlauf verdeckt
+   0023c358  ziel_fuehrung
+   0023c4e8  Vorhaltezeit
+   0023c630  halteZone
+   0023c5a8  nickauto
+   0023c620  Rastzone
+   0023c6a8  nachlauf
+
+## 00042a20  FUN_180042a20  size=1343 strings=0
+   0020ffa0  Waffe: Munitionsart nachgefunden - Feld +0x%X, Schluessel +0x%X, Text +0x%X.
+   00210000  Waffe: Kandidaten bewegt - %s (%d gefallen, %d gestiegen), Belege %d.
+   00210048  Waffe: Munition steht bei +0x%X (an %d Schuessen gemessen).
+   0020ff70  Waffe: das Objekt ist verschoben - neu suchen.
+   0028d750  Waffe: noch nicht gesucht.
+   00210088  Waffe: %d Schuss%s%s.
+   0020fff0  %s+0x%X %d->%d
+
+## 0000a490  FUN_18000a490  size=2554 strings=0
+   001e73e0  Overlay %.0f Bilder/s - %.2f ms je Bild, Spitze %.2f; %d Wesen, %d Skelette
+   001e7460  Wesenfaden %.2f ms je Durchgang bei %d Wesen, %.0f/s (%.0f %% eines Kerns)
+   001e74b0  Wesenfaden %.2f ms je Durchgang bei %d Wesen, Takt noch nicht gemessen
+   001e7378  Spiel %.1f ms je Bild - ESP %.2f ms (%.1f %%), Spitze %.2f
+   001e7430  Overlay: noch kein Bild gemessen
+   001e74f8  Wesenfaden: noch nicht gemessen
+   001e73b8  Spiel: noch kein Bild gemessen
+   001e7368  bildkosten
+
+## 00057390  FUN_180057390  size=5388 strings=0
+   00212bb0  Fraktion: mit zweitem Spieler neu entschieden - Wert +0x%X statt +0x%X.
+   00212b60  Weltobjekte: Anlauf %d - Hintergrund belegt, in %lu s noch einmal.
+   00212c40  Skelett: Mutantenklasse %08X %d mal ohne Pose - naechste Klasse.
+   00212b20  Weltobjekte: Anlauf %d an den Hintergrund gegeben.
+   00212c18  Fraktion: eigene Seite %s - %s.
+   00212c98  nichts zu lernen
+   00212c88  Anlauf startet
+   00212c08  nachgelesen
+   00212bf8  gewechselt
+
+## 0007c6d0  FUN_18007c6d0  size=620 strings=0
+   0021e640  HwBp: VEH registriert, Platz %d in der Handlerkette - Kettenwache an.
+   0021e5b0  HwBp: kein Polster in kernelbase.dll gefunden - VEH bleibt sichtbar.
+   0021e458  HwBp: NtGetContextThread nicht gefunden - DR-Schutz fehlt.
+   0021e530  HwBp: VEH-Tarnung fehlgeschlagen, Handler bleibt sichtbar.
+   0021e3f8  HwBp: DR3-Schutz auf NtGetContextThread steht.
+   0021e6d8  HwBp: VEH registriert, bereit fuer DR0-DR2.
+   0021e4d0  HwBp: VEH in kernelbase.dll getarnt (%p).
+   0021e3b0  HwBp: VEH-Registrierung fehlgeschlagen.
+   0021e378  HwBp: TlsAlloc fehlgeschlagen.
+   002380b0  NtGetContextThread
+
+## 00059090  FUN_180059090  size=769 strings=0
+   00212ea0  Wesen: %s nicht geschrieben (%s) - die Datei bleibt, wie sie war.
+   00212df0  Wesen: %s nicht schreibbar - die Datei bleibt, wie sie war.
+   00212e30  # Ankerkette dieses Spielstarts, von der DLL gefunden\n
+   001e0d38  Ersetzen gescheitert, Fehler %lu
+   001e0d18  Schreiben gescheitert, errno %d
+   00212d88  %swesen_klasse.txt
+   00212e68  %X\n0\n0\n8\nA\n0\n0\n%X\n
+   00212e80  %X\n%X\n%X\n%X\n%X\n%X\n
+   001e0d00  keine Nebendatei
+   00212d78  # Ankerklasse 
+
+## 000f0200  FUN_1800f0200  size=1752 strings=0
+   0024aad0  Size all columns to default###SizeAll
+   0024ab20  Reset visibility###ResetVisibility
+   0024aaa8  Size all columns to fit###SizeAll
+   0024aa88  Size column to fit###SizeOne
+   0024aa68  Dear ImGui 1.92.9b (19291)
+   0024ab00  Reset order###ResetOrder
+   0024ab80  Copy Link###CopyLink
+   0024ab48  (Main menu bar)
+   0024ab60  (Untitled)
+   0024ab70  Open '%s'
+
+## 00122160  FUN_180122160  size=824 strings=0
+   00253ef8  [%s][0x%08X,%d]\n
+   0024c710  LastUsed=%08d\n
+   00253f10  RefScale=%g\n
+   00253f30   Weight=%.4f
+   00253f20  Column %-2d
+   00253f50   Visible=%d
+   00253f70   Sort=%d%c
+   00253f80   ID=0x%08X
+   00253f40   Width=%d
+   00253f60   Order=%d
+
+## 000d54e0  FUN_1800d54e0  size=4867 strings=0
+   002499f0  ##fensterziehen
+   00249988  ##voreinliste
+   00249998  ##schliessen
+   002499d8  ##groesse_%d
+   002499a8  %s##sichern
+   0023e948  speichern
+   00248dd8  mit Hilfe
+   00249978  ##vorein
+
+## 00121df0  FUN_180121df0  size=777 strings=0
+   00253e88  UserID=0x%08X%n
+   00253eb8  Visible=%d%n
+   0024c6b0  LastUsed=%d
+   00253e68  RefScale=%f
+   00253e78  Column %d%n
+   00253ea8  Weight=%f%n
+   00253ed8  Sort=%d%c%n
+   00253ee8  ID=0x%08X%n
+   00253e98  Width=%d%n
+   00253ec8  Order=%d%n
+
+## 00004bb0  FUN_180004bb0  size=918 strings=0
+   001d9620    "_hinweis": "Einstellungen des Stalcraft-ESP, sechste Fassung. Wird beim Einschleusen gelesen, ueber den Knopf im Menue geschrieben.",\n
+   001e5a10  Einstellungen: %s nicht lesbar (Fehler %lu, %lu Byte gelesen) - es gelten die eingebrannten Werte, soweit die Datei sie nicht erreicht.
+   001e58b0  Einstellungen: der eingebrannte Text passt nur bis Zeile %d von %d in %d Byte - die hinteren Felder bleiben auf den Werkswerten.
+   001e5d00  Einstellungen gelesen: %d von %d Feldern (eingebrannt davor %d), Wesen=%d Spieler=%d/%d NPC=%d/%d Erkennung=%d Zielhilfe=%d
+   001e5aa0  Einstellungen: %s hat %lld Byte, gelesen werden %lu - die hinteren Felder bleiben auf den eingebrannten Werten.
+   001e59a0  Einstellungen: %s NICHT zu oeffnen (Fehler %lu) - es gelten die eingebrannten Werte (%d von %d Feldern).
+   001e5950  Keine %s - es gelten die eingebrannten Werte (%d von %d Feldern).
+   001e0d90  %ssettings.json
+   001e5938  settings.json
+
+## 00053690  FUN_180053690  size=543 strings=0
+   00212440  Leistungsprobe: Ergebnis - Referenz %.1f / %.1f, Overlay versteckt %.1f, Tiefenkarte aus %.1f, Wesenfaden angehalten %.1f Bilder/s; %s%s
+   002123c0   (Menue war zeitweise offen - Stufen mit Anteil > 0 nicht belastbar)
+   00212408  kein Eingriff bringt mehr als die Referenz
+   00212398  Wesenfaden angehalten
+   00212370  Overlay versteckt
+   00212388  Tiefenkarte aus
+   002123b0  Referenz danach
+   00212360  Referenz
+
+## 0001f3a0  FUN_18001f3a0  size=1280 strings=0
+   001eb3b0  Leben: Formsuche fand mehr Kandidaten als Platz - kein Urteil. werkzeuge\hpfeld.py an einem Abzug mit einem angeschlagenen Wesen.
+   001eb4e0  Leben: %d Kandidaten der Form, entschieden an den Wesen - Waechter %s, Eintrag %s beantwortet %d von %d Wesen, der naechste %d.
+   001eb6c0  Leben: java/lang/Float oder java/util/ArrayList fehlen - das Klassenverzeichnis ist unvollstaendig.
+   001eb650  Leben: Formsuche fand nichts. werkzeuge\hpfeld.py an einem Abzug mit einem angeschlagenen Wesen.
+   001eb440  Leben: Kandidat %d (Eintrag %s) hat keine Nummer, die ueber die Wesen streut - kein Leben.
+   001eb4a0  Leben: Kandidat %d (Eintrag %s) beantwortet %d von %d Wesen.
+   001eb370  Leben: Formsuche eindeutig - Waechter %s, Eintrag %s.
+   001ea580  java/util/ArrayList
+   001ead10  java/lang/Float
+
+## 00067400  FUN_180067400  size=3006 strings=0
+   002251b0  Namen: Tierklasse %08X (%s) ->%s (Artname), "%s" - in %d Nachbartexten desselben Objekts enthalten, an %d von %d Proben gleich.
+   00225340  Namen: Wegtabelle voll (%d Klassen) - %d Klasse(n) ohne Namensweg abgewiesen, darunter %08X (%s).
+   00225110  Namen: Klasse %08X (%s) - kein Namenspfad bei %d Instanzen (%d Proben).
+   002252c0  Namen: Klasse %08X (%s) ->%s%s, Beispiel "%s" (%d verschieden).
+   002250b8  Namen: java/lang/String nicht gefunden.
+   001ea568  java/lang/String
+   00225658   (Texturpfad)
+   00237198  textures/
+
+## 0005a890  FUN_18005a890  size=1840 strings=0
+   00213c70  Wesen: die eigene Figur der Liste passt nicht zur Kamera (%d Proben) - das Bytecode-Profil bleibt, die Liste wird neu gesucht.
+   00213cf0  Wesen: das Profil passt nicht zur Kamera (%d Proben in Folge) - es gehoert zu einem anderen Spielstart. Wird verworfen.
+   00213b50  Wesen: seit 30 s keine eigene Figur mit Klasse %08X in der Liste - das Profil bleibt ungeprueft.
+   00213b18  Wesen: Ortsprofil aus dem Bytecode gelernt - %s.
+   00213dc0  Profil aus der Datei passt nicht zur Kamera
+   00213df0  Wesen: Ortsprofil aus der Datei - %s.
+   00213d68  Ortsprofil aus dem Bytecode suchen
+   00213da8  %swesen_profil.txt
+   00213d90  Ortsprofil suchen
+
+## 0000fca0  FUN_18000fca0  size=13987 strings=0
+   001e6b30  Anomalie nah: %s r=%.2f m halbe Hoehe=%.2f m, Mitte (%.1f %.1f %.1f), Fuss (%.1f %.1f %.1f), Rand %.2f m, hoch %+.2f m
+   001e6740  hinter der Kamera
+   001e6be0  %.0f/%.0f  %.0f%%
+   001e6bf8  %.0f/%.0f  +%.0f
+   001e6758  Reichweite
+   001e6bb0  %s  %.0f m
+   001e6c10  %.0f/%.0f
+   001e6b18  Anomalie
+
+## 00094870  FUN_180094870  size=885 strings=0
+   0023ff30  NPCs ohne Modellhalter ausblenden - versteckte Quest-Figuren, die im Bild nicht vorkommen.
+   0023ff90  Nur mit Modell
+   0023fec8  sys_experten
+   0023fef0  Auffrischen
+   0023ff00  auffrischen
+   0023ff10  Vollsuche
+   0023ff20  vollsuche
+   0023ffa0  nurModell
+   0023fed8  EXPERTEN
+
+## 00074cf0  FUN_180074cf0  size=2399 strings=0
+   00218df0  Gier +0x%X, Nick +0x%X (%d Richtungen, %.2f Grad Fehler; Gierkandidaten %s)
+   00218e90  Gier +0x%X, Nick keine (%d Richtungen, %.2f Grad Fehler; Gierkandidaten %s)
+   00218d00  Blickwinkel: jetzt in eine andere Richtung schauen und stillhalten
+   00218d88  Blickwinkel: keine Zelle passt (%d Richtungen)
+   00218ca8  Blickwinkel: kurz stillhalten (%d Richtungen)
+   00218c58  keine lesbaren Zellen in der Figur
+   00218f48  noch nicht gesucht
+   00218f30  zurueckgesetzt
+   00218c38  Blick: %s.
+
+## 00095170  FUN_180095170  size=1068 strings=0
+   0023e310  Schreibt jeden Zielvorgang nach berichte\analyse.
+   0023e730  Bildkosten im Bild
+   0023e590  Mausbahn messen
+   0023e650  Aufgezeichnet
+   0023e660  mausbahnStand
+   0023e2f8  sys_messung
+   0023e368  aufzeichnen
+   001e7368  bildkosten
+   0023e5a0  mausbahn
+
+## 0008cd10  FUN_18008cd10  size=2421 strings=0
+   0021d8c8  beste %d von %d; %d Getter, %d Laeufe%s%s
+   0021d878  keine ()F-Getter in der Kette von %08X
+   0021d930  Gierbytecode: kein Getter (%s, %u ms)
+   0021d818  Klasse der ersten Probe unlesbar
+   001f3a70  keine Speicherkarte
+   001f3bc0  Methodenzensus leer
+   0021d7f8  nur %d Proben
+   001f3da0  ; zuletzt: 
+   0021da98  Bogenmass
+
+## 00031580  FUN_180031580  size=1804 strings=0
+   001ef930  INVENTORY_UPDATED_BARTER
+   001ec968  Ljava/lang/String;
+   001ef920  GUI_BARTER_MAP
+   001efce8  NICHT lesbar
+
+## 00077830  FUN_180077830  size=133 strings=0
+   0021c0b0  Sprung ohne Modul
+   0021c100  Import umgebogen
+   0021c090  Weiterleitung
+   002380e8  mov rax, jmp
+   002380c8  jmp rel32
+   002380d8  jmp [rip]
+   0021c0e0  jmp kurz
+   0021c130  unlesbar
+   002380f8  push/ret
+
+## 000b5e00  FUN_1800b5e00  size=3123 strings=0
+   00231520  Speicher: VM nicht vermessen - die Stichprobe fand weder Selbstverweise noch Klassenwoerter. Laeuft die VM ohne verdichtete Verweise?
+   002316e0  Speicher: VM nicht vermessen - beste Ausrichtung traf nur %d von %d Werten (Basis %llX, Weite %d)%s.
+   002317b0  Speicher: VM nicht vermessen - die Anker des Siegers liessen sich nicht wieder einsammeln.
+   00231860  Speicher: VM nicht vermessen - Basis %llX und Weite %d ergaben nur %d Objektkoepfe.
+   00231640  Speicher: VM nicht vermessen - nur %d Klassenwoerter kamen mehrfach vor.
+   00231f90  NICHT bestimmt - wie Klassenwoerter angenommen
+   00231f48  ; die Kandidatenliste lief ueber
+   0022a130  gemessen
+
+## 00089f30  FUN_180089f30  size=1911 strings=0
+   0021c580  Gegenstaende: %s nicht gefunden - keine von %d Klassen (%d mit Proben) traegt an drei von sechs Proben einen passenden Text.
+   0021c810  Gegenstaende: %s nicht entschieden - %s (Familie %d, %d Treffer) gegen %s (Familie %d, %d Treffer); keines doppelt so gross.
+   0021c410  Gegenstaende: %s - %d Kandidaten mehr als Platz (%d); die Form (%d..%d Instanzen, %u..%u Byte) ist zu weit.
+   0021c670  Gegenstaende: %s - Finalist %s (%08X): %d von %d Proben grob, %d von %d Instanzen fein, Familie %d.
+   0021c900  Gegenstaende: %s = Klasse %s (%08X), %d von %d Instanzen, Familie %d; %d Kandidaten, %d Finalisten.
+   0021c740  Gegenstaende: %s nicht gefunden - keiner von %d Finalisten (%d Kandidaten) traf an %d Instanzen.
+   0021c4f0  Gegenstaende: %s - keine Klasse mit %d..%d Instanzen und %u..%u Byte.
+   001f38f0  java/lang/Object
+
+## 00029e90  FUN_180029e90  size=1412 strings=0
+   001ec7e0  Weltobjekte: Zustandsworte aus der rohen Definition (+0x%X -> +0x%X): %s - %d von %d Definitionen fuehren Zustaende%s%s.
+   001ec700  Weltobjekte: keine rohe Definition gefunden (%d Definitionen angesehen) - die Zustandsliste bleibt leer.
+   001ec770  , Merktabelle voll - weitere Definitionen ungesehen
+   001ec7a8  , weitere Worte passten nicht mehr in die Liste
+   001ec5f0  com/google/gson/internal/LinkedTreeMap$Node
+   001ec5c8  com/google/gson/internal/LinkedTreeMap
+   001ec5a8  com/google/gson/JsonObject
+   001ea568  java/lang/String
+
+## 000149d0  FUN_1800149d0  size=1791 strings=0
+   001e7dd0  Overlay: fremdes Fenster vorn (%p, Klasse %ls, Prozess %lu) - das Overlay tritt aus der obersten Lage zurueck.
+   001e7f00  Overlay: seit %d Runden kein Spielfenster - Fenster ausgeblendet, es wird weiter gesucht.
+   001e7fd0  Overlay: Zeichenflaeche nicht anzupassen - Grafik wird neu aufgesetzt.
+   001e7d60  Overlay: Tauschkette liess sich nicht auf %dx%d bringen (%08lX).
+   001e8018  Overlay: Fenster unsichtbar angetroffen - wird hervorgeholt.
+   001e7f60  Overlay: Spielfenster %p nach %d Runden wieder da.
+   001e7f98  Overlay: Spielfenster gewechselt, %p statt %p.
+   001e7da8  nach der Groessenaenderung 
+
+## 000b9be0  FUN_1800b9be0  size=256 strings=0
+   00217630    GDI: %d von %d IAT-Haken stehen. Ursprung BitBlt %p, StretchBlt %p, GetDIBits %p, PrintWindow %p
+   00217490    GDI: kein TLS-Platz frei - Rekursionsschutz aus. Haken werden NICHT gesetzt.
+   00217568    GDI: %s gefunden, aber nirgends importiert - kein Haken.
+   002175e0    GDI: %s nicht gefunden - kein Haken.
+   00217528    GDI: %s in %d Stellen gehakt.
+   00248da0  map/set too long
+   00238050  StretchBlt
+   00238038  gdi32.dll
+
+## 0002a8d0  FUN_18002a8d0  size=774 strings=0
+   001edd30  Sprachdatei: kein Spielordner mit %s gefunden - Namen bleiben roh, naechster Versuch in %lu s
+   001eddf0  Sprachdatei: Ordner %s gefunden, aber kein Name lesbar - naechster Versuch in %lu s
+   001edca8  modassets\assets\gloomycore\lang\en.lang
+   001eddb8  Sprachdatei: %d Namen aus %s (%d + %d)%s
+   001edc80  modassets\assets\stalker\lang\en.lang
+   001edd90   - Tabelle voll, weitere Namen fehlen
+
+## 00062440  FUN_180062440  size=1725 strings=0
+   00215190  Wesen: die Messzeile braucht %d Zeichen, der Puffer hat %d - sie ist gekuerzt.
+   00215010  , %.0f/s (%.0f %% eines Kerns, %d Runden ohne Durchgang)
+   00215050  , %.0f/s (%.0f %% eines Kerns)
+   00214fc0  , Rest %.2f DOPPELT GEBUCHT
+   00214ff0  , Takt noch nicht gemessen
+   002151e0  Wesen: %s. %s.
+   00214fe0  , Rest %.2f
+   00214fb0  %s%s %.2f
+
+## 00068490  FUN_180068490  size=2426 strings=0
+   002254f0  Textfelder: %d Faeden nach %lu s nicht fertig - es wird weiter gewartet.
+   002255d8  Textfelder: %d Wege an %d von %d Wesen der Klasse %08X - %s.
+   00225478  Textfelder: keine Instanz der Klasse %08X im Heap.
+   00237348     an %d von %d Wesen, %d%s verschiedene Werte\n
+   00225418  Textfelder: java/lang/String nicht gefunden.
+   00225588  Textfelder: %s ist nicht zu schreiben.
+   001ea568  java/lang/String
+   00237378      %s\n
+
+## 000b2f50  FUN_1800b2f50  size=1000 strings=0
+   002300f0  Trefferbuch: Lernstand geladen - %ld Schuesse, %ld Treffer, %ld Klassen.
+   00248938  %strefferbuch_lernstand.txt
+   00248958  %31s %ld %ld %ld
+   00248978  verhaeltnis
+   002304c0  Entfernung
+   002304f8  Wartezeit
+   00230488  Streuung
+   002304a0  Bewegung
+
+## 0002ffb0  FUN_18002ffb0  size=847 strings=0
+   001ef3f0  Waechter: Notbremse greift nicht - %s (%d Versuche, zuletzt RIP %s).
+   001ef278  Waechter: Notbremse ohne Hauptfaden - nichts zu tun.
+   001ef3c0  in keinem Versuch auf einem unserer Ziele
+   001ef3a0  Kontext nicht schreibbar
+   001ef358  Faden nicht zu oeffnen
+   001ef370  Faden nicht anzuhalten
+   001ef388  Kontext nicht lesbar
+
+## 00083e30  FUN_180083e30  size=934 strings=0
+   0022cc40  Tiefensicht: Loeschzensus - %s trifft in %d von %d Bildern, geloest.
+   0022ca90  Tiefensicht: Loeschzensus - %s gehakt (DR2), %d Bilder.
+   0022ded8  keine Tiefenkarte gewollt
+   002383c8  glClearNamedFramebufferfv
+   002383e8  glClearNamedFramebufferfi
+   00237e18  wglGetProcAddress
+   002383a8  glClearBufferfv
+   002383b8  glClearBufferfi
+
+## 00053330  FUN_180053330  size=447 strings=0
+   00212210  Orte %s  |  Hoehe %s  |  Sicht %s  |  Spieler %s  |  NPCs %s  |  %s
+   002121b8  eigene Seite offen
+   002121d0  Haltung gelernt
+   002121a8  Fraktion offen
+   002121e0  Haltung offen
+   00212198  Kettenprofil
+   002121f0  Blockwelt
+   00212188  Bytecode
+
+## 00082120  FUN_180082120  size=793 strings=0
+   0022c450  Tiefensicht: geteilter Kontext steht (%s), Lesefaden gestartet%s.
+   0022dd00  kein aktueller GL-Kontext im Bildwechsel
+   0022dd60  kein geteilter Kontext, Fehler %lu
+   0022dde8  Faden lief nicht an, Fehler %lu
+   00238770  wglCreateContextAttribsARB
+   0022dda8  kein Weckruf, Fehler %lu
+   00238760  wglShareLists
+   0022de28   (Neustart)
+
+## 00082520  FUN_180082520  size=770 strings=0
+   0022c450  Tiefensicht: geteilter Kontext steht (%s), Lesefaden gestartet%s.
+   0022dd00  kein aktueller GL-Kontext im Bildwechsel
+   0022dd60  kein geteilter Kontext, Fehler %lu
+   0022dde8  Faden lief nicht an, Fehler %lu
+   00238770  wglCreateContextAttribsARB
+   0022dda8  kein Weckruf, Fehler %lu
+   00238760  wglShareLists
+   0022de28   (Neustart)
+
+## 0006dfd0  FUN_18006dfd0  size=947 strings=0
+   00224f70  Mutantenarten: %s %s - die Schalter gelten nur bis zum Neustart.
+   00224ff8  nicht geschrieben, der Puffer reicht nicht
+   001e0d38  Ersetzen gescheitert, Fehler %lu
+   001e0d18  Schreiben gescheitert, errno %d
+   00225050  nicht angelegt (errno %d)
+   00225088  nicht ersetzt (%s)
+   002379c8  %smutanten.txt
+
+## 0006ea50  FUN_18006ea50  size=882 strings=0
+   00224f70  Mutantenarten: %s %s - die Schalter gelten nur bis zum Neustart.
+   00224ff8  nicht geschrieben, der Puffer reicht nicht
+   001e0d38  Ersetzen gescheitert, Fehler %lu
+   001e0d18  Schreiben gescheitert, errno %d
+   00225050  nicht angelegt (errno %d)
+   00225088  nicht ersetzt (%s)
+   002379c8  %smutanten.txt
+
+## 000b9410  FUN_1800b9410  size=1312 strings=0
+   00216c58  Abgriff: eigene Kopie fehlgeschlagen (Fehler %lu).
+   00216cb8  Abgriff: Bildpunkte nicht lesbar (Fehler %lu).
+   00216bc8  Abgriff: kein eigener Geraetekontext.
+   00216c10  Abgriff: keine eigene Bitmap (%dx%d).
+   00248d00  %s\%02d%02d%02d_%03d_%dx%d.bmp
+   00248cc0  \abgegriffene_Screenshots
+   00248ce0  %s\abgriff_%04d-%02d-%02d
+   001d77c0  LOCALAPPDATA
+
+## 00064320  FUN_180064320  size=2125 strings=0
+   00237078  Wolke ist fast rund - keine Achsrichtung
+   00237050  zu wenige Knochen oder kein Kopf
+   002370a8  Kopf steht zu nah an der Mitte
+   00237040  keine Hochachse
+
+## 00001b10  FUN_180001b10  size=1096 strings=0
+   0017aaf8  NtAllocateVirtualMemory
+   0017aae0  NtProtectVirtualMemory
+   0017abd0  NtUnmapViewOfSection
+   0017abb8  NtMapViewOfSection
+   0017ab68  NtOpenSection
+   0017aba8  ntdll.dll
+
+## 00031d50  FUN_180031d50  size=496 strings=0
+   001efb30  java/lang/Integer
+   001efb68  java/lang/Boolean
+   001efb10  java/lang/Double
+   001ead10  java/lang/Float
+   001efb48  java/lang/Short
+   001efb58  java/lang/Byte
+   001efb80  java/lang/Long
+   001efb98  %d oder %.3f
+
+## 000159d0  FUN_1800159d0  size=1667 strings=0
+   001e80a0  Screenshot: Zwischenablage nahm das Bild nicht an (Fehler %lu). Sie ist jetzt leer - `EmptyClipboard` war schon durch.
+   001e81e0  Screenshot: %dx%d in der Zwischenablage. Der Bildschirm wurde nicht gelesen.
+   001e8058  Screenshot: Zwischenablage nicht zu oeffnen (Fehler %lu).
+   001e8178  Screenshot: Lesekopie nicht anzulegen (%ux%u).
+   001e8118  Screenshot: noch kein Spielbild vorhanden.
+   001e8148  Screenshot: Zeichenpuffer nicht zu holen.
+   001e81a8  Screenshot: Lesekopie nicht einzublenden.
+
+## 000b6a60  FUN_1800b6a60  size=1976 strings=0
+   00231430  Speicher: Verweise - Sieger Basis %llX, Weite %d verworfen: sein Fenster endet bei %llX, der Heap erst bei %llX.
+   00231370  Speicher: Verweise - nur %d Objektkoepfe in der Heap-Stichprobe, keine Stimmen.
+   00231ee8   Weite %d: Basis %llX %d (zweite %d)%s
+   00231ea8  Speicher: Verweisstimmen -
+   00231410  %s; %d Koepfe.
+
+## 000a2f00  FUN_1800a2f00  size=905 strings=0
+   0023e220  Legt einen Screenshot ab, auf dem nichts vom ESP zu sehen ist.\nFest verdrahtet und mit Absicht nicht belegbar.
+   0023e2b8  Fest verdrahtet und mit Absicht nicht belegbar.
+   0023e290  Bild ohne Overlay
+   0023e108  Alles ausblenden
+   0023e050  overlay_tasten
+   0023e2a8  screenshot
+   0023e2e8  menuetaste
+
+## 00030830  FUN_180030830  size=611 strings=0
+   001ee7f0  Waechter: Debugger: IsDebuggerPresent %d, DebugPort %s, DebugFlags %lu (0 = wird debuggt), DebugObject %s.
+   001ee860  Waechter: Speicher: %lu %% belegt, %llu MB frei von %llu MB, Auslagerung %llu MB frei von %llu MB.
+   001ef460  Waechter: %s - seit %.1f s kein Bildwechsel, Fenster %s.
+   001ee7a8  NtQueryInformationProcess
+   001ef438  OHNE RUECKMELDUNG
+   001ee7c8  VORHANDEN
+   001ef450  antwortet
+
+## 00021490  FUN_180021490  size=1769 strings=0
+   001ec870  Weltobjekte: Wirkkreis der Anomalie "%s" (%s) aus der Definition - explosionRange %.2f m.
+   001ec8f8  Weltobjekte: Typwort "%s" -> %s (zuerst gesehen an "%s")%s.
+   001ec8d0   - Kistenzustand in der Definition
+   001ec658  explosionRange
+   001ec648  behaviour
+   001ec940  Behaelter
+
+## 0003d390  FUN_18003d390  size=1415 strings=0
+   001f4930  Schussspur: %d Schuesse aufgezeichnet, %d Generatoren ungueltig geworden, fertig -> %s
+   001f48f8  bilanz %llX Fenster %d/%d (%.3f) Ruhe %d/%d (%.3f)
+   0028d4b0  Schussspur: noch kein Schuss beobachtet.
+   001f48d8  halter %llX %llX +0x%llX %s
+   001f48c0  halter %llX keine
+   001f48a8  halter %llX test
+
+## 0006dd90  FUN_18006dd90  size=539 strings=0
+   0022ba70  Stillstand: %s (%s, Kennung %08X) %.1f m - Ort steht %.1f s, Pose %s; Zwilling: %s.
+   0022ba28  JA - %s in %.1f m bewegt sich
+   001e96f0  eingefroren
+   0022b9f0  bewegt sich
+   001ece18  ohne Namen
+   0022ba08  noch offen
+
+## 000a52e0  FUN_1800a52e0  size=1261 strings=0
+   0023fcf0  Verwirft die selbst vergebenen Beschriftungen und nimmt wieder die eingebauten.
+   0023fd80  Die acht eingebauten stehen wieder wie ab Werk, selbst angelegte verschwinden.
+   0023fd40  Alle eigenen Namen verwerfen?
+   0023fe90  Wirklich alles auf Werk?
+   0023fdd0  Alle Themes auf Werk?
+   0023fbc8  sys_zurueck
+   0023fcd8  anordnung
+
+## 000841e0  FUN_1800841e0  size=650 strings=0
+   0022e790  Tiefensicht: %dx%d aus FBO %d%s, Lesart %s, %u Kopien, %s, Bildmitte %.1f m
+   0022e708  Tiefensicht: keine Karte (Welt-FBO %d, Fehler 0x%X, %u Kopien)
+   0022e670  Tiefensicht: GL-Funktionen fehlen
+   0022e6c0  Tiefensicht: noch nicht gebunden
+   0022e838   (1:1-Umweg)
+   0022da00  24/8 roh
+   0022da20  uint roh
+
+## 000f6df0  FUN_1800f6df0  size=6086 strings=0
+   0024afa0  NewFrame(): ClearActiveID() 0x%08X because it isn't marked alive anymore!\n
+   0024b010  (Debug Log: Auto-disabled some ImGuiDebugLogFlags after 2 frames)\n
+   0024c7e0  Remap w/ Ctrl+Shift: click anywhere to select new mouse button.
+   0024c820  Click %s Button to break in debugger! (remap w/ Ctrl+Shift)
+   0024c7a8  Press ESC to abort picking.
+   0024c790  HoveredId: 0x%08X
+   0024b058  Debug##Default
+
+## 00039d80  FUN_180039d80  size=817 strings=0
+   001f3b10  Bytecode: Opcode-Tabelle an %d JDK-Methoden geprueft, %d passen
+   001efb30  java/lang/Integer
+   001efb68  java/lang/Boolean
+   001ea568  java/lang/String
+
+## 0002ac50  FUN_18002ac50  size=497 strings=0
+   001edca8  modassets\assets\gloomycore\lang\en.lang
+   001edc80  modassets\assets\stalker\lang\en.lang
+   001edcd8  STALCRAFT_SPIEL
+
+## 000341e0  FUN_1800341e0  size=954 strings=0
+   001f3ad8  alle Rahmenstapel belegt
+   001f3af8  Pool oder Code unlesbar
+   001f3a88  Method* %llX unlesbar
+   001f3a70  keine Speicherkarte
+   001f3ab0  abstrakte Methode
+   001f3aa0  native Methode
+   001f3ac8  kein Code
+
+## 00068e10  FUN_180068e10  size=329 strings=0
+   002128d8  Knochen nicht im Heap
+   002128f0  Speicher nicht lesbar
+   002128c0  leeres Knochenfeld
+   002128b0  kein Posenweg
+   00212920  kein Halter
+   00229ef0  keine Zahl
+   00229f38  ; Lesung: 
+
+## 000384d0  FUN_1800384d0  size=1577 strings=0
+   001f35f0  java/lang/StrictMath
+   001efb10  java/lang/Double
+   001ead10  java/lang/Float
+   001f35e0  java/lang/Math
+   001f36a0  native %s.%s%s
+   001f3660  toRadians
+   001f3670  toDegrees
+
+## 00040790  FUN_180040790  size=799 strings=0
+   0020f7e8  Nebendatei anlegen
+   0020f7d8  schreiben
+   0020f800  springen
+   0020f818  ersetzen
+
+## 001035f0  FUN_1801035f0  size=844 strings=0
+   0024c710  LastUsed=%08d\n
+   0024c700  Collapsed=1\n
+   0024c6e0  Size=%d,%d\n
+   0024c6d0  IsChild=1\n
+   0024c6f0  Pos=%d,%d\n
+   0024c6c0  [%s][%s]\n
+
+## 000dbf90  FUN_1800dbf90  size=6353 strings=0
+   00249e98  "theme_gilt":
+   00249eb0  deckungRahmen
+   00249ec0  theme_gilt
+   0023fcd8  anordnung
+   00249ee0  "themes":
+   00249ef8  "zeilen":
+   00249f18  "namen":
+
+## 000a3440  FUN_1800a3440  size=892 strings=0
+   0023ea30  An: der Abzug friert das Spiel zuerst ein und taut auf, sobald er fertig ist. Wesen, Kamera und Speicher passen dann zum Screenshot.
+   0023eab8  Abzug mit Freeze
+   0023ea00  jetzt schreiben
+   0023eae0  Konsolenfenster
+   0023ea10  Speicherabzug
+   0023ead0  standbild
+
+## 00076020  FUN_180076020  size=185 strings=0
+   00228e30  SichtGl: opengl32.dll noch nicht geladen - der Haken wird nachgeholt, sobald sie da ist; bis dahin bleibt die Kamera beim Speicher.
+   00229050  SichtGl: opengl32.dll ist jetzt geladen - Haken wird nachgeholt.
+   00228fe8  SichtGl: Haken auf den Bildwechsel steht (DR0).
+   00228f88  SichtGl: Haken auf wglSwapBuffers abgelehnt.
+   00228f38  SichtGl: wglSwapBuffers nicht gefunden.
+   00237ea8  wglSwapBuffers
+
+## 000806c0  FUN_1800806c0  size=4010 strings=0
+   0022c6c0  Tiefensicht: 300 Kopien in Folge gescheitert (Fehler 0x%X, Format 0x%X, %d Abtastungen) - gebe auf, Sicht aus der Blockwelt.
+   0022bfa0  Tiefensicht: Pixelpuffer %dx%d nicht anzulegen (Fehler 0x%X) - neuer Versuch nach %d Bildern.
+   0022c540  Tiefensicht: Bildspeicher %dx%d (Format 0x%X) nicht anlegbar - neuer Versuch in %lu s.
+   0022c600  Tiefensicht: Blit mit Stencil abgelehnt (Fehler 0x%X) - Kopie ab jetzt ohne Stencil.
+   0022c7c0  Tiefensicht: Rohformat %s beim Anfordern abgelehnt (Fehler 0x%X) - weiter als Float.
+   0022c4e0  Tiefensicht: neuer Versuch nach %lu s Pause.
+
+## 0003f590  FUN_18003f590  size=674 strings=0
+   0020f760  Einmessung: %d Proben fielen waehrend des Kuerzens an, als der Puffer voll war - sie gelten nur bis zum Neustart.
+   0020f5a0  Einmessung: %s nicht zu %s (errno %d) - Proben gelten nur bis zum Neustart.
+   0020f208  %seinmessung.txt
+   0020f5f0  %.1f %s %.6f\n
+   0020f7d8  schreiben
+
+## 00082440  FUN_180082440  size=213 strings=0
+   0022c060  Tiefensicht: Lesefaden pausiert (%s) - Rueckweg im Spielfaden, in %lu s ein frischer Kontext (Versuch %d von %d).
+   0022c160  Tiefensicht: Lesefaden gibt auf (%s, %d Neustarts) - Rueckweg wieder im Spielfaden.
+   0022db28  Lesefaden: pausiert, frischer Kontext in %lu s
+   0022db88  Lesefaden: aufgegeben (%d Neustarts)
+   0028dec0  Lesefaden: nicht gestartet
+
+## 000b7410  FUN_1800b7410  size=753 strings=0
+   00231c50  Speicher: die bisherigen Festwerte gelten weiter - Heap %llX, Weite %d. Stimmen sie nicht, liest das ESP nichts.
+   00231b60  Speicher: Messphasen - Stichprobe %lu ms, Ausrichtung %lu, Bestaetigung %lu, Verweise: Koepfe %lu, Stimmen %lu.
+   00231d50  Speicher: kein Platz fuer die Karte - die VM-Lage bleibt geraten.
+   00231ae0  Speicher: VM nicht vermessen - kein Arbeitsspeicher (%llu Byte).
+   00231de0  Speicher: Bereichstabelle voll - die Messung sieht nicht alles.
+   00231e68  Speicher: Messung in %lu ms.
+
+## 00044b30  FUN_180044b30  size=1695 strings=0
+   00210270  Waffendefinition: %llX ueber%s (%d Objekte durchsucht) - Name "%s", Kaliber "%s", Feuerrate %.0f.
+   00210190  Waffendefinition: keine Definition in %d Schritten von %llX (%d Objekte).
+   00210220  Waffendefinition: %d Definitionen erreichbar (Name, Stapelinhalt) - %s.
+   002101e0  Waffendefinition: nicht gefunden (%d Objekte).
+   002102d8  Waffendefinition: %s %s (Kette%s).
+   00210210  %s"%s" %d
+
+## 00006270  FUN_180006270  size=503 strings=0
+   001e6090  Einstellungen: Profile nicht geschrieben - %s nicht anlegbar (errno %d), %s bleibt wie sie war.
+   001e6100  Einstellungen: Profile nicht geschrieben (%s) - %s bleibt wie sie war.
+   001e0d38  Ersetzen gescheitert, Fehler %lu
+   001e0d18  Schreiben gescheitert, errno %d
+   001e6000  %sprofile.txt
+   001e60f0  %s %d %s\n
+
+## 00016170  FUN_180016170  size=1134 strings=0
+   001e8320  Overlay: Zeichengeraet nach %d Versuchen nicht wiederherzustellen - Anzeige abgeschaltet.
+   001e8270  Overlay: abgeloest - Fenster ausgeblendet, die juengere Fassung uebernimmt.
+   001e8380  Overlay: Zeichengeraet verloren - Versuch %d von %d, es neu aufzusetzen.
+   001e82c0  Overlay: Leistungsprobe - Fenster ausgeblendet.
+   001e82f0  Overlay: Leistungsprobe - Fenster wieder da.
+   001e83d0  Overlay: Zeichengeraet wieder da.
+
+## 0004ac10  FUN_18004ac10  size=2889 strings=0
+   002118a0  Zielhilfe: Aufzeichnung %s nicht anlegbar (errno %d) - neuer Versuch in einer Minute.
+   00211aa0  Zielhilfe: Aufzeichnung VOLL bei %lld MB - der Rest wird verworfen.
+   00211868  %szielhilfe_%04d-%02d-%02d_%02d%02d%02d.csv
+   00211a78  Zielhilfe: Aufzeichnung nach %s.
+   00211568  Eingerastet
+   00211558  Anfahren
+
+## 0000bb70  FUN_18000bb70  size=794 strings=0
+   001e62b0  Fraktionen: %s nicht schreibbar - die Aenderung ist nicht gespeichert.
+   001e64a0  Fraktionen: %s nicht gespeichert (%s) - die alte Liste bleibt.
+   001e0d38  Ersetzen gescheitert, Fehler %lu
+   001e0d18  Schreiben gescheitert, errno %d
+   001e6488  %s %s %02X%02X%02X\n
+   001e0d00  keine Nebendatei
+
+## 00025770  FUN_180025770  size=1907 strings=0
+   001ed430  ; Definitionstabelle geleert, die Definitionen werden neu gelesen
+   001ed3e0  Weltobjekte: Nachlernschritt %d ohne Erfolg, %.1f ms; offen: %s.
+   001ed478  Weltobjekte: nachgelernt - %s (%.1f ms); noch offen: %s%s.
+   001ed098  Zustandsworte
+
+## 00028660  FUN_180028660  size=1064 strings=0
+   001ec9a0  STEHT NICHT in der Klassentabelle (nach dem Klassenscan geladen?)
+   001ecaa8   Das Register war leer - schon in der Zone?
+   001ec980  steht in der Klassentabelle
+   001ec968  Ljava/lang/String;
+   001ebf90  collectible
+   001ebfa0  lootable
+
+## 0009e540  FUN_18009e540  size=1347 strings=0
+   00238c70  Aus: auf dem Radar immer die erste Farbe, egal ob frei zu sehen.
+   00238c10  Aus: das Radar nimmt die Farbe der Art aus dem Bild.
+   00238c48  Eigene Farbe
+   00238c58  eigenefarbe
+   001e6758  Reichweite
+   00238d08  reichweite
+
+## 000ebd30  FUN_1800ebd30  size=485 strings=0
+   0024bdc0  [imgui-error] (current settings: Assert=%d, Log=%d, Tooltip=%d)\n
+   0024be08  [imgui-error] In window '%s': %s\n
+   0024be30  In window '%s': %s
+   0024be48  (and more errors)
+   0024af90  ##Foreground
+
+## 00076230  FUN_180076230  size=972 strings=0
+   002290f8  Ansicht P%u, Projektion P%u, Ort P%u
+   00228d40  SichtGl: %s.
+   00237e70  projMatrix
+   00237e88  viewMatrix
+   00237e98  playerPos
+
+## 00078010  FUN_180078010  size=412 strings=0
+   0021c1d0  keiner von %d (%d %s, %d eigene%s)
+   0021c258  %d von %d - %s!%s -> %s
+   0021c218  Weiterleitungen
+   0021c090  Weiterleitung
+   0021c1b0  , %d unlesbar
+   0021c238  %d von %d
+
+## 00032570  FUN_180032570  size=962 strings=0
+   001efeb0  fehlt (Hoehe aus der Blockwelt)
+   001efe88  , %d Varianten (
+   001efe58  Schluessel 
+   001efe70  +0x%X, Tag 
+   001efed0  +0x%X (%d
+   001efee0  , vor %d
+
+## 0012db30  FUN_18012db30  size=1024 strings=0
+   00254570  (%.3ff, %.3ff, %.3ff, %.3ff)
+   00254388  #%02X%02X%02X%02X
+   002496c0  #%02X%02X%02X
+   00254590  (%d,%d,%d,%d)
+   00254550  0.00..1.00
+   00254560  Copy as..
+
+## 00038110  FUN_180038110  size=930 strings=0
+   001f3558  Feld #%u nicht aufgeloest
+   001f3590  null-Objekt bei Feld #%u
+   001f3578  kein Spiegel fuer %llX
+   001f3528  zu viele Schreibungen
+   001f3540  Feld #%u unaufloesbar
+   001f34d0  Stapel voll
+
+## 00028450  FUN_180028450  size=357 strings=0
+   001ec0d8  composite_sound_player
+   001ec150  sound_group_player
+   001ebf90  collectible
+   001ebfa0  lootable
+   001ec0c0  obstacle
+   001ec120  carousel
+
+## 0002fb70  FUN_18002fb70  size=456 strings=0
+   001ee3a8  StalcraftESP9+0x%llX
+   001ee3f0  %llX (kein Code)
+   001ee3c0  %ls!%s+0x%llX
+   001ee3e0  JIT-Code %llX
+   001ee3d0  %ls+0x%llX
+
+## 00030db0  FUN_180030db0  size=207 strings=0
+   001ee448  bereit (verzoegert)
+   001ee470  wartet auf Prozess
+   001ee420  vorgemerkt
+   001ee438  im Wechsel
+   001ee460  Tor-Warten
+   001ee408  angelegt
+
+## 0012cda0  FUN_18012cda0  size=3461 strings=0
+   00254388  #%02X%02X%02X%02X
+   002543a8  %02X%02X%02X%02X
+   002496c0  #%02X%02X%02X
+   002543d0  ##ColorButton
+   002543c0  %02X%02X%02X
+   002543e8  ##picker
+
+## 000d8730  FUN_1800d8730  size=4909 strings=0
+   00248e20  nichts gefunden
+   00249ab0  + %s##neu_%s_%d
+   00249b00  ##guiRahmen
+   00248eb0  Neue Karte
+   00249b20  ##spalte%d
+   00249b10  ##inhalt
+
+## 000c85b0  FUN_1800c85b0  size=5946 strings=0
+   00249778  ##schalter_%s
+   002498d0  ##textp_%s
+   00249918  ##anaus_%s
+   00249930  ##klapp_%s
+   0023f0e8  %d %s %d
+
+## 000279a0  FUN_1800279a0  size=882 strings=0
+   001ece18  ohne Namen
+
+## 000aaca0  FUN_1800aaca0  size=1820 strings=0
+   0022b760  %dx%d, alle %llu ms %s; %.0f us je Bild im Spielfaden, %u abgeholt, %u Zaun offen, %u synchron, %u abgelehnt, %u Screenshots ohne Bild
+   0022b550  Spielbild: Pixelpuffer %dx%d nicht anzulegen (Fehler 0x%X) - neuer Versuch beim naechsten Abgriff.
+   0022b888  ueber den Pixelpuffer
+   0022b738  synchron
+
+## 00076600  FUN_180076600  size=135 strings=0
+   00228e30  SichtGl: opengl32.dll noch nicht geladen - der Haken wird nachgeholt, sobald sie da ist; bis dahin bleibt die Kamera beim Speicher.
+   00228fe8  SichtGl: Haken auf den Bildwechsel steht (DR0).
+   00228f88  SichtGl: Haken auf wglSwapBuffers abgelehnt.
+   00228f38  SichtGl: wglSwapBuffers nicht gefunden.
+   00237ea8  wglSwapBuffers
+
+## 000aed80  FUN_1800aed80  size=1730 strings=0
+   0021f9e0  Klassenscan: Nachtrag - %d Adressen aus %ld Fehlgriffen, %d Klassen nachgetragen (%d mit Pool), %d verworfen, %llu ms%s.
+   0021f940  Klassenscan: nachgetragen - %s (%08X), %u Byte, %d Felder%s, Oberklasse %s.
+   0021f1d0  Klassenscan: Bereichstabelle voll (%d Bereiche) - es fehlen Bereiche.
+   0021fc40   - VERZEICHNIS VOLL, weitere Klassen fehlen
+   0021fc10   (Tabelle ohne Passung)
+
+## 00016ae0  FUN_180016ae0  size=1627 strings=0
+   001e8eb0  Klassenrollen:   die gemerkte Klasse bleibt - %s (%08X, %.3f) wertet gleich oder nur knapp besser.
+   001e8e38  Klassenrollen: %s nicht an der Form erkannt (beste %.3f).
+   001e8f18  Klassenrollen:   knapp vor %s (%08X, %.3f).
+   001e8e88  Klassenrollen: %s = %s (%08X, %.3f%s).
+   001e8e78  , in der Liste
+
+## 00060960  FUN_180060960  size=2766 strings=0
+   00214a20  Sicht: Klasse %08X ("%s") steht doch im Tiefenpuffer (%.0f m) - Sichtpruefung fuer sie wieder an.
+   002149b8  Blockwelt (Tiefenkarte nicht bereit)
+   002149f8  Sicht: Quelle gewechselt - jetzt %s.
+   002149e0  Blockwelt (Schalter)
+   002149a8  Tiefenpuffer
+
+## 00083150  FUN_180083150  size=230 strings=0
+   0022d0e0  Tiefensicht: opengl32.dll noch nicht geladen - der Haken wird nachgeholt, sobald sie da ist.
+   0022d2b0  Tiefensicht: opengl32.dll ist jetzt geladen - Haken wird nachgeholt.
+   0022d240  Tiefensicht: glUseProgram folgt im ersten Bild.
+   0022d190  Tiefensicht: Haken auf glClear steht (DR1).
+   0022d1e8  Tiefensicht: Haken auf glClear abgelehnt.
+
+## 0005cd60  FUN_18005cd60  size=717 strings=0
+   00214250  Ausrichtung: Blick %d Proben (%.2f/%.2f/%.2f/%.2f), Lauf %d Proben (%.2f/%.2f/%.2f/%.2f)
+   002142e0  Skelett: Handwahl der Ausrichtung (%s) zurueckgesetzt - die Messung gilt.
+   002142b0  Skelett: waagerechte Achsen %s (aus der %s). %s
+   00214228  Blickrichtung
+   00214238  Laufrichtung
+
+## 0007f4d0  FUN_18007f4d0  size=273 strings=0
+   0022cd50  Tiefensicht: Haken auf glUseProgram abgelehnt - naechster Versuch in %d Bildern.
+   0022ccd8  Tiefensicht: Haken auf glUseProgram steht (DR2) - %s.
+   00237e18  wglGetProcAddress
+   002387a0  glUseProgram
+   0022df10  neu lernen
+
+## 0003c550  FUN_18003c550  size=791 strings=0
+   001f4060  Mauslauscher: Rohdaten abgelehnt (%lu) - Versuch %d von %d, naechster in %lu s.
+   001f40d0  Mauslauscher: laeuft - Mauszaehler werden mitgelesen.
+   001f4000  Mauslauscher: kein Nachrichtenfenster (%lu).
+   001f4030  Mauslauscher: Rohdaten abgelehnt (%lu).
+   001f40b0  Mauslauscher: angehalten.
+
+## 000b2040  FUN_1800b2040  size=1813 strings=0
+   002306e0   davon %ld als Tod vermutet (%.0f %% der gelernten Schuesse dieser Sitzung)
+   00230648  Trefferbuch: %ld Schuesse nach Zielzustand -
+   00248b78  B %lu weg %.1f alter %ld leben %.1f\n
+   002306a0   %s %ld (%ld getroffen);
+   00248b68  PROBE_LAUT
+
+## 000b0470  FUN_1800b0470  size=679 strings=0
+   002484e0  # K <Adresse> <Nummer> <Name> <Groesse> <Instanzen> <Oberklasse> <Felder>\n
+   00248530  # F <Versatz> <Flags> <Name> <Signatur>\n
+   00248560  K %llX %08X %s %u %d %llX %d\n
+   00248580  F %X %X %s %s\n
+   002484d0  # Klassen %s\n
+
+## 00031250  FUN_180031250  size=695 strings=0
+   001efc20  Waechter: %d Eintraege gemerkt - ab jetzt wird jede Aenderung gemeldet.
+   001efbe8  Waechter: an, aber kein Eintrag zu lesen (Weg %s).
+   001efca8  Waechter: %d Eintraege, %d Aenderungen gemeldet.
+   001efc68  Waechter: %d Eintraege, 0 Aenderungen.
+   001efc98  weg, war
+
+## 00061520  FUN_180061520  size=928 strings=0
+   00214ef0  Adresse %llX: Objekt %llX, Klasse %08X (%s), Versatz +0x%X, Wert %.4f.
+   00214f38     Stufe %d: Wesen %d (Klasse %08X) zeigt ueber +0x%X darauf.
+   00214f78     Stufe %d: Objekt %llX, Klasse %08X (%s), +0x%X.
+   00214ec0  Adresse %llX: kein Objektanfang in 2 KB davor.
+   00214eb0  %sadressen.txt
+
+## 0009f300  FUN_18009f300  size=834 strings=0
+   0023e760  Die Seite Profile in der Leiste. Aus, solange du keine Profile nutzt.
+   0023e7a8  Profile anzeigen
+   0023e800  Theme anzeigen
+   0023e8d8  Debug anzeigen
+   0023e748  sys_seiten
+
+## 00130060  FUN_180130060  size=819 strings=0
+   002544b0  #%02X%02X%02X%02X\nR:%d, G:%d, B:%d, A:%d\n(%.3f, %.3f, %.3f, %.3f)
+   00254470  #%02X%02X%02X\nR: %d, G: %d, B: %d\n(%.3f, %.3f, %.3f)
+   00254518  H: %.3f, S: %.3f, V: %.3f, A: %.3f
+   002544f8  H: %.3f, S: %.3f, V: %.3f
+   00254460  ##preview
+
+## 0003a7c0  FUN_18003a7c0  size=375 strings=0
+   001f3a30  Bytecode: Methodenzensus erneuert (%s) - %d statt %d Methoden%s
+   001f39c0  Karte gewachsen, Klassen nachgetragen
+   001f3a10  , der alte Stand bleibt
+   001f39e8  Klassen nachgetragen
+   001f3a00  Karte gewachsen
+
+## 00065a80  FUN_180065a80  size=317 strings=0
+   00222a40  Liste: Anker nicht wiedergefunden (%d Kandidaten geprueft).
+   002229e8  Liste: Anker %s - %llX statt %llX%s.
+   00222e80  nach Zonenwechsel wiedergefunden
+   00222f00   (Liste gerade ohne NPCs)
+   00222ec8  aus der gemerkten Kette
+
+## 0003c3e0  FUN_18003c3e0  size=336 strings=0
+   001f44d8  Maus im Prozess NICHT angemeldet (%u Geraete gesamt)
+   001f44b0  Maus angemeldet auf %s %p, Flags 0x%lX
+   001f4470  Anmeldung nicht abfragbar (%lu)
+   001f44a0  FREMDES Fenster
+   001f4490  UNSER Fenster
+
+## 000470a0  FUN_1800470a0  size=1105 strings=0
+   00210c70  Wesenfaden %.2f ms je Durchgang bei %d Wesen
+   001e74f8  Wesenfaden: noch nicht gemessen
+   00210a80  Spielfaden: noch kein Bild
+   00210ba0  Overlay: noch kein Bild
+   00210ca0  Bildkosten: %s. %s. %s.
+
+## 000538e0  FUN_1800538e0  size=109 strings=0
+   00212398  Wesenfaden angehalten
+   00212370  Overlay versteckt
+   00212388  Tiefenkarte aus
+   002123b0  Referenz danach
+   00212360  Referenz
+
+## 0011da00  FUN_18011da00  size=1953 strings=0
+   0024aba8  *Missing Text*
+   00253e48  <Unknown>
+
+## 001033a0  FUN_1801033a0  size=373 strings=0
+   0024c690  Collapsed=%d
+   0024c6b0  LastUsed=%d
+   0024c680  Size=%i,%i
+   0024c6a0  IsChild=%d
+   0024c670  Pos=%i,%i
+
+## 000c0820  FUN_1800c0820  size=1528 strings=0
+   00249670  Frostzone
+   00249680  Neonnacht
+   00249690  Rostgrube
+   00249660  Kontrast
+   002496a0  Veilchen
+
+## 00022be0  FUN_180022be0  size=1041 strings=0
+   001ed010  Weltobjekte: Klassen an der Form gefunden - Collider %s, Weltobjekt %s, Definition %s, Matrix %s (%d Nachbarn, Matrix %d Treffer).
+   001eced0  Weltobjekte: %d Nachbarn des Colliders -
+   001ecf10   %s(%d Felder%s)
+   001ecf00  , KEINE TABELLE
+
+## 0006ab30  FUN_18006ab30  size=1678 strings=0
+   00229650  Skelett %08X: der Weg fuehrt bei allen %d Wesen zum selben Objekt %llX - das ist eine Vorlagenpose, keine lebende. Verworfen.
+   002293f0  Skelett %08X: hinter der geteilten Vorlagenpose %llX (%d Wesen, %d Knochen) keine eigene Pose je Wesen - kein Vorwaertsweg.
+   00229fa8   - SUCHBREITE UEBERGELAUFEN
+   00229fe8  (Entity selbst)
+
+## 00040c80  FUN_180040c80  size=1152 strings=0
+   0020fa30  Einmessung: %s enthaelt keine Probe - %d eingebrannte Proben gelten als Anfang (%d behalten), bis eigene geschrieben sind.
+   0020f8c0  Einmessung: %s ueber dem Deckel von %lld MB - auf den Kopf und die juengsten Zeilen gekuerzt, %lld KB statt %lld KB.
+   0020f9d0  Einmessung: %d Zeilen aus %s gelesen, %d Proben behalten (%.0f ms im Hintergrund).
+   0020f208  %seinmessung.txt
+
+## 00014030  FUN_180014030  size=191 strings=0
+   001e8600  Overlay: WDA_MONITOR abgelehnt (Fehler %lu) - neuer Versuch nach dem Aufsetzen der Grafik, dann alle 10 s, hoechstens %d.
+   001e8680  Overlay: WDA_MONITOR auch im %d. Versuch abgelehnt (Fehler %lu) - das Overlay bleibt in Aufnahmen sichtbar.
+   001e8560  Overlay: aus Aufnahmen ausgeschlossen (WDA_MONITOR - erscheint dort schwarz).
+   001e85b0  Overlay: aus Aufnahmen ausgeschlossen (WDA_MONITOR) - im %d. Versuch.
+
+## 000b3b30  FUN_1800b3b30  size=1757 strings=0
+   00230350  Trefferbuch: Schreibfehler in der Schussdatei nach %ld Zeilen - es wird weiter gelernt, aber nichts mehr geschrieben.
+   00230590  Trefferbuch: Datei VOLL bei %ld Zeilen - es wird weiter gelernt, aber nichts mehr geschrieben.
+   00230240  Trefferbuch: %s nicht anlegbar (errno %d) - Schuesse werden gelernt, aber nicht geschrieben.
+   00248a58  %streffer_%04d-%02d-%02d_%02d%02d%02d.csv
+
+## 00058df0  FUN_180058df0  size=659 strings=0
+   00212f50  Wesen: Ankerklasse %s aus wesen_klasse.txt steht nicht im Klassenverzeichnis - die Nummer der Datei (%08X) bleibt.
+   00212ef0  Wesen: Ankerklasse %s aus wesen_klasse.txt - Nummer %08X in diesem Start (Datei %08X).
+   00212d88  %swesen_klasse.txt
+   00212d78  # Ankerklasse 
+
+## 00082e00  FUN_180082e00  size=662 strings=0
+   0022bed0  Tiefensicht: Welt-Bildspeicher %d - Tiefe %d Bit, Stencil %d Bit, %s, %d Abtastungen -> Format 0x%X.
+   0022be10  Tiefensicht: Welt-Bildspeicher %d hat keinen lesbaren Tiefenanhang - Format bleibt geraten.
+   0022dae8  Fliesskomma
+   0022db08  Festkomma
+
+## 000619a0  FUN_1800619a0  size=514 strings=0
+   00215210  %02d:%02d:%02d.%03d  Kamera: GL Ort %.7f/%.7f/%.7f Gier %.3f Nick %.3f | aus der sechsten Fassung
+   00215200  %skamera.txt
+   00215278  GetLastError
+   002151f0  werkzeuge
+
+## 0001eb40  FUN_18001eb40  size=1993 strings=0
+   001eb280  Nummer %d = Leben, %d = Hoechstleben; %d Wesen, %d/%d verschiedene Werte, Wertung %lld gegen %lld
+   001eb230  kein Urteil - zwei Paare gleichauf (Nummern %d/%d, Wertung %lld)
+   001eb108  zu wenige Ablesungen (%d Nummern, %d Wesen)
+   001eb138  %sNr%d: %dW/%dv
+
+## 0006c800  FUN_18006c800  size=514 strings=0
+   00229d10  Skelett %08X: gemerkter Halter %s steht nicht im Klassenverzeichnis - Suche ueber alle Bewerber.
+   00229bf0  Skelett %08X: nur %d Wesen dieser Klasse - zu wenig fuer den Rueckwaertsweg.
+   00229de0  Skelett %08X: keine Halterklasse - nichts zeigt auf zwei dieser Wesen.
+   00229c90  Skelett %08X: gemerkter Halter %08X (%s) wird zuerst probiert.
+
+## 000836d0  FUN_1800836d0  size=167 strings=0
+   0022d0e0  Tiefensicht: opengl32.dll noch nicht geladen - der Haken wird nachgeholt, sobald sie da ist.
+   0022d240  Tiefensicht: glUseProgram folgt im ersten Bild.
+   0022d190  Tiefensicht: Haken auf glClear steht (DR1).
+   0022d1e8  Tiefensicht: Haken auf glClear abgelehnt.
+
+## 00062d70  FUN_180062d70  size=925 strings=0
+   00215440  Skelett: Tierpose der Klasse %08X - Versatz der Wurzeldrehung zur Gier im Mittel %.0f Grad.
+   00215360  im Rahmen der Entity (wird um die Gier gedreht)
+   00215338  in Weltausrichtung (wird NICHT gedreht)
+   00215318   (fester Versatz zur Gier)
+
+## 00008c30  FUN_180008c30  size=3318 strings=0
+   001e75c0  Anzeige: Aufnahme laeuft - Bild bleibt leer (%ld Abgriffe seit Start, letzter vor %ld ms).
+   001e6670  Protokollsprache: %d Formatstrings ohne englischen Eintrag seit dem Start.
+   001e61b0  Anzeige: Menueumbau nicht abgelegt (%s).
+   001e7590  VERDECKT
+
+## 000feb10  FUN_1800feb10  size=676 strings=0
+   0024b980  SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> filtered as potential char input\n
+   0024b930  SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> always, no register\n
+   0024b9e0  SetShortcutRouting(%s, flags=%04X, owner_id=0x%08X) -> score %d\n
+   0024ba28  --> granting current route\n
+
+## 0001b5d0  FUN_18001b5d0  size=218 strings=0
+   001ea900  Fraktion aus dem Speicher: eigene Seite "%s", Eintrag %u an Platz %d, %d Lesungen%s.
+   001ea890  Fraktion: noch kein Weg - braucht die eigene Figur in der Wesenliste.
+   001ea8d8  , ueber ein Zwischenobjekt
+   001ea728  noch unbekannt
+
+## 0003e950  FUN_18003e950  size=1047 strings=0
+   001f4d30  Rueckstoss: %s%s, Staerke %.0f %%%s, Schwelle %.2f Grad, Deckel %.1f Grad.
+   001f4ce0   (Humanize: je Salve gestreut)
+   001f4d08   (allein, ohne Zielhilfe)
+   001f4cc8  schwelle
+
+## 0001e740  FUN_18001e740  size=1014 strings=0
+   001eb310  Leben: Nummernsuche mit Wertfeld +0x%X an %d Wesen, %d Ablesungen - %s.
+   001eb358  Leben: Eintraege - %s
+   001eb2e8  entschieden
+   001eb2f8  kein Urteil
+
+## 00025480  FUN_180025480  size=328 strings=0
+   001eccc0  Weltobjekte: %s nicht geschrieben (%s) - die alte Datei bleibt.
+   001e0d38  Ersetzen gescheitert, Fehler %lu
+   001e0d18  Schreiben gescheitert, errno %d
+   001e0d00  keine Nebendatei
+
+## 0007bd70  FUN_18007bd70  size=642 strings=0
+   0021dfd0  HwBp: Fadenliste ohne Auskunft - Debug-Register nicht verteilt.
+   0021e058  HwBp: Debug-Register auf %d von %d Faeden aufgefrischt%s%s.
+   0021e988   (kein Zugriff auf einige)
+   0021e9c0   (Fadenliste gekappt)
+
+## 0007d1b0  FUN_18007d1b0  size=1480 strings=0
+   0021ecc0  Kerne: eine Kernklasse (%d Kerne, %d logische) - keine Bindung
+   0021eae8  Kerne: keine Auskunft vom System - keine Bindung
+   00238340  Kerne: nicht gemessen
+
+## 0005d810  FUN_18005d810  size=787 strings=0
+   00214498  Wesen: Gierzelle +0x%X gewaehlt (%d Kandidaten; %s)%s.
+   00214470   - noch ohne Beleg, wird nicht gemerkt
+   00214420  unter %d Wesen lesbar, nicht messbar
+   00214448  %d verschiedene Werte an den Wesen
+
+## 000b7e50  FUN_1800b7e50  size=345 strings=0
+   00216610  Monitor: Abfragen bisher - %s  EnumDisplayMonitors=%ld
+   00248be8  SM_CXSCREEN
+   00248bf8  SM_CYSCREEN
+   00248cb0  %s%s=%ld
+
+## 00022370  FUN_180022370  size=293 strings=0
+   001ecd40  # Alle bisher gesehenen Objektsorten, eine je Zeile:\n
+   001ecd78  # <Typ>\t<1 an / 0 aus>\t<Name>\t<Typwort>\n
+   001ecca8  %ssorten.txt
+   001ecda8  %u %d %s %s\n
+
+## 00002ed0  FUN_180002ed0  size=1056 strings=0
+   001d7a20  --- %ld Zeile(n) nicht oder nur halb geschrieben
+   001d79e8  --- weiter in Teil %d: %s_teil%d.txt
+   001d79d0  %02d:%02d:%02d.%03d  
+   001d7a10  %s_teil%d.txt
+
+## 00131b70  FUN_180131b70  size=1739 strings=0
+   002546a0  [selection] EndMultiSelect: Reset RangeSrcItem.\n
+   002546d8  [selection] EndMultiSelect: Reset NavIdItem.\n
+   00254678  EndMultiSelect() FocusScope mismatch!
+   00254708  EndMultiSelect
+
+## 000ffaf0  FUN_1800ffaf0  size=223 strings=0
+   0024ad90  Clipper: Step(): computed ItemsHeight: %.2f.\n
+   0024ad60  Clipper: Step(): inside frozen table row.\n
+   0024adc0  Clipper: Step(): display %d to %d.\n
+   0024ade8  Clipper: Step(): End.\n
+
+## 00101810  FUN_180101810  size=2022 strings=0
+   0024ba50  [io] LockWheelingWindow() "%s"\n
+
+## 00039700  FUN_180039700  size=528 strings=0
+   001f35b0  Mischer %02X[%02X] unbekannt
+   001f35d0  Mischglied %u
+   001f34d0  Stapel voll
+   001f34e0  Stapel leer
+
+## 0006d650  FUN_18006d650  size=110 strings=0
+   0022aa58  getauscht und gespiegelt
+   00219660  wie gelesen
+   0022aa38  gespiegelt
+   00219648  getauscht
+
+## 000d3620  FUN_1800d3620  size=1018 strings=0
+   00249a98  ##anker_%s_%d_%d
+   00248e90  hierher, unten
+   00248e68  hierher, oben
+   00249a58  gui_karte
+
+## 000d9a60  FUN_1800d9a60  size=1356 strings=0
+   00249ac0  ##zeilengriff_%s
+   00249a68  gui_zeile
+
+## 00077020  FUN_180077020  size=1395 strings=0
+   00237ea8  wglSwapBuffers
+   00237ff0  opengl32.dll
+
+## 00077a60  FUN_180077a60  size=1015 strings=0
+   00237ea8  wglSwapBuffers
+   00237ff0  opengl32.dll
+
+## 00008510  FUN_180008510  size=915 strings=0
+   001e66e0  DO NOT ENTER:
+   001e66f0  NICHT HINEIN:
+   001e6700  %s %s  %.1f m
+   001e66c0  GET OUT!
+
+## 000e1820  FUN_1800e1820  size=544 strings=0
+   0024abc8  imgui_log.txt
+   0024abb8  imgui.ini
+
+## 00020970  FUN_180020970  size=282 strings=0
+   001ec300  Brandstelle
+   001ec318  Sprungfeder
+   001ec328  Verseuchung
+   001ec2d0  Karussell
+
+## 000d3eb0  FUN_1800d3eb0  size=845 strings=0
+   00249a58  gui_karte
+   00249a68  gui_zeile
+   00249a88  ##ziel_%s
+
+## 00020ab0  FUN_180020ab0  size=181 strings=0
+   001e6b18  Anomalie
+   001ec120  carousel
+
+## 0013f0c0  FUN_18013f0c0  size=1151 strings=0
+   00254c68  POSITION
+   00254c78  TEXCOORD
+
+## 00020300  FUN_180020300  size=507 strings=0
+   001eb080  Leben: Felder fehlen (Eintrag Kennung %u Wert %u Besitzer %u, Waechter Liste %u, ArrayList size %u elementData %u, Float value %u).
+   001ead80  Ljava/util/List;
+   001ea5d8  elementData
+
+## 0001cd90  FUN_18001cd90  size=628 strings=0
+   001eaa50  Haltung: Weg steht - Entity +0x%X -> Enum (Klasse %u), %d von %d NPCs lesbar: FRIENDLY %d, NEUTRAL %d, AGGRESSIVE %d, DEFAULT %d.
+   001ea9f0  Haltung: kein Feld, hinter dem bei genug NPCs eine Haltung steht (bestens %d von %d bei +0x%X).
+   001ea9a8  Haltung: nur %d NPC in der Liste - zu wenige zum Lernen.
+
+## 0001d080  FUN_18001d080  size=375 strings=0
+   001eabb0  Haltung: der bekannte Weg +0x%X traegt weiter (%d von %d NPCs lesbar: FRIENDLY %d, NEUTRAL %d, AGGRESSIVE %d, DEFAULT %d).
+   001eab40  Haltung: der bekannte Weg +0x%X traegt an den NPCs hier nicht mehr (%d von %d lesbar) - es wird neu gelernt.
+   001eaae0  Haltung: nur %d NPC in der Liste - der bekannte Weg +0x%X bleibt ungeprueft stehen.
+
+## 00040ab0  FUN_180040ab0  size=451 strings=0
+   0020f430  Einmessung: keine eigene Datei (%s) - %d eingebrannte Proben gelten als Anfang (%d behalten), bis eigene geschrieben sind.
+   0020f4b0  Einmessung: %s wird im Hintergrund gelesen - bis dahin gelten %d eingebrannte Proben (%d behalten).
+   0020f208  %seinmessung.txt
+
+## 00067200  FUN_180067200  size=312 strings=0
+   00222ac0  Liste: keine Wurzel - kein statisches Feld zeigt auf den Anker %llX; nach einer Speicherbereinigung bleibt die Heap-Suche.
+   00222bb0  Liste: Wurzel des Ankers - statisches Feld +0x%X im Spiegel der Klasse %s%s.
+   00222f40   (seine eigene)
+
+## 00069ca0  FUN_180069ca0  size=423 strings=0
+   002292f0  Skelett: Posenklasse %s (%08X), %d Posenhalter mit deklariertem Posenfeld (z. B. %s), Vektoren +0x%X, Drehungen +0x%X%s.
+   00229f58   - Posenfelder UNBEKANNT, Formsuche
+   00237508  %s +0x%X
+
+## 00120c60  FUN_180120c60  size=1308 strings=0
+   00253ca0  TableSetupColumn(): can only specify width/weight if sizing policy is set explicitly in either Table or Column.
+   00253db0  [table] Reconcile columns for table 0x%08X\n
+   00253de0  [table] - old %d -> new %d "%s"\n
+
+## 00076b70  FUN_180076b70  size=406 strings=0
+   0021beb0  Fremdhaken: %d eigene IAT-Eintraege (unsere Haken, je importierendem Modul einer) - erwartet, nicht gezaehlt.
+   0021bfe8  Fremdhaken: %s!%s - %s (%02X %02X %02X %02X %02X) -> %s
+   0021bf88  Fremdhaken: %s importiert %s!%s - %s -> %s
+
+## 000af640  FUN_1800af640  size=571 strings=0
+   0021eeb0  Klassenscan: keine Pool-vtable gefunden (bester Kandidat %d von %d Klassen bestaetigt, %llu MB durchsucht).
+   0021ef80  Klassenscan: Pool-vtable %p, von %d der %d Proben bestaetigt%s.
+   0021fad8   (die erwartete Stelle in jvm.dll)
+
+## 00066d90  FUN_180066d90  size=689 strings=0
+   00222d00  Liste: Verwalter %llX direkt (%d von %d mit Liste) - %d Wesen in der Naehe, groesste Liste %d Wesen%s.
+   00222c50  Liste: kein Verwalter mit Wesen in der Naehe (%d Instanzen, groesste Liste %d Wesen).
+   00223038  , traegt die eigene Figur an der Kamera
+
+## 0005f0d0  FUN_18005f0d0  size=2647 strings=0
+   00214650  Skelett: Gerippe der Mutantenklasse %08X (%s) endgueltig - Kopf %d, aus %d Lesungen, Bewegung %.2f m.
+   002145f0  Skelett: Lesung der Mutantenklasse %08X (%s) verworfen - %s (%d bisher, %d genommen).
+   002146c0   (vorlaeufig: stand still, nur nach Naehe - neu, sobald es sich bewegt)
+
+## 00070190  FUN_180070190  size=786 strings=0
+   002182e0  Ausruestung: nachgelernt - Kennungen %s, gezogene Waffe %s (Kennung %u), an %d Spielern, %.1f ms.
+   002183a0  Ausruestung: Nachlernen ohne Ergebnis, %.1f ms (%d in Folge).
+   00218560  gefunden
+
+## 000aa9f0  FUN_1800aa9f0  size=405 strings=0
+   0022b2e0  Spielbild: glReadPixels %dx%d %s abgelehnt (Fehler 0x%X, %u mal seit Start) - Bild verworfen.
+   0022b708  in den Pixelpuffer
+   0022b738  synchron
+
+## 00045eb0  FUN_180045eb0  size=1226 strings=0
+   00210900  Enums: %d nachgetragene Klassen, %d Konstanten im Heap, %d mit Namen aufgenommen%s
+   00210810   - ACHTUNG: Konstantenplatz voll
+   00210898  java/lang/Enum
+
+## 000ad790  FUN_1800ad790  size=1124 strings=0
+   0021f6f0  Instanzen: kein Speicher fuer die Klassenmaske (%llu Byte) - Zaehlung entfaellt.
+   0021f670  Instanzen: eine Zaehlung laeuft schon - diese entfaellt.
+   0021f798  Instanzen gezaehlt: %lld Objekte in %llu s.
+
+## 00130a00  FUN_180130a00  size=213 strings=0
+   00254620  [selection] %s: Request: SetRange %I64d..%I64d (0x%I64X..0x%I64X) = %d (dir %d)\n
+   002545e8  [selection] %s: Request: SetAll %d (= %s)\n
+   002545d8  SelectAll
+
+## 000835e0  FUN_1800835e0  size=145 strings=0
+   0022bb30  Tiefensicht: Rohformat %s nach %lu s Pause erneut abgelehnt - bleibt bei Float.
+   0022da00  24/8 roh
+   0022da20  uint roh
+
+## 00061430  FUN_180061430  size=75 strings=0
+   00214b50  Sicht: Quelle %s; %ld mal frei ohne Tiefe seit Start (Wesen nicht im Puffer).
+   00214b40  Tiefenkarte
+   002121f0  Blockwelt
+
+## 000e70b0  FUN_1800e70b0  size=931 strings=0
+   0024c5d0  [dragdrop] BeginDragDropSource() DragDropActive = true, source_id = 0x%08X%s\n
+   0024c598  ##Tooltip_Hidden
+   0024c5c0   (EXTERN)
+
+## 0010b550  FUN_18010b550  size=301 strings=0
+   002539d0  [font] Texture #%03d: update %d regions, texid=0x%I64X, backend_data=0x%I64X\n
+   00253980  [font] Texture #%03d: destroy %dx%d, texid=0x%I64X, backend_data=%p\n
+   00253950  [font] Texture #%03d: create %dx%d\n
+
+## 000b9930  FUN_1800b9930  size=482 strings=0
+   00216b30  Abgriff: %s nur teilweise geschrieben (Fehler %lu) - Datei wieder geloescht.
+   00216aa0  Abgriff: %s nicht schreibbar (Fehler %lu).
+   00216af8  Abgriff abgelegt: %s
+
+## 000f4160  FUN_1800f4160  size=3111 strings=0
+   0024c380  [nav] NavInitRequest: ApplyResult: NavID 0x%08X in Layer %d Window "%s"\n
+   0024b120  #COLLAPSE
+
+## 00066940  FUN_180066940  size=890 strings=0
+   00222f80  Liste: Verwalter %llX - %d Eintraege, %d Wesen in der Naehe, Ich:%s%s
+   00222f60  (an der Kamera)
+   00223018   <- die der DLL
+
+## 000f2c50  FUN_1800f2c50  size=1046 strings=0
+   0024c4d0  [nav] NavMoveRequest: result NavID 0x%08X in Layer %d Window "%s"\n
+   0024c468  [nav] NavMoveSubmitted but not led to a result!\n
+   0024c4a0  [focus] NavMoveRequest: SetNavWindow("%s")\n
+
+## 0011c600  FUN_18011c600  size=2236 strings=0
+   00253c20  EndTable() call should only be done while in BeginTable() scope!
+   00253c68  Mismatching PushID/PopID!
+   00253c88  Too many PopItemWidth!
+
+## 000255d0  FUN_1800255d0  size=295 strings=0
+   001eccc0  Weltobjekte: %s nicht geschrieben (%s) - die alte Datei bleibt.
+   001ecd18  Nebendatei nicht anlegbar, errno %d
+   001ecd08  Pfad zu lang
+
+## 000ad290  FUN_1800ad290  size=547 strings=0
+   0021ed40  Klassenscan: Nachzug bei Bedarf - %s (%u Byte, %llu ms): %s.
+   0021fb80  passende Tabelle im Index gefunden
+   0021fbd0  keine passende Tabelle im Index
+
+## 00046570  FUN_180046570  size=153 strings=0
+   00210858  Enums: %d Klassen, %d Konstanten im Heap, %d mit Namen%s%s
+   00210810   - ACHTUNG: Konstantenplatz voll
+   00210838   - ACHTUNG: Klassenplatz voll
+
+## 0000f660  FUN_18000f660  size=364 strings=0
+   001e72c0  Lebenspunkte nicht lesbar - Treffer werden nicht erkannt
+   001e7268  noch kein Durchgang des Wesenfadens
+   001e7248  kein Stand vom Wesenfaden
+
+## 000f4fd0  FUN_1800f4fd0  size=2052 strings=0
+   0024c428  [nav] NavMoveRequest: clamp NavRectRel for gamepad move\n
+   0024c3f0  [nav] NavInitRequest: from move, window "%s", layer=%d\n
+   0024c3d0  [nav] NavMoveRequestForward %d\n
+
+## 000028f0  FUN_1800028f0  size=513 strings=0
+   001d7998  Bericht: Unterordner "%s" %s - Dateien gehen nach %s.
+   001d7960  hat keinen Platz mehr in der Tabelle
+   001d7988  nicht anlegbar
+
+## 001224a0  FUN_1801224a0  size=899 strings=0
+   00253d10  Call should only be done while in BeginTable() scope!
+   00253d78  TableSetupColumn(): need to call before first row!
+   00253d48  TableSetupColumn(): called too many times!
+
+## 0007c100  FUN_18007c100  size=264 strings=0
+   0021e7b0  HwBp: DR%d steht auf %p, Prolog gesichert: %s
+   0021e738  HwBp: DR%d liegt ausserhalb von 0-2.
+   0021e780  HwBp: Nicht gestartet.
+
+## 00064280  FUN_180064280  size=148 strings=0
+   0022fa70  Knochen weiter als die Tiergrenze vom ersten
+   0022fa38  Koordinate nicht endlich
+   0022fa18  keine Knochen
+
+## 00006a50  FUN_180006a50  size=621 strings=0
+   001e5fd0  Einstellungen: Voreinstellung "%s" geladen.
+   001e5fb0  Voreinstellung "%s" geladen
+   001e5f70  %ssettings_%s.json
+
+## 00006f30  FUN_180006f30  size=726 strings=0
+   001e5fd0  Einstellungen: Voreinstellung "%s" geladen.
+   001e5fb0  Voreinstellung "%s" geladen
+   001e5f70  %ssettings_%s.json
+
+## 0002af40  FUN_18002af40  size=686 strings=0
+   001ede88  Anomaliebremse: %.1f m zum Rand, %s%s%s.
+   0028d3e0  Anomaliebremse: nichts getan.
+   001ede68  , stoesst nach 
+
+## 000eaa40  FUN_1800eaa40  size=926 strings=0
+   0024b158  Must call EndPopup() and not End()!
+   0024b180  Must call EndChild() and not End()!
+   0024b138  Calling End() too many times!
+
+## 000a9010  FUN_1800a9010  size=737 strings=0
+   00241c38  Notiz: was dieses Profil einstellt
+   00248038  ##notizklick
+
+## 00029490  FUN_180029490  size=377 strings=0
+   001edb18  nicht gemessen (kein Bezugspunkt)
+   001edb58  Weltobjekte: noch nicht gelernt
+   001edb40  %d ausser Reichweite
+
+## 0007c560  FUN_18007c560  size=340 strings=0
+   0021e880  HwBp: DR%d Prolog veraendert!
+   0021e8c0    erwartet: %s
+   0021e8e0    aktuell:  %s
+
+## 0002fa30  FUN_18002fa30  size=315 strings=0
+   001ef7e0  Bilder %u, seit %.1f s keins
+   001ef7c8  noch kein Bildwechsel
+   001ef800  Bilder %u (%.0f/s)
+
+## 00062c10  FUN_180062c10  size=205 strings=0
+   002152a0  %stextfelder_spieler.txt
+   00215288  Textfelder untersuchen
+   002152c0  %stextfelder_npc.txt
+
+## 000e7cc0  FUN_1800e7cc0  size=471 strings=0
+   0024c0f0  ##Tooltip_DragDrop_%02d
+   0024c108  ##Tooltip_%02d
+
+## 00077e60  FUN_180077e60  size=386 strings=0
+   0021c160  wir selbst (Trampolin)
+   0021c190  wir selbst
+   0017adb0  unbekannt
+
+## 000d1690  FUN_1800d1690  size=416 strings=0
+   00248f00  Kennung schon vergeben
+   00248ed0  geschlossene Liste
+   00248f28  unbekannte Karte
+
+## 000f6a60  FUN_1800f6a60  size=616 strings=0
+   0024c560  ##NavWindowingOverlay
+   0024aba8  *Missing Text*
+   0024c550  ##MainMenuBar
+
+## 000180e0  FUN_1800180e0  size=694 strings=0
+   001e8cb8  %sklassen_rollen.txt
+   001e8cd8  %31s %31s %d %u %n
+   001e8c48  verwalter
+
+## 000183a0  FUN_1800183a0  size=841 strings=0
+   001e8cb8  %sklassen_rollen.txt
+   001e8e20  %s %s %d %u
+   001e8c48  verwalter
+
+## 0004f5e0  FUN_18004f5e0  size=895 strings=0
+   00211138  Mutanten abgewaehlt
+   00211150  Art abgewaehlt
+   001e9708  verdeckt
+
+## 000778e0  FUN_1800778e0  size=376 strings=0
+   0021c060  Fremdhaken: %s - %s
+   0021c288  geaendert
+   0021c2a0  geprueft
+
+## 0012fde0  FUN_18012fde0  size=639 strings=0
+   002545b0  ##previewing_picker
+   002545a0  ##selectable
+   002545c8  Alpha Bar
+
+## 00021230  FUN_180021230  size=593 strings=0
+   001ec968  Ljava/lang/String;
+   001ecf28  Ljava/util/Map;
+   001ecf38  Ljava/util/Set;
+
+## 000d4200  FUN_1800d4200  size=3846 strings=0
+   00249ae8  ##kartenklapp_%s
+   00249ad8  kopfwahl_%s
+   00249a68  gui_zeile
+
+## 0000b7b0  FUN_18000b7b0  size=956 strings=0
+   001e6260  %*s %*s %15s
+   001e6240  %31s %63s
+   001e6270  %2x%2x%2x
+
+## 0001a480  FUN_18001a480  size=604 strings=0
+   001e94b8  (zugeordnet)
+   001e94a8  (abbild)
+   001e94c8  (privat)
+
+## 000285d0  FUN_1800285d0  size=103 strings=0
+   001ece28  Sammelobjekt
+   001ece58  Sonstiges
+   001e6b18  Anomalie
+
+## 00088e90  FUN_180088e90  size=2498 strings=0
+   00238bb8  item.%s.name
+   00238b90  :artefact/
+   00238bc8  Artefakt
+
+## 000da2b0  FUN_1800da2b0  size=1639 strings=0
+   00249b58  themaknoepfe
+   0023e948  speichern
+   00249b48  ##waehlen
+
+## 00091a60  FUN_180091a60  size=597 strings=0
+   00247fe0  overlayrate
+   00247fd0  spielrate
+
+## 000bf060  FUN_1800bf060  size=925 strings=0
+   002496b0  Neues Theme
+
+## 000c2840  FUN_1800c2840  size=806 strings=0
+   00249868  filterzeile
+   00249878  ##filter
+
+## 000c2b70  FUN_1800c2b70  size=1179 strings=0
+   002498c0  %s##nein_%s
+   002498b0  %s##ja_%s
+   002498a0  frage|%s
+
+## 000d6c50  FUN_1800d6c50  size=2996 strings=0
+   00249a20  ##pille_%s
+   00249a30  gui_pille
+
+## 000d7810  FUN_1800d7810  size=3672 strings=0
+   00249a00  ##seite_%s
+   00249a10  gui_seite
+
+## 0012e0a0  FUN_18012e0a0  size=7479 strings=0
+   00254440  ##original
+   00254420  ##current
+   00254430  Original
+
+## 001002b0  FUN_1801002b0  size=1818 strings=0
+   0024bb88  Processed
+   0024bb98  Remaining
+
+## 0005d250  FUN_18005d250  size=433 strings=0
+   002144d0  Wesen: Gierzelle +0x%X traegt den Winkel nur an der eigenen Figur (%d verschiedene Werte an den Wesen) - gesperrt, Blick wird neu gelernt.
+   00214560  Wesen: Gierzelle +0x%X an den Wesen bestaetigt (%d verschiedene Werte) - wird gemerkt.
+
+## 0003ffb0  FUN_18003ffb0  size=1652 strings=0
+   0020f830  Einmessung: %d Proben in %d Sichtfeldern, davon %d waagerecht und %d senkrecht bei Sichtfeld %.0f -> %.4f / %.4f Grad je Zaehler.
+   0028d680  Einmessung: noch keine Proben gesammelt.
+
+## 0003fd60  FUN_18003fd60  size=592 strings=0
+   0020f320  Einmessung: auf den gelesenen Stand umgeschaltet - %d Proben statt %d; von %d waehrend des Lesens angehaengten %d nachgezogen%s.
+   0020f2f0   (Ring voll, die aeltesten fehlen)
+
+## 00041320  FUN_180041320  size=373 strings=0
+   0020f520  Einmessung: die Datei wurde von aussen geaendert - wird im Hintergrund neu gelesen, bis dahin gelten die %d Proben, die stehen.
+   0020f208  %seinmessung.txt
+
+## 000291d0  FUN_1800291d0  size=389 strings=0
+   001ec4c0  Weltobjekte: keine Welt mit dem Verwalter %llX oder der eigenen Figur %llX in ihrer Liste (%d Kandidaten, Kette %d Glieder).
+   001ec480  Weltobjekte: Welt %llX ueber den Heap gefunden (%d Kandidaten).
+
+## 00006030  FUN_180006030  size=572 strings=0
+   001e6010  Einstellungen: %s nicht lesbar (errno %d) - Notizen und Tasten der Profile bleiben unangetastet, bis sie sich lesen laesst.
+   001e6000  %sprofile.txt
+
+## 0007a5a0  FUN_18007a5a0  size=275 strings=0
+   00238160  fenster;art;ms;quelle;dx;dy;tasten;eigen_dx;eigen_dy;sichtfeld;kam_gier;kam_nick;ziel_abstand_px;ziel_m;ziel_kennung;lage\n
+   00238130  %smausbahn_%04d-%02d-%02d_%02d%02d%02d.csv
+
+## 0002fd40  FUN_18002fd40  size=609 strings=0
+   001ef180  Waechter: VEH seit dem Befund: +%ld Aufrufe, +%ld Einzelschritte, Treffer DR0-3 +%ld/+%ld/+%ld/+%ld, +%ld ohne Treffer%s.
+   001ef150   - DER HANDLER SIEHT DIE SCHLEIFE NICHT
+
+## 0008bb30  FUN_18008bb30  size=2918 strings=0
+   0021ce00  Gegenstaende: Stapel = Klasse %s (%08X), %d Schritte vom Objekt; Getter %llX liefert %s (%d Getter, %d Klassen befragt).
+   0021cf00  Gegenstaende: kein Stapel an Objekten der Klasse %s - %d Klassen befragt, keine liefert eine Definition.
+
+## 0003b030  FUN_18003b030  size=421 strings=0
+   001f3e10  Ortsbytecode: Klasse %08X, X Getter %llX +%llX (%d/%d), Y Getter %llX +%llX (%d/%d), Z Getter %llX +%llX (%d/%d), %u ms
+   001f3de0  Ortsbytecode: kein Profil (%s, %u ms)
+
+## 000b9d50  FUN_1800b9d50  size=685 strings=0
+   00216df0  Abgriff: das gerenderte Spielbild eingesetzt (%dx%d nach %d,%d %dx%d, %d Zeilen). Der Bildschirm wurde nicht gelesen.
+   00216d60  Abgriff: noch kein Spielbild vorhanden - das Ziel bleibt schwarz.
+
+## 000411d0  FUN_1800411d0  size=332 strings=0
+   0020f3b0  Einmessung: %s wurde von aussen geloescht - %d Proben verworfen, %d eingebrannte gelten als Anfang (%d behalten).
+   0020f208  %seinmessung.txt
+
+## 0006a130  FUN_18006a130  size=828 strings=0
+   00229150  Skelett: Halterklasse %08X hat mehr als %d Instanzen - Wesen dahinter bekommen keinen Rueckwaertsweg.
+   00229230  Skelett: Halterliste voll (%d Plaetze ueber %d Klassen) - weitere Halter fehlen.
+
+## 0005db30  FUN_18005db30  size=535 strings=0
+   00214170  Skelett: Hochachse %d (Kopf %.2f m ueber der Wurzel; Summen %.2f/%.2f/%.2f je Lesung), vorher %d.
+   002141e0  Skelett: Handwahl der Hochachse (%d) zurueckgesetzt - die Messung gilt.
+
+## 0010e3e0  FUN_18010e3e0  size=340 strings=0
+   00253a80  stbtt_InitFont(): failed to parse FontData. It is correct and complete? Check FontDataSize.
+   00253a20  stbtt_GetFontOffsetForIndex(): FontData is incorrect, or FontNo cannot be found.
+
+## 0001fca0  FUN_18001fca0  size=761 strings=0
+   001eb8e0  Leben: an Klasse %s kein Feld %s gefunden - ihre Wesen bleiben ohne Lebenspunkte%s.
+   001eb8a8   (Klassentabelle voll, hoechstens einmal je Minute)
+
+## 0000e8c0  FUN_18000e8c0  size=89 strings=0
+   001e7620  Steuerfaden lief nicht an (Fehler %lu) - Tasten und Nachholen der GL-Haken fehlen.
+   001e7678  Steuerfaden laeuft - unabhaengig von der Anzeige.
+
+## 000280b0  FUN_1800280b0  size=704 strings=0
+   001ecdc0  # Abgeschaltete Objektsorten, eine je Zeile. Wird beim Schalten neu geschrieben.\n
+   001ecc90  %ssorten_aus.txt
+
+## 000b0a00  FUN_1800b0a00  size=155 strings=0
+   0021f130  Klassenscan: Tabellenindex - %d Kandidaten (%llu MB durchsucht, %llu ms)%s.
+   0021fb28   - LISTE VOLL, weitere Tabellen fehlen
+
+## 00053610  FUN_180053610  size=89 strings=0
+   002120e0  Wesen: Faden NICHT gestartet (GetLastError %lu) - keine Wesen, keine Orte.
+   00212130  Wesen: Faden gestartet.
+
+## 00046380  FUN_180046380  size=462 strings=0
+   002108b0  Enums: java/lang/Enum fehlt - das Klassenverzeichnis ist unvollstaendig
+   00210898  java/lang/Enum
+
+## 0007c350  FUN_18007c350  size=180 strings=0
+   0021e1e0  HwBp: Kettenwache aus - der Listeneintrag hat nicht die erwartete Form.
+   0021e278  HwBp: Kettenwache aus - kein Listenkopf in ntdll gefunden.
+
+## 00072ba0  FUN_180072ba0  size=853 strings=0
+   002195b0  Blockwelt: kein Koordinatenpaar in %d int-Feldern von %d Instanzen -
+   00237d90   +0x%X:%d(%d..%d)
+
+## 0010c810  FUN_18010c810  size=1032 strings=0
+   00253890  [font] Texture #%03d: resize+repack %dx%d => Texture #%03d: %dx%d\n
+   002538d8  [font] Texture #%03d: resize failed. Will grow.\n
+
+## 000ac270  FUN_1800ac270  size=523 strings=0
+   0021de70  Heap: Karte mit %d Bereichen, %.0f MB; Durchlaeufe auf %d Faeden.
+   0021ddf0  Heap: Bereichstabelle voll - alles dahinter faellt durch.
+
+## 000e30b0  FUN_1800e30b0  size=852 strings=0
+   0024c620  [dragdrop] AcceptDragDropPayload(): 0x%08X: payload delivery\n
+   0024af90  ##Foreground
+
+## 00123310  FUN_180123310  size=6177 strings=0
+   00253bd8  [table] 0x%08X RefScale %.3f -> %.3f, scaling width by %.3f\n
+   00253e38  ##ContextMenu
+
+## 000fd970  FUN_1800fd970  size=485 strings=0
+   0024af18  SetActiveID() 0x%08X in "%s"%*s(previously 0x%08X in "%s")\n
+   0024aef0  SetActiveID() cancel MovingWindow\n
+
+## 0001b480  FUN_18001b480  size=212 strings=0
+   001ea478  Einfrieren: Spiel wird angehalten, hoechstens %lu ms.
+   001ea4b0  Auftaufaden lief nicht an (Fehler %lu)
+
+## 000fe420  FUN_1800fe420  size=239 strings=0
+   0024b2a8  SetKeyboardFocusHere() ignored while DragDropActive!\n
+   0024b278  SetKeyboardFocusHere(%d) in window "%s"\n
+
+## 0011f670  FUN_18011f670  size=811 strings=0
+   00253d10  Call should only be done while in BeginTable() scope!
+   00253e08  TableSetColumnIndex() invalid column index!
+
+## 00030cd0  FUN_180030cd0  size=221 strings=0
+   001ef790  %s; Kontextabfragen seit Start %ld, davon %ld fremd
+   001ef778  noch nichts beobachtet
+
+## 000e9400  FUN_1800e9400  size=415 strings=0
+   0024c190  [popup] ClosePopupToLevel(%d), restore_under=%d\n
+   0024c1c8  [popup] - Closing PopupID 0x%08X Window "%s"\n
+
+## 0004d490  FUN_18004d490  size=486 strings=0
+   00211108  %s (%s, Knochen %d, Groesse %.1f m, Sicht %d%s)
+   001ece18  ohne Namen
+
+## 00020e50  FUN_180020e50  size=496 strings=0
+   001ec368  com/bulletphysics/collision/shapes/BoxShape
+   001ec398  com/bulletphysics/linearmath/Transform
+
+## 0006f3a0  FUN_18006f3a0  size=293 strings=0
+   00237b50  stalker.gui.death_screen.faction.%s.name
+   00237b30  core.player_faction.%s.member
+
+## 0008c9c0  FUN_18008c9c0  size=309 strings=0
+   0021d930  Gierbytecode: kein Getter (%s, %u ms)
+   0021da98  Bogenmass
+
+## 000ff240  FUN_1800ff240  size=2001 strings=0
+   0024ae98  Forgot to shutdown Platform backend?
+   0024aec0  Forgot to shutdown Renderer backend?
+
+## 0016ac88  FUN_18016ac88  size=92 strings=0
+   00261e38  AppPolicyGetProcessTerminationMethod
+
+## 00109300  FUN_180109300  size=406 strings=0
+   00253860  [font] Discard baked %.2f for "%s"\n
+   0024ab98  <unknown>
+
+## 00131830  FUN_180131830  size=143 strings=0
+   00254210  Calling EndCombo() in wrong window!
+   00254200  ##Combo_%02d
+
+## 0000dcb0  FUN_18000dcb0  size=1064 strings=0
+   001e7518  %.0f Schaden  %.0f m  nach %lu ms
+   001e7540  daneben  %.0f m  %.2f Grad
+
+## 0003da10  FUN_18003da10  size=1258 strings=0
+   001f4b50  winkel %d %ld %.3f %.3f %.3f %.3f
+   001f4c50  zufall %d %llX %d %llX %llX
+
+## 0003e370  FUN_18003e370  size=498 strings=0
+   001f4b50  winkel %d %ld %.3f %.3f %.3f %.3f
+   001f4b30  schuss %d %s %lu %.3f %.3f
+
+## 000499e0  FUN_1800499e0  size=554 strings=0
+   0028d820  Umriss: noch nichts gezeichnet
+
+## 000618c0  FUN_1800618c0  size=157 strings=0
+   00214c18  Wesen: %s nicht geschrieben%s.
+   00214c08   (%s %lu)
+
+## 0002a4a0  FUN_18002a4a0  size=696 strings=0
+   001edce8  item.wpn.display_ammo_types.
+   001edd08  core.player_faction.
+
+## 000453b0  FUN_1800453b0  size=1204 strings=0
+   001edce8  item.wpn.display_ammo_types.
+   002100e0  item.wpn.
+
+## 000165e0  FUN_1800165e0  size=153 strings=0
+   001e7ac0  Overlay: %skein Bildpuffer.
+   001e7ae0  Overlay: %skeine Zielsicht.
+
+## 00031c90  FUN_180031c90  size=189 strings=0
+   001efba8  Waechter %d: %s -> %s (%s)
+   001efbc8  Waechter %d: %s %s (%s)
+
+## 000e7630  FUN_1800e7630  size=523 strings=0
+   0024c0b0  MESSAGE FROM DEAR IMGUI
+   0024c0a0  ##Tooltip_Error
+
+## 00016820  FUN_180016820  size=206 strings=0
+   001e8700  Phase %d/%d  %s  %d %%
+   001e8718  Phase %d/%d  %s
+
+## 000b82c0  FUN_1800b82c0  size=85 strings=0
+   00216a68    Monitorauskunft ...
+   00216a48    GDI-Haken ...
+
+## 0007ce80  FUN_18007ce80  size=33 strings=0
+   00238328  bad array new length
+
+## 00005620  FUN_180005620  size=617 strings=0
+   001e5f70  %ssettings_%s.json
+
+## 00021ba0  FUN_180021ba0  size=388 strings=0
+   001ead50  Ljava/lang/Object;
+   001ecb78  Ljava/lang/Class;
+
+## 00005c30  FUN_180005c30  size=1013 strings=0
+   001e5f88  %ssettings_*.json
+   001e5fa0  settings_
+
+## 00007300  FUN_180007300  size=458 strings=0
+   001e5f88  %ssettings_*.json
+   001e5fa0  settings_
+
+## 0003fb70  FUN_18003fb70  size=495 strings=0
+   001fb918  125.8 x 0.094464\n
+
+## 000e9fe0  FUN_1800e9fe0  size=581 strings=0
+   0024c870  0x%08X [override]
+   0024c860  (void*)0x%p
+
+## 001063a0  FUN_1801063a0  size=982 strings=0
+   00253828  ProggyForever.ttf
+   00253818  ProggyClean.ttf
+
+## 0016af1c  FUN_18016af1c  size=98 strings=0
+   00261e20  LocaleNameToLCID
+
+## 000c4a60  FUN_1800c4a60  size=1853 strings=0
+   002497c8  ##klappliste_%s
+   002497b8  ##klappfeld_%s
+
+## 000c6c80  FUN_1800c6c80  size=1347 strings=0
+   002497a8  ##tastenfeld_%s
+   00248fb0  gesperrt
+
+## 0016aa98  FUN_18016aa98  size=56 strings=0
+   00261dd8  CompareStringEx
+
+## 00029a90  FUN_180029a90  size=81 strings=0
+   001ed0c8  Zustandsklasse
+
+## 0006e650  FUN_18006e650  size=502 strings=0
+   002379c8  %smutanten.txt
+
+## 00078bf0  FUN_180078bf0  size=295 strings=0
+   002271a0  ohne Sollbytes
+   00238110  %s.%s [%s]
+
+## 000c21d0  FUN_1800c21d0  size=738 strings=0
+   002497e0  ##farbknopf_%s
+   002497f0  ##farbwahl_%s
+
+## 00141d50  FUN_180141d50  size=33 strings=0
+   00254da8  bad allocation
+
+## 00006660  FUN_180006660  size=989 strings=0
+   001e5898  "zielBindung"
+   001e5888  "zielTier"
+
+## 000a2450  FUN_1800a2450  size=2721 strings=0
+   0023e908  sys_werkzeuge
+   0023e948  speichern
+
+## 000b27d0  FUN_1800b27d0  size=1793 strings=0
+   00230778  Fehler %.0f%%
+   00248ba0  %s%s %.0f%%
+
+## 001481e0  FUN_1801481e0  size=33 strings=0
+   00257540  bad exception
+
+## 0016ae28  FUN_18016ae28  size=242 strings=0
+   00261e08  LCMapStringEx
+
+## 00013350  FUN_180013350  size=2093 strings=0
+   001e7348  Overlay %.0f
+   001e7338  %.0f fps
+
+## 00051420  FUN_180051420  size=2658 strings=0
+   00211188  durchsichtig
+   00211178  ohne Tiefe
+
+## 000699b0  FUN_1800699b0  size=744 strings=0
+   00237468  synchronized
+   00237480  protected
+
+## 000c24c0  FUN_1800c24c0  size=843 strings=0
+   00249888  feldmitknopf
+
+## 000ea4f0  FUN_1800ea4f0  size=547 strings=0
+   0024c758  [%s] [%05d] 
+   0024c770  [imgui] 
+
+## 000f9ca0  FUN_1800f9ca0  size=1016 strings=0
+   0024af80  ##Background
+   0024af90  ##Foreground
+
+## 0016afb4  FUN_18016afb4  size=66 strings=0
+   00261df0  FlsGetValue2
+
+## 0000b290  FUN_18000b290  size=813 strings=0
+   001e7238  ##%s_ziehen
+   001e7228  ##%s_griff
+
+## 000d6900  FUN_1800d6900  size=809 strings=0
+   00249a78  ##luecke_%s
+   00249a68  gui_zeile
+
+## 0001a700  FUN_18001a700  size=192 strings=0
+   001e9518  Fehler: %s
+   001e9508  Abzug: %s
+
+## 0001d2b0  FUN_18001d2b0  size=121 strings=0
+   001ea998  AGGRESSIVE
+   001ea980  FRIENDLY
+
+## 0001d370  FUN_18001d370  size=465 strings=0
+   001ea998  AGGRESSIVE
+   001ea980  FRIENDLY
+
+## 00028330  FUN_180028330  size=74 strings=0
+   001ed0a8  Textklasse
+
+## 00033140  FUN_180033140  size=1452 strings=0
+   001efe30  schluessel
+   001efe40  variante
+
+## 000c5460  FUN_1800c5460  size=220 strings=0
+   00249858  knopfreihe
+
+## 000c7c00  FUN_1800c7c00  size=1442 strings=0
+   00249758  0123456789
+   00249748  ##wert_%s
+
+## 000cf270  FUN_1800cf270  size=509 strings=0
+   00248eb0  Neue Karte
+
+## 000d5110  FUN_1800d5110  size=970 strings=0
+   00249a48  ##griff_%s
+   00249a58  gui_karte
+
+## 0008d8b0  FUN_18008d8b0  size=76 strings=0
+   0023e020  alles aus
+   0023e030  ENDE - %s
+
+## 000b80a0  FUN_1800b80a0  size=380 strings=0
+   0017adb0  unbekannt
+
+## 000b8380  FUN_1800b8380  size=547 strings=0
+   0017adb0  unbekannt
+
+## 000c1310  FUN_1800c1310  size=358 strings=0
+   00249838  allekeine
+
+## 000c1f50  FUN_1800c1f50  size=633 strings=0
+   00249818  farbe2_%s
+   00249808  farbe_%s
+
+## 000fcc30  FUN_1800fcc30  size=1291 strings=0
+   0024b120  #COLLAPSE
+
+## 0001b9a0  FUN_18001b9a0  size=212 strings=0
+   001ea528  stalkers
+
+## 00068f70  FUN_180068f70  size=2616 strings=0
+   0022a130  gemessen
+
+## 0006f530  FUN_18006f530  size=201 strings=0
+   001ea528  stalkers
+   001ea558  covenant
+
+## 00081720  FUN_180081720  size=42 strings=0
+   0022da00  24/8 roh
+   0022da20  uint roh
+
+## 000870e0  FUN_1800870e0  size=2772 strings=0
+   00230c28  Schulter
+
+## 000afc70  FUN_1800afc70  size=1905 strings=0
+   002484b0  BCDFIJSZ
+
+## 00132670  FUN_180132670  size=13406 strings=0
+   00254198  #SCROLLY
+
+## 001384c0  FUN_1801384c0  size=553 strings=0
+   00254188  #SCROLLX
+   00254198  #SCROLLY
+
+## 000eecf0  FUN_1800eecf0  size=2553 strings=0
+   0024acd0  ImGuiListClipper: Failed to calculate item height! First item hasn't been submitted by user code, or has not moved the cursor vertically!
+
+## 000021b0  FUN_1800021b0  size=128 strings=0
+   001d74a0  Fuenfte Fassung im Prozess - stillgelegt (ihr Zaehler jetzt %ld). Ihr Overlay verschwindet; ihre Haken bleiben bis zum Spielneustart.
+
+## 0010cc70  FUN_18010cc70  size=736 strings=0
+   00253790  Called ImFontAtlas::Build() before ImGuiBackendFlags_RendererHasTextures got set! With new backends: you don't need to call Build().
+
+## 00060700  FUN_180060700  size=502 strings=0
+   00214920  Sicht: Der Index des Sichtgedaechtnisses hat keinen freien Platz mehr - die Suche faellt auf den Ring zurueck. Einmalige Meldung.
+
+## 00060900  FUN_180060900  size=94 strings=0
+   00214920  Sicht: Der Index des Sichtgedaechtnisses hat keinen freien Platz mehr - die Suche faellt auf den Ring zurueck. Einmalige Meldung.
+
+## 0007f7c0  FUN_18007f7c0  size=187 strings=0
+   0022d910  Tiefensicht: TlsAlloc gescheitert - Leser halten keine Karte fest, Kamera und Tiefe koennen aus verschiedenen Karten kommen.
+
+## 0002f980  FUN_18002f980  size=167 strings=0
+   001ef200  Waechter: VEH-Kette - unser Handler stand auf Platz %d hinter %s (%p), wieder an den Kopf gesetzt (Wechsel Nr. %ld).
+
+## 0007d0c0  FUN_18007d0c0  size=187 strings=0
+   0021ea00  Kerne: TlsAlloc gescheitert - die Heap-Faeden folgen der Bindung ihres Aufrufers nicht und laufen auf allen Kernen.
+
+## 00053a70  FUN_180053a70  size=413 strings=0
+   00212610  Leistungsprobe: Stufe %ld von %d, %s - Spiel %.1f Bilder/s (%u Bilder in %.1f s, Menue offen %.0f %% der Runden).
+
+## 0006f2e0  FUN_18006f2e0  size=184 strings=0
+   0021bdc0  Fraktion: "%s" steht nicht in der Liste des Menues - gilt als Feind, solange die eigene Figur eine andere traegt.
+
+## 00122830  FUN_180122830  size=189 strings=0
+   00253ca0  TableSetupColumn(): can only specify width/weight if sizing policy is set explicitly in either Table or Column.
+
+## 0005e1b0  FUN_18005e1b0  size=2396 strings=0
+   00214850  Skelett: Gerippe der Mutantenklasse %08X (%s) freigegeben - seit %lu s keine Lesung, die Tabelle ist voll.
+
+## 00002830  FUN_180002830  size=559 strings=0
+   001d76d0  Bericht: Konsolenfenster nicht zu starten (Fehler %lu) - der Bericht steht weiter im Menue und in %s.
+
+## 0007e3d0  FUN_18007e3d0  size=699 strings=0
+   0022bd50  Tiefensicht: Textur-Bildspeicher %dx%d (Format 0x%X) unvollstaendig (0x%X, Texturfehler 0x%X).
+
+## 00029360  FUN_180029360  size=156 strings=0
+   001ec420  Weltobjekte: Welt %llX statt %llX - Definitionstabelle geleert (%d Eintraege, %d abgewiesen).
+
+## 00031150  FUN_180031150  size=241 strings=0
+   001ef840  Fadenliste: %lu Faeden im Prozess, Platz fuer %d - die uebrigen fehlen in diesem Ueberblick.
+
+## 000b1970  FUN_1800b1970  size=187 strings=0
+   0021df00  Humanization: TlsAlloc gescheitert - Faeden ausser dem Startfaden wuerfeln ohne eigene Saat.
+
+## 00050b20  FUN_180050b20  size=491 strings=0
+   00211580  Zielhilfe: Sichtfeld wandert (%.0f -> %.0f) - Zug bis %lu ms nach dem Stillstand gesperrt.
+
+## 000b92a0  FUN_1800b92a0  size=361 strings=0
+   00216ed0  Abgriff: nichts kopiert, Ziel schwarz (%dx%d). Es wurde kein einziger Bildpunkt gelesen.
+
+## 00060420  FUN_180060420  size=488 strings=0
+   002148c0  Auge %d/%d/%d, Saeule +2..-3 "%s" (Punkt = Luft), %d von 9 Saeulen mit Boden, %d Chunks
+
+## 00018840  FUN_180018840  size=120 strings=0
+   001e93d0  Klassenrollen: klassen_rollen.txt nicht geschrieben (%s %08X) - die alte Datei bleibt.
+
+## 00018d90  FUN_180018d90  size=120 strings=0
+   001e93d0  Klassenrollen: klassen_rollen.txt nicht geschrieben (%s %08X) - die alte Datei bleibt.
+
+## 000f2b20  FUN_1800f2b20  size=295 strings=0
+   0024c320  [nav] NavInitRequest: from NavInitWindow(), init_for_nav=%d, window="%s", layer=%d\n
+
+## 0004f310  FUN_18004f310  size=625 strings=0
+   00211500  Zielhilfe: Verzug %.0f ms (Median aus %d Proben ab %.0f Grad/s, vorher %.0f ms).
+
+## 0005cad0  FUN_18005cad0  size=646 strings=0
+   00214110  Skelett: Feldnamen der Quaternionklasse %08X (%s) unbekannt (static/new fehlen).
+
+## 0004d0c0  FUN_18004d0c0  size=975 strings=0
+   002114b0  Zielhilfe: Zug nicht endlich (%g / %g Zaehler) - verworfen, %ld seit dem Start.
+
+## 0006e460  FUN_18006e460  size=379 strings=0
+   00224ec0  Mutantenarten: Liste voll (%d Arten) - "%s" nicht gemerkt, %d Namen abgewiesen.
+
+## 00033940  FUN_180033940  size=355 strings=0
+   001f38a0  Bytecode: Speicherkarte uebergelaufen - Bereiche am oberen Ende koennen fehlen
+
+## 00007cc0  FUN_180007cc0  size=2123 strings=0
+   001e6670  Protokollsprache: %d Formatstrings ohne englischen Eintrag seit dem Start.
+
+## 0005a330  FUN_18005a330  size=264 strings=0
+   00212da0  Wesen: Zellen aus wesen_klasse.txt - Breite +0x%X, Gier +0x%X, Nick +0x%X.
+
+## 000ad020  FUN_1800ad020  size=65 strings=0
+   0021f1d0  Klassenscan: Bereichstabelle voll (%d Bereiche) - es fehlen Bereiche.
+
+## 0007e240  FUN_18007e240  size=392 strings=0
+   0022bcc0  Tiefensicht: Bildspeicher %dx%d (Format 0x%X) unvollstaendig (0x%X).
+
+## 0003d270  FUN_18003d270  size=280 strings=0
+   001f4520  Schussspur: %s nicht zu oeffnen (errno %d) - Zeilen gehen verloren.
+
+## 0001cbb0  FUN_18001cbb0  size=210 strings=0
+   001eac30  Haltung der NPCs: noch kein Weg - braucht NPCs in der Wesenliste.
+
+## 0007cc80  FUN_18007cc80  size=130 strings=0
+   0021e900  HwBp: seit %lu ms kein Bild - Debug-Register werden neu verteilt.
+
+## 000ed1b0  FUN_1800ed1b0  size=762 strings=0
+   0024c270  [focus] FocusWindow("%s", UnlessBelowModal): prevented by "%s".\n
+
+## 00101410  FUN_180101410  size=1022 strings=0
+   0024c270  [focus] FocusWindow("%s", UnlessBelowModal): prevented by "%s".\n
+
+## 0011aeb0  FUN_18011aeb0  size=4778 strings=0
+   00253b90  [table] Table 0x%08X column count %d -> %d, recreating storage.\n
+
+## 0007c2c0  FUN_18007c2c0  size=138 strings=0
+   0021e2f0  HwBp: Kette - Neuanmeldung am Kopf abgelehnt, Platz %d bleibt.
+
+## 0010b920  FUN_18010b920  size=759 strings=0
+   00253910  [font] Failed packing %dx%d rectangle. Returning fallback.\n
+
+## 00106e40  FUN_180106e40  size=3658 strings=0
+   00253618  Incorrect parameter. Did you swap 'thickness' and 'flags'?
+
+## 00107ca0  FUN_180107ca0  size=272 strings=0
+   00253618  Incorrect parameter. Did you swap 'thickness' and 'flags'?
+
+## 000f3c90  FUN_1800f3c90  size=190 strings=0
+   0024c2d8  [focus] NavRestoreLayer: from "%s" to SetNavWindow("%s")\n
+
+## 00045c90  FUN_180045c90  size=529 strings=0
+   00210958  Enums: Tabelle veraltet (Heap umgeraeumt) - neu sammeln.
+
+## 000718a0  FUN_1800718a0  size=3456 strings=0
+   00219518  Blockwelt: %d Chunks gesammelt, %d im Raster um (%d,%d).
+
+## 000142f0  FUN_1800142f0  size=230 strings=0
+   001e7898  keine eingebaute Schrift angesagt (SchriftDatenSetzen)
+
+## 0004bd00  FUN_18004bd00  size=2811 strings=0
+   00211470  %.4f / %.4f Grad je Zaehler, %d Proben, Sichtfeld %.0f
+
+## 00083da0  FUN_180083da0  size=135 strings=0
+   0022c878  Tiefensicht: Loeschzensus - %s von DR2 genommen (%s).
+
+## 0011eed0  FUN_18011eed0  size=1951 strings=0
+   00253d10  Call should only be done while in BeginTable() scope!
+
+## 001206c0  FUN_1801206c0  size=499 strings=0
+   00253d10  Call should only be done while in BeginTable() scope!
+
+## 00121380  FUN_180121380  size=212 strings=0
+   00253d10  Call should only be done while in BeginTable() scope!
+
+## 000b9b20  FUN_1800b9b20  size=187 strings=0
+   00217708  GDI: kein TLS-Platz frei - Rekursionsschutz aus.
+
+## 00016060  FUN_180016060  size=262 strings=0
+   001e8530  Overlay: Zeichenfaden liess sich nicht starten.
+
+## 000e38d0  FUN_1800e38d0  size=539 strings=0
+   0024abd8  [io] Super+Left Click aliased into Right Click\n
+
+## 000f9a30  FUN_1800f9a30  size=152 strings=0
+   0024ae28  Calling PushStyleVar() variant with wrong type!
+
+## 000f9ad0  FUN_1800f9ad0  size=144 strings=0
+   0024ae28  Calling PushStyleVar() variant with wrong type!
+
+## 000f9b60  FUN_1800f9b60  size=159 strings=0
+   0024ae28  Calling PushStyleVar() variant with wrong type!
+
+## 000f93f0  FUN_1800f93f0  size=67 strings=0
+   0024b1f8  Calling PopTextWrapPos() too many times!
+
+## 000f8f30  FUN_1800f8f30  size=93 strings=0
+   0024b250  Calling PopFocusScope() too many times!
+
+## 000f9110  FUN_1800f9110  size=126 strings=0
+   0024ae00  Calling PopStyleColor() too many times!
+
+## 00053240  FUN_180053240  size=207 strings=0
+   00212160  %s\n%s\n%s, zuletzt %d Tote ausgeblendet
+
+## 000f90c0  FUN_1800f90c0  size=67 strings=0
+   0024c0c8  Calling PopItemWidth() too many times!
+
+## 00045a00  FUN_180045a00  size=98 strings=0
+   002107e0  Waffendefinition: noch nicht gesucht.
+
+## 00063a60  FUN_180063a60  size=732 strings=0
+   00237000  -- %d Zeichen mehr, nur in der Datei.
+
+## 000eb100  FUN_1800eb100  size=111 strings=0
+   0024b1d0  Calling EndDisabled() too many times!
+
+## 000f9080  FUN_1800f9080  size=62 strings=0
+   0024b1a8  Calling PopItemFlag() too many times!
+
+## 000f9190  FUN_1800f9190  size=604 strings=0
+   0024ae58  Calling PopStyleVar() too many times!
+
+## 00132240  FUN_180132240  size=320 strings=0
+   00254740  Mismatched BeginTabBar()/EndTabBar()!
+
+## 000e95a0  FUN_1800e95a0  size=217 strings=0
+   0024c168  [popup] ClosePopupsOverWindow("%s")\n
+
+## 000f16d0  FUN_1800f16d0  size=358 strings=0
+   0024b228  Invalid flags for IsWindowHovered()!
+
+## 0001a9f0  FUN_18001a9f0  size=112 strings=0
+   001e9fa0  Fehler: Faden nicht gestartet (%lu)
+
+## 000e9320  FUN_1800e9320  size=212 strings=0
+   0024c1f8  [popup] CloseCurrentPopup %d -> %d\n
+
+## 000ebc10  FUN_1800ebc10  size=191 strings=0
+   0024c240  Calling EndPopup() in wrong window!
+
+## 00077ff0  FUN_180077ff0  size=29 strings=0
+   0021c2b8  Fremde Haken: noch nicht geprueft.
+
+## 000f0a60  FUN_1800f0a60  size=679 strings=0
+   0024af58  Invalid flags for IsItemHovered()!
+
+## 000f85c0  FUN_1800f85c0  size=136 strings=0
+   0024c118  [popup] OpenPopup("%s" -> 0x%08X)\n
+
+## 001318c0  FUN_1801318c0  size=177 strings=0
+   00254718  Calling EndMenu() in wrong window!
+
+## 0001a7d0  FUN_18001a7d0  size=223 strings=0
+   001e9fc8  noch kein Abzug in dieser Sitzung
+
+## 000833e0  FUN_1800833e0  size=505 strings=0
+   0022de48  Ring-Bildspeicher nicht anzulegen
+
+## 000f8f90  FUN_1800f8f90  size=192 strings=0
+   0024b2e0  Calling PopFont() too many times!
+
+## 00108510  FUN_180108510  size=535 strings=0
+   00253658  [font] ImFontAtlas::ClearFonts()\n
+
+## 00139550  FUN_180139550  size=633 strings=0
+   002541c0  --------------------------------\n
+
+## 00081670  FUN_180081670  size=29 strings=0
+   0022e878  Tiefenkopie: noch nicht gemessen
+
+## 0008c950  FUN_18008c950  size=98 strings=0
+   0021d018  Gegenstaende: noch nicht gelernt
+
+## 000e6880  FUN_1800e6880  size=697 strings=0
+   0024ac90  Clipper: Begin(%d,%.2f) in '%s'\n
+
+## 000f4dc0  FUN_1800f4dc0  size=524 strings=0
+   0024c518  [nav] NavUpdateCancelRequest()\n
+
+## 000f9050  FUN_1800f9050  size=46 strings=0
+   0024b308  Calling PopID() too many times!
+
+## 00102340  FUN_180102340  size=3632 strings=0
+   0024b308  Calling PopID() too many times!
+
+## 00052250  FUN_180052250  size=29 strings=0
+   00212270  Ausrichtung: noch keine Proben
+
+## 0007f490  FUN_18007f490  size=63 strings=0
+   0022cdf8  Tiefensicht: DR2 geloest - %s.
+
+## 0003d920  FUN_18003d920  size=228 strings=0
+   001f4570  %sschussspur_%02d%02d%02d.txt
+
+## 000f8650  FUN_1800f8650  size=531 strings=0
+   0024c140  [popup] OpenPopupEx(0x%08X)\n
+
+## 00108c20  FUN_180108c20  size=1076 strings=0
+   00253840  [font] Created baked %.2fpx\n
+
+## 00046550  FUN_180046550  size=29 strings=0
+   00210998  Enums: noch nicht gesammelt
+
+## 000e90f0  FUN_1800e90f0  size=203 strings=0
+   0024c578  [dragdrop] ClearDragDrop()\n
+
+## 000fe810  FUN_1800fe810  size=163 strings=0
+   0024c2b8  [focus] SetNavWindow("%s")\n
+
+## 0007dc40  FUN_18007dc40  size=630 strings=0
+   00238368  LdrRegisterDllNotification
+
+## 000ba000  FUN_1800ba000  size=54 strings=0
+   00216d18  Abgriff: Stufe %d aktiv.
+
+## 000be200  FUN_1800be200  size=17 strings=0
+   00249638  invalid string position
+
+## 000eade0  FUN_1800eade0  size=184 strings=0
+   0024acb8  Clipper: End() in '%s'\n
+
+## 00037e80  FUN_180037e80  size=547 strings=0
+   001f3510  Feld %llX+%#x unlesbar
+
+## 00053310  FUN_180053310  size=29 strings=0
+   00212258  Gier: noch kein Getter
+
+## 000521c0  FUN_1800521c0  size=63 strings=0
+   00211cc0  noch nicht zugeordnet
+
+## 00003410  FUN_180003410  size=5199 strings=0
+   001e0ce8  D:\Stalcraft_abgriff
+
+## 0000ca20  FUN_18000ca20  size=375 strings=0
+   0017ac90  %sgui_anordnung.json
+
+## 000522b0  FUN_1800522b0  size=29 strings=0
+   00212148  noch nicht geprueft
+
+## 00062ce0  FUN_180062ce0  size=29 strings=0
+   002152e8  noch nicht gemessen
+
+## 00001210  FUN_180001210  size=84 strings=0
+   00249c00  gui_anordnung.json
+
+## 00006cc0  FUN_180006cc0  size=624 strings=0
+   001e5f70  %ssettings_%s.json
+
+## 00007210  FUN_180007210  size=226 strings=0
+   001e5f70  %ssettings_%s.json
+
+## 00020610  FUN_180020610  size=532 strings=0
+   001ead50  Ljava/lang/Object;
+
+## 000224a0  FUN_1800224a0  size=218 strings=0
+   001ed630  noch nicht gelernt
+
+## 00024910  FUN_180024910  size=827 strings=0
+   001ec968  Ljava/lang/String;
+
+## 00025050  FUN_180025050  size=1064 strings=0
+   001ec968  Ljava/lang/String;
+
+## 000419c0  FUN_1800419c0  size=310 strings=0
+   001ec968  Ljava/lang/String;
+
+## 00050d90  FUN_180050d90  size=1433 strings=0
+   002115e0  kein Ziel im Kreis
+
+## 0005a440  FUN_18005a440  size=261 strings=0
+   00212d88  %swesen_klasse.txt
+
+## 000758c0  FUN_1800758c0  size=29 strings=0
+   00218f48  noch nicht gesucht
+
+## 000769e0  FUN_1800769e0  size=29 strings=0
+   00218f48  noch nicht gesucht
+
+## 0008b770  FUN_18008b770  size=773 strings=0
+   001ec968  Ljava/lang/String;
+
+## 000dba50  FUN_1800dba50  size=221 strings=0
+   00249c28          "%s": "%s"
+
+## 000065b0  FUN_1800065b0  size=176 strings=0
+   001e5d80  Einstellungen: %s
+
+## 0001b560  FUN_18001b560  size=98 strings=0
+   001ea4d8  nicht eingefroren
+
+## 0004a040  FUN_18004a040  size=1402 strings=0
+   00210da0   - nicht geweitet
+
+## 0007a140  FUN_18007a140  size=305 strings=0
+   00227188  Pruefliste:   ...
+
+## 0007d7d0  FUN_18007d7d0  size=19 strings=0
+   002382e0  Unknown exception
+
+## 0001d950  FUN_18001d950  size=433 strings=0
+   001eb9e8  Leben: Weg offen
+
+## 00028190  FUN_180028190  size=402 strings=0
+   001ecc90  %ssorten_aus.txt
+
+## 0003fa30  FUN_18003fa30  size=136 strings=0
+   0020f208  %seinmessung.txt
+
+## 0003fac0  FUN_18003fac0  size=164 strings=0
+   0020f208  %seinmessung.txt
+
+## 00041900  FUN_180041900  size=192 strings=0
+   0020f208  %seinmessung.txt
+
+## 000432b0  FUN_1800432b0  size=315 strings=0
+   001ea568  java/lang/String
+
+## 00043a40  FUN_180043a40  size=369 strings=0
+   002100c8  weapons:weapons/
+
+## 00044980  FUN_180044980  size=428 strings=0
+   002100c8  weapons:weapons/
+
+## 00045870  FUN_180045870  size=395 strings=0
+   001ea568  java/lang/String
+
+## 000be1e0  FUN_1800be1e0  size=17 strings=0
+   00248da0  map/set too long
+
+## 00004a70  FUN_180004a70  size=236 strings=0
+   001e0d90  %ssettings.json
+
+## 000a5b50  FUN_1800a5b50  size=17 strings=0
+   00238bf8  string too long
+
+## 000a5b70  FUN_1800a5b70  size=17 strings=0
+   00238358  vector too long
+
+## 000c5b10  FUN_1800c5b10  size=811 strings=0
+   00249798  ##reglerganz_%s
+
+## 00165620  FUN_180165620  size=696 strings=0
+   0025c928  UTF-16LEUNICODE
+
+## 0016ace4  FUN_18016ace4  size=74 strings=0
+   00261dc0  AreFileApisANSI
+
+## 00031f40  FUN_180031f40  size=29 strings=0
+   001efde0  Waechter: aus.
+
+## 00062b00  FUN_180062b00  size=137 strings=0
+   002152d8  Blockwelt: %s.
+
+## 00075850  FUN_180075850  size=97 strings=0
+   00218f30  zurueckgesetzt
+
+## 0008dd40  FUN_18008dd40  size=136 strings=0
+   0023ebb0  %d/%d %s, %d s
+
+## 000ab3c0  FUN_1800ab3c0  size=29 strings=0
+   0022b8b8  noch kein Bild
+
+## 000e7bb0  FUN_1800e7bb0  size=249 strings=0
+   0024c230  %s###Menu_%02d
+
+## 001303a0  FUN_1801303a0  size=512 strings=0
+   00254238  *Unknown item*
+
+## 0013c430  FUN_18013c430  size=195 strings=0
+   0024aba8  *Missing Text*
+
+## 0015fe6c  FUN_18015fe6c  size=103 strings=0
+   0025c030  CorExitProcess
+
+## 00029b50  FUN_180029b50  size=826 strings=0
+   001ec630  default_state
+
+## 000c0360  FUN_1800c0360  size=119 strings=0
+   002496c0  #%02X%02X%02X
+
+## 000c6610  FUN_1800c6610  size=317 strings=0
+   00249778  ##schalter_%s
+
+## 000c7890  FUN_1800c7890  size=429 strings=0
+   002498e0  ##benennen_%s
+
+## 001208c0  FUN_1801208c0  size=113 strings=0
+   00253e38  ##ContextMenu
+
+## 00022030  FUN_180022030  size=825 strings=0
+   001ecca8  %ssorten.txt
+
+## 0002e600  FUN_18002e600  size=29 strings=0
+   001ee378  Trigger: aus
+
+## 000c51a0  FUN_1800c51a0  size=509 strings=0
+   00249828  %s##knopf_%s
+
+## 000dfb00  FUN_1800dfb00  size=275 strings=0
+   00249c48  menuesprache
+
+## 000e7b00  FUN_1800e7b00  size=173 strings=0
+   0024c220  ##Popup_%08x
+
+## 000ea360  FUN_1800ea360  size=351 strings=0
+   0024af90  ##Foreground
+
+## 000ed4b0  FUN_1800ed4b0  size=31 strings=0
+   0024af80  ##Background
+
+## 000f1b40  FUN_1800f1b40  size=743 strings=0
+   0024af90  ##Foreground
+
+## 000faa70  FUN_1800faa70  size=1349 strings=0
+   0024af90  ##Foreground
+
+## 00109b60  FUN_180109b60  size=675 strings=0
+   0024c730  stb_truetype
+
+## 00129d30  FUN_180129d30  size=1384 strings=0
+   002541e8  ##ComboPopup
+
+## 0012a2a0  FUN_18012a2a0  size=599 strings=0
+   00254200  ##Combo_%02d
+
+## 00002cf0  FUN_180002cf0  size=270 strings=0
+   001d7780  %sberichte\
+
+## 000640c0  FUN_1800640c0  size=175 strings=0
+   001e0d60  _werkswerte
+
+## 00064170  FUN_180064170  size=258 strings=0
+   001e0d60  _werkswerte
+
+## 000c5e40  FUN_1800c5e40  size=474 strings=0
+   00249788  ##regler_%s
+
+## 000048c0  FUN_1800048c0  size=58 strings=0
+   001e0d70  %sabgriffe
+
+## 00043430  FUN_180043430  size=458 strings=0
+   002100b8  java/util/
+
+## 0004f960  FUN_18004f960  size=1842 strings=0
+   001e6bb0  %s  %.0f m
+
+## 0005fe40  FUN_18005fe40  size=604 strings=0
+   002145e0  %31s %f %f
+
+## 00070800  FUN_180070800  size=446 strings=0
+   00237bd8  %s%s%s%s%s
+
+## 000787d0  FUN_1800787d0  size=120 strings=0
+   002100b8  java/util/
+
+## 000c61c0  FUN_1800c61c0  size=1100 strings=0
+   00249848  ##kreuz_%s
+
+## 000c75f0  FUN_1800c75f0  size=515 strings=0
+   002498d0  ##textp_%s
+
+## 000e6bd0  FUN_1800e6bd0  size=1049 strings=0
+   0024b0f8  %s/%s_%08X
+
+## 000edae0  FUN_1800edae0  size=321 strings=0
+   00237bd8  %s%s%s%s%s
+
+## 00029610  FUN_180029610  size=387 strings=0
+   001ec350  not_empty
+
+## 00041d80  FUN_180041d80  size=116 strings=0
+   0020fb18  FULL_AUTO
+
+## 0006f8c0  FUN_18006f8c0  size=417 strings=0
+   00237ba0  SECONDARY
+
+## 0006fd20  FUN_18006fd20  size=1135 strings=0
+   00237ba0  SECONDARY
+
+## 000a3360  FUN_1800a3360  size=214 strings=0
+   0023b0e0  wasistwas
+
+## 000aa160  FUN_1800aa160  size=301 strings=0
+   00248058  %s%s%s %s
+
+## 000bf890  FUN_1800bf890  size=221 strings=0
+   001e6270  %2x%2x%2x
+
+## 00122100  FUN_180122100  size=82 strings=0
+   00253e58  0x%08X,%d
+
+## 0000cab0  FUN_18000cab0  size=4086 strings=0
+   001e7578  %s%.0f m
+
+## 0001d560  FUN_18001d560  size=1001 strings=0
+   001eb938  IFJSBZCD
+
+## 00088980  FUN_180088980  size=577 strings=0
+   00230c28  Schulter
+
+## 0008d800  FUN_18008d800  size=94 strings=0
+   0023f0e8  %d %s %d
+
+## 00097780  FUN_180097780  size=180 strings=0
+   0023b0f0  diagnose
+
+## 000b1e80  FUN_1800b1e80  size=12 strings=0
+   00230488  Streuung
+
+## 000c9d40  FUN_1800c9d40  size=660 strings=0
+   00249900  vorschau

@@ -1,0 +1,9 @@
+base 0x5f50000  size 765952
+discordsystemhelper.exe
+eartrumpet.exeexelk.exe
+lightshot.exeupdate.exe
+microsoftedgeupdate.exe
+taskhostw.exe.exe
+translucenttb.exexe.exe
+yourphone.exe
+error_debugger = "

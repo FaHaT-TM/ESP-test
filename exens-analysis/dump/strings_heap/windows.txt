@@ -1,0 +1,1016 @@
+    54  observedSleepTimeInMs
+    26  espa
+    25  DelayLoadFailureHook
+    16  IsDebuggerPresent
+    12  LRPC-ecef032e03624de5a4
+    12  Class
+    11  QueryPerformanceFrequency
+    10  api-ms-win-core-heap-obsolete-l1-1-0.dll
+    10  api-ms-win-core-string-obsolete-l1-1-0.dll
+     8  ProgramData=C:\ProgramData
+     7  ALLUSERSPROFILE=C:\ProgramData
+     7  PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD
+     7  PROCESSOR_ARCHITECTURE=AMD64
+     7  RtlGetDeviceFamilyInfoEnum
+     6  Path=C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;Z:\Games\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Incredibuild;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;Z:\Program Files (x86)\cursor\resources\app\bin;C:\Program Files\dotnet\;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Windows\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps
+     6  GetDiskFreeSpaceExW
+     5  Esp8
+     5   Base Class Descriptor at (
+     5   Base Class Array'
+     5   Class Hierarchy Descriptor'
+     5  GetRoamingLastObservedChangeTime
+     5  SetRoamingLastObservedChangeTime
+     5  ext-ms-win-rtcore-ntuser-window-ext-l1-1-0.dll
+     5  NtGdiBeginGdiRendering
+     5  NtGdiEndGdiRendering
+     5  GetDiskFreeSpaceW
+     5  NameSpace
+     4  ext-ms-win-rtcore-ntuser-window-ext-l1-1-1
+     4  `anonymous namespace'
+     4  class 
+     4  bottom
+     4  GetPackageResourcesProperty
+     4  SourceFile
+     4  GdiDeleteSpoolFileHandle
+     4  NtGdiGetColorSpaceforBitmap
+     4  NameSpaceGuid
+     3  api-ms-win-core-localization-obsolete-l1-2-0
+     3  api-ms-win-rtcore-ntuser-window-l1-1-0
+     3  `generic-class-parameter-
+     3  Please consider cleaning your cache* directory. (<debugger install directory>\sym)
+     3  WinHttpReceiveResponse
+     3  api-ms-win-core-localization-obsolete-l1-2-0.dll
+     3  SetWinEventHook
+     3  UnhookWinEvent
+     3  ext-ms-win-rtcore-ntuser-window-ext-l1-1-0
+     3  EnableHookObject
+     3  GetHookInterface
+     3  GetEndPointMapperCrossVmPipeNamespace
+     3  NtGdiDdRenderMoComp
+     3  NtGdiDdSetOverlayPosition
+     3  NtGdiDdUpdateOverlay
+     3  CheckForReadOnlyResourceFilter
+     3  stateSpace
+     3  CheckRemoteDebuggerPresent
+     3  ClosePrivateNamespace
+     3  CreatePrivateNamespaceW
+     3  GetDiskFreeSpaceA
+     3  GetDiskFreeSpaceExA
+     3  OpenPrivateNamespaceW
+     3  ReplaceFileW
+     3  NtCreatePrivateNamespace
+     3  NtOpenPrivateNamespace
+     3  RtlQueryPerformanceFrequency
+     3  Debugger
+     2  Software\Microsoft\LanguageOverlay
+     2  ol (Espa
+     2  bottomupaslr
+     2  cAMD
+     2  regex_error(error_ctype): The expression contained an invalid character class name.
+     2  responseType
+     2  EXENS Anticheat Service
+     2  $T0 .raSearch = $eip $T0 ^ = $esp $T0 4 + =
+     2  Please consider copying the file to your cache* directory. (<debugger install directory>\sym)
+     2  win:ResponseTime
+     2  Title
+     2  api-ms-win-core-shlwapi-obsolete-l1-1-0.dll
+     2  ext-ms-win-ntuser-window-l1-1-0.dll
+     2  WinStationSetRenderHint
+     2  WTSSetRenderHint
+     2  DwmRenderGesture
+     2  DwmpRenderFlick
+     2  CloseGetIPPhysicalInterfaceForDestination
+     2  InternalGetIPPhysicalInterfaceForDestination
+     2  NPLoadNameSpaces
+     2  CoCreateInstanceFromApp
+     2  CoGetInstanceFromIStorage
+     2  DllDebugObjectRPCHook
+     2  ReplaceFileA
+     2  CreatePrivateNamespaceA
+     2  OpenPrivateNamespaceA
+     2  PathIsFileSpecA
+     2  PathIsFileSpecW
+     2  PathIsLFNFileSpecA
+     2  PathIsLFNFileSpecW
+     2  PathQuoteSpacesA
+     2  PathRemoveFileSpecA
+     2  PathUnquoteSpacesA
+     2  D3DKMTCreateOverlay
+     2  D3DKMTDestroyOverlay
+     2  D3DKMTFlipOverlay
+     2  D3DKMTGetOverlayState
+     2  D3DKMTOpenResourceFromNtHandle
+     2  D3DKMTRender
+     2  D3DKMTUpdateOverlay
+     2  D3DKMTCheckMultiPlaneOverlaySupport2
+     2  D3DKMTPresentMultiPlaneOverlay2
+     2  D3DKMTCheckMultiPlaneOverlaySupport3
+     2  D3DKMTPresentMultiPlaneOverlay3
+     2  D3DKMTRemoveSurfaceFromSwapChain
+     2  DeregisterShellHookWindow
+     2  RegisterShellHookWindow
+     2  IsWinEventHookInstalled
+     2  BeginGdiRendering
+     2  EndGdiRendering
+     2  WerpGetDebugger
+     2  RegisterMessagePumpHook
+     2  UnregisterMessagePumpHook
+     2  RIMAddInputObserver
+     2  RIMObserveNextInput
+     2  RIMRemoveInputObserver
+     2  RIMUpdateInputObserverRegistration
+     2  SetFeatureReportResponse
+     2  CertOpenServerOcspResponse
+     2  CertGetServerOcspResponseContext
+     2  CertFreeServerOcspResponseContext
+     2  CertCloseServerOcspResponse
+     2  D3DKMTGetMultiPlaneOverlayCaps
+     2  CoRevokeInitializeSpy
+     2  CoRegisterInitializeSpy
+     2  CoGetInstanceFromFile
+     2  HamDisconnectForExtendedExecution
+     2  NdrMesProcEncodeDecode3
+     2  NdrMesProcEncodeDecode2
+     2  PathUnquoteSpacesW
+     2  PathRemoveFileSpecW
+     2  PathQuoteSpacesW
+     2  UnhookWindowsHookEx
+     2  SetWindowsHookExW
+     2  SetWindowsHookExA
+     2  GetClassNameW
+     2  GetClassNameA
+     2  CallNextHookEx
+     2  WSCUnInstallNameSpace32
+     2  WSCUnInstallNameSpace
+     2  WSCInstallNameSpaceEx32
+     2  WSCInstallNameSpaceEx
+     2  WSCInstallNameSpace32
+     2  WSCInstallNameSpace
+     2  WSCEnumNameSpaceProvidersEx32
+     2  WSAEnumNameSpaceProvidersW
+     2  WSAEnumNameSpaceProvidersExW
+     2  WSAEnumNameSpaceProvidersExA
+     2  WSAEnumNameSpaceProvidersA
+     2  D3DKMTQueryRemoteVidPnSourceFromGdiDisplayName
+     2  WER/CrashAPI:%u: ERROR Stringcchcopy failed while copying the debugger path 0x%x
+     2  WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.Protected: %u
+     2  WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.ProtectionLevel: %08X
+     2  WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.Available: %u
+     2  WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.AutoEnabled: %u
+     2  WER/CrashAPI:%u: ERROR StringCchPrintf failed while printing the debugger path with 0x%x
+     2  WER/CrashAPI:%u: ERROR StringCchPrintf failed while printng the debugger commandline with 0x%x
+     2  WER/CrashAPI:%u: TRACE WERP_DEBUGGER_INFO.Debugger: %S
+     2  WER/CrashAPI:%u: ERROR Debugger spawn failed: 0x%x
+     2  BasepAdjustObjectAttributesForPrivateNamespace
+     2  PathCchRemoveFileSpec
+     2  NtDeletePrivateNamespace
+     2  TargetDeviceFamilyName
+     2  DebuggerProtectionLevel
+     2  ProtectedDebugger
+     2  InitializeLpkHooks
+     2  SIAMDB
+     2  ocspRespId
+     2  ocspRespThisUpdate
+     2  ocspRespNextUpdate
+     2  NtRIMAddInputObserver
+     2  NtRIMObserveNextInput
+     2  NtRIMRemoveInputObserver
+     2  NtRIMUpdateInputObserverRegistration
+     2  NtUserCallNextHookEx
+     2  NtUserCanBrokerForceForeground
+     2  NtUserGetClassName
+     2  NtUserGetDManipHookInitFunction
+     2  NtUserRegisterDManipHook
+     2  NtUserRegisterServicesProcess
+     2  NtUserRegisterUserApiHook
+     2  NtUserSetFeatureReportResponse
+     2  NtUserSetMirrorRendering
+     2  NtUserSetWinEventHook
+     2  NtUserSetWindowsHookAW
+     2  NtUserSetWindowsHookEx
+     2  NtUserUnhookWinEvent
+     2  NtUserUnhookWindowsHookEx
+     2  NtUserUnregisterUserApiHook
+     2  I_RpcSystemHandleTypeSpecificWork
+     2  WindowTitle
+     2  Both
+     2  NtCreateJobSet
+     2  WSASetBlockingHook
+     2  WSCWriteNameSpaceOrder
+     2  WSCWriteNameSpaceOrder32
+     2  ResourceFileName
+     2  Debugger printed exception on control C.
+     2  {Display Driver Stopped Responding}
+     1  api-ms-onecoreuap-print-render-l1-1-0
+     1  printrenderapihost.dllapi-ms-win-appmodel-identity-l1-2-0
+     1  api-ms-win-core-heap-obsolete-l1-1-0
+     1  api-ms-win-core-localization-obsolete-l1-1-0
+     1  api-ms-win-core-localization-obsolete-l1-3-0
+     1  api-ms-win-core-namespace-ansi-l1-1-0
+     1  api-ms-win-core-namespace-l1-1-0
+     1  api-ms-win-core-processtopology-obsolete-l1-1-1
+     1  api-ms-win-core-psapi-obsolete-l1-1-0
+     1  api-ms-win-core-shlwapi-obsolete-l1-1-0
+     1  api-ms-win-core-shlwapi-obsolete-l1-2-0
+     1  api-ms-win-core-string-obsolete-l1-1-1
+     1  api-ms-win-deprecated-apis-obsolete-l1-1-0
+     1  api-ms-win-eventing-obsolete-l1-1-0
+     1  user32.dllapi-ms-win-ntuser-ie-window-l1-1-0
+     1  api-ms-win-obsolete-localization-l1-1-0
+     1  api-ms-win-obsolete-psapi-l1-1-0
+     1  api-ms-win-obsolete-shlwapi-l1-1-0
+     1  api-ms-win-shcore-obsolete-l1-1-0
+     1  api-ms-win-shell-namespace-l1-1-0
+     1  fveapi.dllext-ms-win-gaming-gamechatoverlay-l1-1-0
+     1  gamechatoverlayext.dllext-ms-win-gaming-xblgamesave-l1-1-0
+     1  ext-ms-win-gdi-render-l1-1-0
+     1  ext-ms-win-ntuser-window-l1-1-4
+     1  ext-ms-win-resources-languageoverlay-l1-1-3
+     1  languageoverlayutil.dll
+     1  ext-ms-win-rtcore-ntuser-window-ansi-l1-1-0
+     1  ext-ms-win-rtcore-ntuser-window-l1-1-0
+     1  ext-ms-win-shell-comctl32-window-l1-1-0
+     1  Microsoft.Windows.SystemCompatible,processorArchitecture="amd64",publicKeyToken="6595b64144ccf1df",type="win32",version="6.0.19041.1"System Default Context
+     1  amd64_microsoft.windows.systemcompatible_6595b64144ccf1df_6.0.19041.1_none_bcf22701031bcbf3
+     1  Microsoft.Windows.IsolationAutomation,processorArchitecture="amd64",publicKeyToken="6595b64144ccf1df",type="win32",version="1.0.19041.3636"C:\Windows\WinSxS\manifests\amd64_microsoft.windows.isolationautomation_6595b64144ccf1df_1.0.19041.3636_none_12424fbda04174fd.manifest
+     1  amd64_microsoft.windows.isolationautomation_6595b64144ccf1df_1.0.19041.3636_none_12424fbda04174fd
+     1  Microsoft.Windows.GdiPlus,processorArchitecture="amd64",publicKeyToken="6595b64144ccf1df",type="win32",version="1.1.19041.6456"C:\Windows\WinSxS\manifests\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.19041.6456_none_91a399b0cc88bc24.manifest
+     1  amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.19041.6456_none_91a399b0cc88bc24
+     1  Microsoft.Windows.Common-Controls,processorArchitecture="amd64",publicKeyToken="6595b64144ccf1df",type="win32",version="5.82.19041.6280"C:\Windows\WinSxS\manifests\amd64_microsoft.windows.common-controls_6595b64144ccf1df_5.82.19041.6280_none_792d7c952443c49a.manifest
+     1  amd64_microsoft.windows.common-controls_6595b64144ccf1df_5.82.19041.6280_none_792d7c952443c49a
+     1  Microsoft.Windows.IsolationAutomation.ProxyStub,processorArchitecture="amd64",publicKeyToken="6595b64144ccf1df",type="win32",version="1.0.19041.3636"C:\Windows\WinSxS\manifests\amd64_microsoft.windows.i..utomation.proxystub_6595b64144ccf1df_1.0.19041.3636_none_bbb9a0f0ff4b8f11.manifest
+     1  amd64_microsoft.windows.i..utomation.proxystub_6595b64144ccf1df_1.0.19041.3636_none_bbb9a0f0ff4b8f11
+     1  Microsoft.Windows.Common-Controls.Resources,language="ru-RU",processorArchitecture="amd64",publicKeyToken="6595b64144ccf1df",type="win32",version="5.82.19041.3636"C:\Windows\WinSxS\manifests\amd64_microsoft.windows.c..-controls.resources_6595b64144ccf1df_5.82.19041.3636_ru-ru_d85e5c0ea1eac55c.manifest
+     1  amd64_microsoft.windows.c..-controls.resources_6595b64144ccf1df_5.82.19041.3636_ru-ru_d85e5c0ea1eac55c
+     1  Espa
+     1  asturianu (Espa
+     1  subota
+     1  Espanya
+     1   (Espanya)
+     1  sobota
+     1  Botswana
+     1  Botswanan Pula
+     1  English (Botswana)
+     1  Esperanto
+     1  esperanto
+     1  Esperanto (World)
+     1  esperanto (Mondo)
+     1  ESP 
+     1  derechos especiales de giro
+     1  .espa
+     1  ,espa
+     1  Espainia
+     1  samd
+     1  samdi
+     1  Asabotsy
+     1  Labotlhano
+     1  Setswana (Botswana)
+     1  war amdhan
+     1  path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;Z:\Games\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Incredibuild;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;Z:\Program Files (x86)\cursor\resources\app\bin;C:\Program 
+     1  n\NVIDIA
+     1  Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Incredibuild;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;Z:\Program Files (x86)\cursor\resources\app\bin;C:\Program Files\dotnet\;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Windows\system32\config\systemp
+     1  C:\Program Files\Exens;C:\Windows\SYSTEM32;C:\Windows\system;C:\Windows;.;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;Z:\Games\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Incredibuild;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;Z:\Program Files (x86)\cursor\resources\app\bin;C:\Program Files\dotnet\;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Windows\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps
+     1  Bluetooth Namespace
+     1  \NVIDIA 
+     1  owerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\NVIDIA Cor
+     1  disk PNP Window
+     1  C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Incredibuild;C:\Program Files (x86)\Windows Kits\10\Windows 
+     1  ing 1, AuthenticAMD
+     1  MouseSpeed
+     1  uespemosL
+     1  title
+     1  id-smime-ct-DVCSResponseData
+     1  id-it-subscriptionResponse
+     1  id-cmc-responseInfo
+     1  id-cct-PKIResponse
+     1  basicOCSPResponse
+     1  Basic OCSP Response
+     1  acceptableResponses
+     1  Acceptable OCSP Responses
+     1  Signing KDC Response
+     1  Class of Signing Tool
+     1  Class of Signing Tool KC1
+     1  Class of Signing Tool KC2
+     1  Class of Signing Tool KC3
+     1  Class of Signing Tool KB1
+     1  Class of Signing Tool KB2
+     1  Class of Signing Tool KA1
+     1  roleSpecCertIdentifier
+     1  timeSpecification
+     1  TCG Component Class
+     1  PCIE Component Class
+     1  Disk Component Class
+     1  Component Class Trait
+     1  Component Class Trait Category
+     1  pSourceFunc
+     1  OSSL_HTTP_REQ_CTX_get_resp_len
+     1  OSSL_HTTP_REQ_CTX_set_max_response_length
+     1  OSSL_HTTP_REQ_CTX_set_max_response_hdr_lines
+     1  check_set_resp_len
+     1  error response content
+     1  response content-length
+     1  %s: HTTP CONNECT failed, non-HTTP response
+     1  invalid status response
+     1  no suitable record layer
+     1  quic handshake layer error
+     1  record layer failure
+     1  tlsv1 bad certificate status response
+     1  unsupported config value class
+     1  invalid window size
+     1  asn1 len exceeds max resp len
+     1  max resp len exceeded
+     1  response line too long
+     1  response parse error
+     1  response too many hdrlines
+     1  not basic response
+     1  no response data
+     1  response contains no revocation data
+     1  response setup error
+     1  certresponse not found
+     1  multiple responses not supported
+     1  W>peSp>9
+     1  D:\work\openssl3-win-build-3.6.0\providers\implementations\encode_decode\decode_spki2typespki.c
+     1  spki2typespki_set_ctx_params_decoder
+     1  OCSP response(s) invalid
+     1  OCSP response signature verification failure
+     1  OCSP response not yet valid (contains a date in the future)
+     1  OCSP response has expired
+     1  no OCSP response available for certificate
+     1  OCSP responder
+     1  OCSP_response_get1_basic
+     1  response
+     1  OCSP_RESPBYTES
+     1  responseStatus
+     1  responseBytes
+     1  OCSP_RESPONSE
+     1  OCSP_RESPID
+     1  OCSP_SINGLERESP
+     1  responderId
+     1  responses
+     1  responseExtensions
+     1  OCSP_RESPDATA
+     1  tbsResponseData
+     1  OCSP_BASICRESP
+     1   #%&(38:HJLPSUVXZ\^`cefksx}
+     1  invoking `before_send` hook
+     1  event was discarded by the `before_send` hook
+     1  invoking `on_crash` hook
+     1  event was discarded by the `on_crash` hook
+     1  received response:
+     1  EXENS Anti-Cheat Service
+     1  espace
+     1  eSp{(5
+     1  \esPM
+     1  /Xq-EsP
+     1  Lobs'
+     1  eSp*
+     1  Desp4
+     1  Cef1
+     1  |Espuv
+     1  oBSN#
+     1  CefR
+     1  OBSZr
+     1  obSk
+     1  6=DESp
+     1  bOTY
+     1  _oBS
+     1  YbotgL
+     1  cef6 \
+     1  amdC8~
+     1  Invalid instruction window size (0x%x)
+     1  api-ms-win-core-psapi-obsolete-l1-1-0.dll
+     1  amd64
+     1  AMD64
+     1  AMD64_UWOP_PUSH_NONVOL Register %x RSP %I64X
+     1  AMD64_UWOP_SAVE_NONVOL Register %x FrameBase %I64X FrameOffs %x RSP %I64X
+     1  AMD64_UWOP_ALLOC_LARGE FrameOffs %x RSP %I64X + %x
+     1  AMD64_UWOP_ALLOC_SMALL Info %x RSP %I64X
+     1  AMD64_UWOP_SAVE_XMM128 Register %x FrameBase %I64X FrameOffs %x RSP %I64X
+     1  AMD64_UWOP_PUSH_MACHFRAME Info %x RetAddr %I64X StkAddr %I64X RSP %I64X
+     1  S_UNAMESPACE_ST
+     1  S_UNAMESPACE
+     1  Microsoft.Windows.DebuggingTools.DebuggerEngine
+     1  debugger
+     1  Non-Relocatable overlay
+     1  Searching for symbols using debugger-provided data.
+     1  ! Stack unknown lea esp
+     1  ! Unknown mov esp
+     1      accum frame: ebp %d, eip %d, esp %d, frame %d, unk %d, fp %d, uebp %d
+     1  AMD64_UWOP_ALLOC_LARGE FrameOffs %x %x RSP %I64X + %x
+     1  AMD64_UWOP_SET_FPREG FrameReg %x FrameOffs %x RSP %I64X
+     1  AMD64_UWOP_SAVE_NONVOL_FAR Register %x FrameBase %I64X FrameOffs %x %x RSP %I64X
+     1  AMD64_UWOP_EPILOG OpInfo: %x
+     1  AMD64_UWOP_SPARE OpInfo: %x FrameOffs %x
+     1  AMD64_UWOP_SAVE_XMM128_FAR Register %x FrameBase %I64X FrameOffs %x %x RSP %I64X
+     1  Unwound to matching eip+esp+ebp, ending
+     1    Applying SWU for eip %X esp %X ebp %X args %X
+     1    Result eip %X esp %X ebp %X args %X
+     1    Unwinding trap frame for eip %X esp %X ebp %X
+     1    Applying frame data program for eip %X esp %X ebp %X
+     1    Result eip %X esp %X ebp %X
+     1    Unwind%s: eip %X, esp %X, ebp %X, func %X, first %d, FPO [%d,%d,%d]
+     1    UnwindUnknown: eip %X, esp %X, ebp %X, first %d
+     1      ! Ignoring invalid ebp %X (%X), using esp %X
+     1          ebps %d:%d, ebpf %d, ebpesp %d
+     1          esp changed to %d (%s)
+     1          moved esp+%X to ebp
+     1          esp invalidated
+     1  SymEnumSourceFileTokens
+     1  SymEnumSourceFiles
+     1  SymEnumSourceFilesW
+     1  SymGetSourceFile
+     1  SymGetSourceFileChecksum
+     1  SymGetSourceFileChecksumW
+     1  SymGetSourceFileFromToken
+     1  SymGetSourceFileFromTokenW
+     1  SymGetSourceFileToken
+     1  SymGetSourceFileTokenW
+     1  SymGetSourceFileW
+     1  SourceFileName
+     1  instance constructor of a class with virtual base
+     1  class is intrinsic type
+     1  can't be base class, or method can't be overridden
+     1  is ref class/struct
+     1  is value class/struct
+     1  is interface class/struct
+     1  is objective-c class interface/implementation
+     1  SourceFiles
+     1  sourceFile
+     1  sourceFileID
+     1  class
+     1  $T0 $ebp = $eip $T0 4 + ^ = $ebp $T0 ^ = $esp $T0 8 + =
+     1  $T0 .raSearch 4 - = $ebp $T0 ^ = $eip $T0 4 + ^ = $esp $T0 8 + =
+     1  $T2 $esp = $T0 .raSearchStart = $eip $T0 ^ = $esp $T0 4 + = $ebp $ebp = $ebx $ebx =
+     1  $T0 $esp = $eip $T0 ^ = $esp $T0 4 + = $ebp $ebp = $ebx $ebx = $eax $eax = $ecx $ecx = $edx $edx = $esi $esi = $edi $edi =
+     1  $T2 $esp = $T0 .raSearchStart =
+     1  The debugger SYMSRV client could not find a UNC store specified
+     1  The debugger SYMSRV client failed accessing an UNC path. This could be
+     1  The debugger SYMSRV client failed accessing an UNC store.
+     1  Consider cleaning your cache* directory. (<debugger install directory>\sym)
+     1  The process that you are attempting to attach to is already being debugged. Only one debugger can be invasively attached to a process at a time. A non-invasive attach is still possible when another debugger is attached.
+     1  Please consider cleaning your cache* directory. (<debugger install directory>\sym).
+     1  The debugger failed while allocating memory for internal structures.
+     1  The debugger failed reading the PE image header for the module.
+     1  an obsolete or invalid format. Run !chksym to see more detailed
+     1  The debugger failed allocating memory for internal structures.
+     1  The following %s did not respond and were excluded during symbol loading:
+     1  Unable to release the symbol server resources (please try later or restart the debugger)
+     1  $T0 .raSearchStart = $eip $T0 ^ = $esp $T0 4 + = $ebp $T0 
+     1          name="Microsoft.Windows.DebuggersAndTools"
+     1          processorArchitecture="amd64"
+     1    <description>Windows Debuggers and Tools</description>
+     1  RecvResponse
+     1  ERROR_BAD_NET_RESP
+     1  ERROR_HTTP_INVALID_SERVER_RESPONSE
+     1  WINHTTP_CALLBACK_STATUS_RECEIVING_RESPONSE
+     1  WINHTTP_CALLBACK_STATUS_RESPONSE_RECEIVED
+     1  WINHTTP_CALLBACK_STATUS_INTERMEDIATE_RESPONSE
+     1  WINHTTP_OPTION_RECEIVE_RESPONSE_TIMEOUT
+     1  WINHTTP_OPTION_MAX_RESPONSE_HEADER_SIZE
+     1  WINHTTP_OPTION_MAX_RESPONSE_DRAIN_SIZE
+     1  WinHttpReceiveResponse()
+     1  ForceFailure
+     1  SbFilterProcedure_DwmApiNamespace
+     1  (No kernel debugger is present.) Respond with:
+     1  Unrecognized response.
+     1      processorArchitecture="amd64"
+     1  Microsoft Desktop Window Manager API
+     1  ApipRenderFlick
+     1  ApiRenderGesture
+     1  jobserver
+     1  ServiceFlags
+     1  ?_ReportUnobservedException@details@Concurrency@@YAXXZ
+     1  RESPH
+     1  RESPA;
+     1  9RESPt
+     1  ESPI
+     1  D$ RESP
+     1  onecore\base\appmodel\statemanager\apiset\lib\statespace.cpp
+     1  DwmRenderDesktopForDDA
+     1  ReplaceFileFromAppW
+     1  RoResolveNamespace
+     1  RegisterPointerHooks
+     1  XboxGetMultiplaneOverlayPriority
+     1  GetUserChoiceForUrl
+     1  CreateDebuggerMux
+     1  Shell_AddOverlay
+     1  Shell_RemoveOverlay
+     1  SE_COM_AddHook
+     1  SE_WINRT_AddHook
+     1  SE_WINRT_HookObject
+     1  GetPackageExecutionContextForDeviceFamilyName
+     1  AudioPolicyManagerExtension_OnDeviceFormatChanged
+     1  GetDefaultSpatialRenderingMode
+     1  BluetoothSendAuthenticationResponseEx
+     1  ClusterFreeMrrResponse
+     1  FinalizeExclusiveResourceForPackageActivation
+     1  PrepareExclusiveResourceForPackageActivation
+     1  DoesPackageHaveElevationCapability
+     1  DoesPackageHaveUIAccessCapability
+     1  DoesPluginSupportCentennial
+     1  CreateMetafileRenderer
+     1  HcsCreateComputeSystemInNamespace
+     1  HcsEnumerateComputeSystemsInNamespace
+     1  HcsOpenComputeSystemInNamespace
+     1  HcnCloseNamespace
+     1  HcnCreateNamespace
+     1  HcnDeleteNamespace
+     1  HcnEnumerateNamespaces
+     1  HcnModifyNamespace
+     1  HcnOpenNamespace
+     1  HcnQueryNamespaceProperties
+     1  SQLParamData
+     1  CloseOverlayPaths
+     1  EnumOverlayPaths
+     1  GetLanguageOverlayPackageFamilyName
+     1  OpenOverlayPaths
+     1  GetOverlayFilePath
+     1  FetchLanguageOverlayPackageForFirstLogon
+     1  OverlaySetPreferredUILanguages
+     1  PrimaryTerminalAndHookWorker
+     1  CallFileCopyHook
+     1  SHELL32_CallFileCopyHooks
+     1  SHELL32_GetIconOverlayManager
+     1  SHELL32_IconOverlayManagerInit
+     1  SHELL32_RefreshOverlayImages
+     1  SHCloneSpecialIDList
+     1  XamlControlsTestHookCreateLoopingSelector
+     1  wuceffects.dll
+     1  unenrollhook.dll
+     1  ext-ms-win-shell-comctl32-window-l1-1-0.dll
+     1  ext-ms-win-rtcore-ntuser-window-l1-1-0.dll
+     1  ext-ms-win-rtcore-ntuser-window-ext-l1-1-1.dll
+     1  ext-ms-win-rtcore-ntuser-window-ansi-l1-1-0.dll
+     1  ext-ms-win-resources-languageoverlay-l1-1-3.dll
+     1  ext-ms-win-resources-languageoverlay-l1-1-2.dll
+     1  ext-ms-win-resources-languageoverlay-l1-1-1.dll
+     1  ext-ms-win-resources-languageoverlay-l1-1-0.dll
+     1  ext-ms-win-ntuser-window-l1-1-4.dll
+     1  ext-ms-win-ntuser-window-l1-1-3.dll
+     1  ext-ms-win-ntuser-window-l1-1-2.dll
+     1  ext-ms-win-ntuser-window-l1-1-1.dll
+     1  ext-ms-win-gdi-render-l1-1-0.dll
+     1  ext-ms-win-gaming-gamechatoverlay-l1-1-0.dll
+     1  api-ms-win-shell-namespace-l1-1-0.dll
+     1  api-ms-win-shcore-obsolete-l1-1-0.dll
+     1  api-ms-win-rtcore-ntuser-window-l1-1-0.dll
+     1  api-ms-win-ntuser-ie-window-l1-1-0.dll
+     1  api-ms-win-eventing-obsolete-l1-1-0.dll
+     1  api-ms-win-core-string-obsolete-l1-1-1.dll
+     1  api-ms-win-core-shlwapi-obsolete-l1-2-0.dll
+     1  api-ms-win-core-processtopology-obsolete-l1-1-1.dll
+     1  api-ms-win-core-processtopology-obsolete-l1-1-0.dll
+     1  api-ms-win-core-namespace-ansi-l1-1-0.dll
+     1  api-ms-onecoreuap-print-render-l1-1-0.dll
+     1  WriteStoreContentTypesProps
+     1  HandleEasMeetingResponseForMeetingNotification
+     1  HandleEasMeetingResponseForAppointment
+     1  IsNonInboxAllUserPackageSpecificPackage
+     1  DoesPerUserStoreExist
+     1  RepairResourcesPriAclsImplementation
+     1  MergeSystemResourceFilesImplementation
+     1  AvQuerySystemResponsiveness
+     1  ImageList_SetOverlayImage
+     1  ParseCMCResponse
+     1  IsCmcResponseForAttestation
+     1  FreeCMCResponse
+     1  CreateDirect3D11SurfaceFromDXGISurface
+     1  CreateDirect3D11DeviceFromDXGIDevice
+     1  HandleWebDavMeetingResponseForMeetingNotification
+     1  HandleWebDavMeetingResponseForAppointment
+     1  DevObjClassNameFromGuid
+     1  NetDfsGetSupportedNamespaceVersion
+     1  EnsurePolicyComplianceForSource
+     1  CleanupPolicyComplianceEnsuranceForSource
+     1  DnsServiceFreeInstance
+     1  DsMakeSpnW
+     1  DsMakeSpnA
+     1  RegisterMacroControls
+     1  GetElementMacro
+     1  GetCachedDWriteRenderTarget
+     1  CacheDWriteRenderTarget
+     1  Int_FwValidateComplianceAndReduceFirewallRuleToVersion
+     1  FwConstructRemoteMachineSPN
+     1  FaxEnumJobsW
+     1  FaxEnumJobsExW
+     1  FaxEnumJobsExA
+     1  FaxEnumJobsA
+     1  GdipSetTextRenderingHint
+     1  GdipSetRenderingOrigin
+     1  GdipGetTextRenderingHint
+     1  HttpSendResponseEntityBody
+     1  HttpSendHttpResponse
+     1  HttpFlushResponseCache
+     1  ShutdownInProcTraceFlushTrigger
+     1  InitializeInProcTraceFlushTrigger
+     1  LsaIFreeFilterInboundNamespaceResult
+     1  LsaIFilterNamespace
+     1  LsaIFilterInboundNamespace
+     1  MFCreateVideoRendererActivate
+     1  MFCreateVideoRenderer
+     1  MFCreateAudioRendererActivate
+     1  MFCreateAudioRenderer
+     1  MFTraceFuncEnter
+     1  MFStreamDescriptorProtectMediaType
+     1  MFGetAttributesAsBlobSize
+     1  MFCreateStreamDescriptor
+     1  MprSetupIpInIpInterfaceFriendlyNameFree
+     1  MprSetupIpInIpInterfaceFriendlyNameEnum
+     1  NdfGetTraceFile
+     1  DSInstanceFromSetupEx
+     1  DSInstanceFromNameEx
+     1  DSInstanceFromNTDSAddrEx
+     1  DsFreeSpnArrayW
+     1  DsFreeSpnArrayA
+     1  DsClientMakeSpnForTargetServerW
+     1  DsClientMakeSpnForTargetServerA
+     1  GetNetResourceFromLocalPathW
+     1  OleUIPasteSpecialW
+     1  OleUIPasteSpecialA
+     1  OneSettingsGetResponseWideStringProperty
+     1  OneSettingsGetResponseStringProperty
+     1  OneSettingsGetResponseDwordProperty
+     1  OneSettingsFreeDownloadResponse
+     1  OneXUIResponse
+     1  PeerCollabGetInvitationResponse
+     1  HandleMeetingResponseForAppointment
+     1  CreateRecurrenceFromData
+     1  PropVariantToBSTR
+     1  PAL_ServiceFreeTransientObjectSecurityAttribute
+     1  HamDisconnectFromServer
+     1  HamDisconnectForStateChangeNotifications
+     1  HamDisconnectForSessionState
+     1  HamDisconnectForServicing
+     1  HamDisconnectForFullTrust
+     1  HamDisconnectForDebugging
+     1  HamDebugTerminatePackage
+     1  HamDebugSuspendPackage
+     1  HamDebugQueryPackageState
+     1  HamDebugOpenPackageHandle
+     1  HamDebugModeEnable
+     1  HamDebugClosePackageHandle
+     1  HttpSendIdentifyResponse
+     1  HTTP2TestHook
+     1  SamDeleteUser
+     1  SamDeleteGroup
+     1  SamDeleteAlias
+     1  SamDsExtFree
+     1  SamDsExtAlloc
+     1  SceFreeProfileMemory
+     1  SetupGetSourceFileLocationW
+     1  SetupDiClassNameFromGuidExW
+     1  SHGetIconOverlayIndexW
+     1  SHGetIconOverlayIndexA
+     1  StrRetToBSTR
+     1  SpFileQueueNodeGetSourceFilename
+     1  SqmIsNamespaceEnabled
+     1  SqmAddToStreamDWord64
+     1  SqmAddToStreamDWord
+     1  SrpDoesPolicyAllowAppExecution
+     1  UnadviseHook
+     1  AdviseHook
+     1  TpmGetPhysicalPresenceResponse
+     1  TpmCertParseHealthResponse
+     1  EnterpriseResourceManager_UnenrollHook
+     1  IEGetUserPrivateNamespaceName
+     1  StartAndWaitForServiceForUser
+     1  IsActiveDebugger
+     1  CompressWhitespaceNW
+     1  BufferedPaintRenderAnimation
+     1  ToplDeleteSpanningTreeEdges
+     1  WdiGetScenarioInstanceFilePath
+     1  WdiGetInstanceFilePath
+     1  WsTrimXmlWhitespace
+     1  WsGetPrefixFromNamespace
+     1  WsGetNamespaceFromPrefix
+     1  WerpSetReportNamespaceParameter
+     1  EvtRender
+     1  EvtCreateRenderContext
+     1  GetHinstanceByNameSpace
+     1  InternetGetLastResponseInfoW
+     1  InternetGetLastResponseInfoA
+     1  FreeUrlCacheSpaceW
+     1  FreeUrlCacheSpaceA
+     1  AppCacheFreeSpace
+     1  AppCacheFreeIESpace
+     1  EnumJobsW
+     1  sqlite3_wal_hook
+     1  sqlite3_update_hook
+     1  sqlite3_rollback_hook
+     1  sqlite3_commit_hook
+     1  WlanSendUIResponse
+     1  WSDXMLGetNameFromBuiltinNamespace
+     1  AntiTheftUnprotectDeviceFromOOBE
+     1  FreeDeviceClaimsResponse
+     1  SourceFileEfsVersion
+     1  processAttributesPresent
+     1  threadAttributesPresent
+     1  win32AttributesPresent
+     1  GetDiskFreeSpaceHr
+     1  GetWinDiskFreeSpaceHr
+     1  StateSpace::Create
+     1  CCDCEF
+     1  GetDiskFreeSpaceEx %u path %ws
+     1  GetDiskFreeSpaceEx %u path %ws windowsPath %ws  attrib %u
+     1  DelayLoadFailureHookLookup
+     1  GetAdjustObjectAttributesForPrivateNamespaceRoutine
+     1  NTDLL.RtlQueryPerformanceFrequency
+     1  ReplaceFileExInternal
+     1  %PROGRAMDATA%
+     1  Session Manager\NamespaceSeparation
+     1  Disables the UserMode exception on invalid reg handle unless there is debugger
+     1  Disables the UserMode exception on invalid handle unless there is debugger
+     1  StateSpace::GetStateVersion
+     1  StateSpace::SetStateVersion
+     1  StateSpace::LoadHive
+     1  StateSpace::GetHive
+     1  ESPLH
+     1  CloseSpoolFileHandle
+     1  WcsGetDefaultRenderingIntent
+     1  rtsssrrrrr
+     1  _o__timespec32_get
+     1  _o__timespec64_get
+     1  _timespec32_get
+     1  _timespec64_get
+     1  responseHeaders
+     1  CertAddRefServerOcspResponse
+     1  CertAddRefServerOcspResponseContext
+     1  HTTPResponseHeadersInfo
+     1  OCSPResponse
+     1  Response
+     1  OCSP_SUCCESSFUL_RESPONSE
+     1  OCSP_MALFORMED_REQUEST_RESPONSE
+     1  OCSP_INTERNAL_ERROR_RESPONSE
+     1  OCSP_TRY_LATER_RESPONSE
+     1  OCSP_SIG_REQUIRED_RESPONSE
+     1  OCSP_UNAUTHORIZED_RESPONSE
+     1  CRYPTNET_URL_CACHE_RESPONSE_NONE
+     1  CRYPTNET_URL_CACHE_RESPONSE_HTTP
+     1  responseValidated
+     1  URLCacheResponseInfo
+     1  CONTEXT_OID_OCSP_RESP
+     1  SrvOcspRespMinValiditySeconds
+     1  SrvOcspRespUrlRetrievalTimeoutMilliseconds
+     1  SrvOcspRespMaxBeforeNextUpdateSeconds
+     1  SrvOcspRespMinBeforeNextUpdateSeconds
+     1  SrvOcspRespMinAfterNextUpdateSeconds
+     1  REASON_OCSP_RESPONSE_RETRIEVAL_ERROR
+     1  REASON_OCSP_RESPONSE_NOT_FRESH
+     1  CryptCATAdminPauseServiceForBackup
+     1  NtGdiDdDDICheckMultiPlaneOverlaySupport
+     1  NtGdiDdDDICheckMultiPlaneOverlaySupport2
+     1  NtGdiDdDDICheckMultiPlaneOverlaySupport3
+     1  NtGdiDdDDICreateOverlay
+     1  NtGdiDdDDIDestroyOverlay
+     1  NtGdiDdDDIFlipOverlay
+     1  NtGdiDdDDIGetMultiPlaneOverlayCaps
+     1  NtGdiDdDDIGetOverlayState
+     1  NtGdiDdDDIOpenResourceFromNtHandle
+     1  NtGdiDdDDIPresentMultiPlaneOverlay
+     1  NtGdiDdDDIPresentMultiPlaneOverlay2
+     1  NtGdiDdDDIPresentMultiPlaneOverlay3
+     1  NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName
+     1  NtGdiDdDDIRemoveSurfaceFromSwapChain
+     1  NtGdiDdDDIRender
+     1  NtGdiDdDDIUpdateOverlay
+     1  NtMITSetInputObservationState
+     1  NtQueryCompositionSurfaceRenderingRealization
+     1  SbFilterProcedure_AeNamespace
+     1  I_RpcMarshalBindingHandleAndInterfaceForNDF
+     1  NdrCreateServerInterfaceFromStub
+     1  NdrGetBaseInterfaceFromStub
+     1  NdrMesProcEncodeDecode
+     1  RpcVerifierProbSecureDataCorruption
+     1  _CrtSetAllocHook
+     1  _CrtSetReportHook
+     1  _CrtSetReportHook2
+     1  D3DKMTCheckMultiPlaneOverlaySupport
+     1  WIN32U.NtGdiDdDDICheckMultiPlaneOverlaySupport
+     1  WIN32U.NtGdiDdDDICheckMultiPlaneOverlaySupport2
+     1  WIN32U.NtGdiDdDDICheckMultiPlaneOverlaySupport3
+     1  WIN32U.NtGdiDdDDICreateOverlay
+     1  WIN32U.NtGdiDdDDIDestroyOverlay
+     1  WIN32U.NtGdiDdDDIFlipOverlay
+     1  WIN32U.NtGdiDdDDIGetMultiPlaneOverlayCaps
+     1  WIN32U.NtGdiDdDDIGetOverlayState
+     1  WIN32U.NtGdiDdDDIOpenResourceFromNtHandle
+     1  D3DKMTPresentMultiPlaneOverlay
+     1  WIN32U.NtGdiDdDDIPresentMultiPlaneOverlay
+     1  WIN32U.NtGdiDdDDIPresentMultiPlaneOverlay2
+     1  WIN32U.NtGdiDdDDIPresentMultiPlaneOverlay3
+     1  WIN32U.NtGdiDdDDIQueryRemoteVidPnSourceFromGdiDisplayName
+     1  WIN32U.NtGdiDdDDIRemoveSurfaceFromSwapChain
+     1  WIN32U.NtGdiDdDDIRender
+     1  WIN32U.NtGdiDdDDIUpdateOverlay
+     1  RegisterClassNameW
+     1  InitDManipHook
+     1  NotifyOverlayWindow
+     1  RegisterDManipHook
+     1  RegisterServicesProcess
+     1  RegisterUserApiHook
+     1  SetMirrorRendering
+     1  SetWindowsHookA
+     1  SetWindowsHookExAW
+     1  SetWindowsHookW
+     1  UnhookWindowsHook
+     1  UnregisterUserApiHook
+     1  forceFocusBasedMouseWheel
+     1  Window Manager
+     1  iZXYYUUSNobs
+     1  CMessageCall::RpcSendRequestReceiveResponse
+     1  CAsyncCall::RpcReceiveResponse
+     1  onecore\com\combase\catalog\class.cxx
+     1  6>tIonecore\com\combase\class\compobj.cxx
+     1  onecore\com\combase\class\tls.cxx
+     1  Dispatching call on class factory
+     1  HookSwitchHookEnabledEvent
+     1  onecore\com\combase\class\cocrguid.cxx
+     1  CAsyncCall::RpcSendResponse
+     1  If the issue you are debugging is unrelated to this wait, condition variable timeouts can be disabled for the duration of this function with the following debugger command:
+     1  Unhandled response message type
+     1  IInterfaceFromWindowProp
+     1  IOleInPlaceFrame
+     1  SamDesired
+     1  WinRtClassActivationInfoDebuggerPresent
+     1  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComTreatAsClasses const RegistrationStore::NodeSpec::ComTreatAsClasses,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComTreatAsClassRegistration const RegistrationStore::NodeSpec::ComTreatAsClassRegistration,struct ComTreatAsClassRegistrationEntryProperties,enum ComTreatAsClassRegistrationEntryPropertyFlags>,struct _GUID>::GetChildNameByIndexHelper
+     1  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComTypeLibs const RegistrationStore::NodeSpec::ComTypeLibs,class RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComTypeLib const RegistrationStore::NodeSpec::ComTypeLib,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComTypeLibVersionRegistration const RegistrationStore::NodeSpec::ComTypeLibVersionRegistration,struct ComTypeLibVersionRegistrationEntryProperties,enum ComTypeLibVersionRegistrationEntryPropertyFlags>,struct HSTRING__ *>,struct _GUID>::GetChildNameByIndexHelper
+     1  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComProxyStubs const RegistrationStore::NodeSpec::ComProxyStubs,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComProxyStubRegistration const RegistrationStore::NodeSpec::ComProxyStubRegistration,struct ComProxyStubRegistrationEntryProperties,enum ComProxyStubRegistrationEntryPropertyFlags>,struct _GUID>::GetChildNameByIndexHelper
+     1  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComInterfaces const RegistrationStore::NodeSpec::ComInterfaces,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComInterfaceRegistration const RegistrationStore::NodeSpec::ComInterfaceRegistration,struct ComInterfaceRegistrationEntryProperties,enum ComInterfaceRegistrationEntryPropertyFlags>,struct _GUID>::GetChildNameByIndexHelper
+     1  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComClasses const RegistrationStore::NodeSpec::ComClasses,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComClassRegistration const RegistrationStore::NodeSpec::ComClassRegistration,struct ComClassRegistrationEntryProperties,enum ComClassRegistrationEntryPropertyFlags>,struct _GUID>::GetChildNameByIndexHelper
+     1  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComServers const RegistrationStore::NodeSpec::ComServers,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComServerRegistration const RegistrationStore::NodeSpec::ComServerRegistration,struct ComServerRegistrationEntryProperties,enum ComServerRegistrationEntryPropertyFlags>,unsigned int>::GetChildNameByIndexHelper
+     1  RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComGuidIndex const RegistrationStore::NodeSpec::ComGuidIndex,class RegistrationStore::StronglyTypedCollectionNode<&public: static struct NodeSpec::ComGuidIndexEntry const RegistrationStore::NodeSpec::ComGuidIndexEntry,class RegistrationStore::StronglyTypedEntryNode<&public: static struct NodeSpec::ComPackageForGuidIndex const RegistrationStore::NodeSpec::ComPackageForGuidIndex,struct RegistrationStore::EmptyEntryProperties,unsigned int>,struct HSTRING__ *>,struct _GUID>::GetChildNameByIndexHelper
+     1  As user WinRT class activation is only valid for PTCs
+     1  Attempted to RoRegister inproc class %ws
+     1  onecore\com\combase\class\compapi.cxx
+     1  onecore\com\combase\class\memapi.cxx
+     1  onecore\com\combase\class\cogettreatasclass.cpp
+     1  onecore\com\combase\class\hkole32.cxx
+     1  Software\Microsoft\HookOleObject
+     1  InitHookOle
+     1  UninitHookOle
+     1  CAsyncCall::OutofprocServerGetResponseBuffer
+     1  CErrorChannelHook::ClientNotify
+     1  CGIPTable::_RevokeInterfaceFromGlobal
+     1  onecore\com\combase\dcomrem\apartmenttypespecific.cpp
+     1  WinrtAsyncChannelOperation::OnReceivedOutofprocCompletedResponse
+     1  DeliverCrossThreadResponseToSTA
+     1  DeliverCrossThreadResponseToASTA
+     1  DeliverCrossThreadResponseToMTA
+     1  onecore\com\combase\dcomrem\threadtypespecific.cpp
+     1  onecore\com\combase\dcomrem\streamdatareaderwriter.cpp
+     1  A class factory has returned success, but a NULL object
+     1  Pointer to class factory
+     1  Calling Close after Cancel is unnecessary and prone to hangs since Cancel requires a response         from the server and Close is a blocking operation that will wait until Cancel completes.
+     1  CComActivator::DoGetInstanceFromFile
+     1  CComActivator::DoGetInstanceFromStorage
+     1  Error getting class object for CLSID (%ws), IID (%ws) in DLL (%ws): %!HRESULT!
+     1  Access denied: Activatable class: %ws User sid: %ws
+     1  ComMaxStackTracesPerThread
+     1  ComMaxStackTracesPerProcess
+     1  Class:%ws IID:%ws %!HRESULT!
+     1  ExcelMacrosheet
+     1  Cannot determine process window station due to win32k syscall policy
+     1  Sending auto-retry response due to calls from ASTA on the stack
+     1  Sending auto-retry response to Winrt async call (%u calls already nested)
+     1  An unmarshaling policy check was performed due to %ws and the class %ws was rejected
+     1  DeliverWinrtAsyncResponseInClientApartment with param %p
+     1  Entering wait context with reason=%!BLOCKINGREASON!, waiting for TID=%x, all waits alertable=%!bool!, dispatch all calls=%!bool!, window message dispatch=%!WINDOWMESSAGEDISPATCH!
+     1  Leaving wait context with reason=%!BLOCKINGREASON!, waiting for TID=%x, all waits alertable=%!bool!, dispatch all calls=%!bool!, window message dispatch=%!WINDOWMESSAGEDISPATCH!
+     1  NdrGetBaseInterfaceFromStub %ws failed: %!HRESULT!
+     1  NdrCreateServerInterfaceFromStub %ws failed: %!WINERROR!
+     1  Worker thread exiting early due to change in bulk update rate (test hook)
+     1  Cross-apartment RevokeInterfaceFromGlobal to %#x arriving too late
+     1  destroy window outside of UninitMainThreadWnd hwnd:%p message:%d wparam:%Iu
+     1  ->DefWindowProc(window=%p, msg=%d, wparam=%Iu, lparams=%#Ix)
+     1  Missing async response block in response to Winrt async call
+     1  Invalid status in response message
+     1  Scheduled retry of Winrt async call due to auto-retry response
+     1  Malformed ORPCTHAT is response to Winrt async call
+     1  Failed to retrieve serialized WinRT Async result from response headers: %!HRESULT!
+     1  Cannot deliver response to uninitialized ASTA
+     1  Cannot deliver response to uninitialized MTA
+     1  Cannot deliver response to uninitialized STA
+     1  ACID:%ws Current Apt:%d Class Apt:%d
+     1  CLSID:%ws Current Apt:%d Class Apt:%d
+     1  Suspending activatable class %ws
+     1  Successfully read class entry (PackageId=%S, CLSID=%ws): DisplayName=%S
+     1  Missing class entry (PackageId=%S, CLSID=%ws)
+     1  Corrupt class entry (PackageId=%S, CLSID=%ws): Missing properties %#x, invalid properties %#x
+     1  Failure reading class entry (PackageId=%S, CLSID=%ws): %!HRESULT!
+     1  Corrupt class entry (PackageId=%ws, CLSID=%ws): surrogate server classes must have DllPath
+     1  Corrupt class entry (PackageId=%ws, CLSID=%ws): surrogate server classes must have Threading
+     1  AslpFileGetHeaderAttributesPE failed [%x]
+     1  AslpFileGetHeaderAttributesPE
+     1  CreateJobSet
+     1  ReplaceFile
+     1  api-ms-win-core-namespace-l1-1-0.dll
+     1  namespace
+     1  expected valid name, then whitespace before parameters in processing instruction
+     1  NamespaceCallout
+     1  SupportedNameSpace
+     1  Ws2NameSpaceInstallation
+     1  NameSpace_Catalog5
+     1  NSJOB::SetJobState
+     1  Current_NameSpace_Catalog
+     1  WSAGetServiceClassNameByClassIdA
+     1  WSAGetServiceClassNameByClassIdW
+     1  WSAUnhookBlockingHook
+     1  WSCEnumNameSpaceProviders32
+     1  WSCInstallNameSpaceEx2
+     1  WSCUnInstallNameSpaceEx2
+     1  NameSpace_Callout
+     1  AfdDatagramDropWithAddress
+     1  Wow64PrepareForDebuggerAttach
+     1  MapAndVerifyResourceFileFailure
+     1  SXS: %s() - Caller passed meaningless flags/class combination (0x%08lx/0x%08lx)
+     1  SXS: %s() - caller asked for unknown information class %lu
+     1  LdrpLoadResourceFromAlternativeModule
+     1  ForceFlags
+     1  RtlConvertDeviceFamilyInfoToString
+     1  RtlIsCloudFilesPlaceholder
+     1  RtlOwnerAcesPresent
+     1  RtlpGetDeviceFamilyInfoEnum
+     1  RtlpWow64CtxFromAmd64
+     1  RtlpWow64GetContextOnAmd64
+     1  RtlpWow64SetContextOnAmd64
+     1  ZwCreateJobSet
+     1  ZwCreatePrivateNamespace
+     1  ZwDeletePrivateNamespace
+     1  ZwOpenPrivateNamespace
+     1  LanguageOverlayKeyName
+     1  OverlayPackages
+     1  DeviceForm
+     1  Kernel-OneCore-DeviceFamilyID
+     1  PreferredUILanguagesPending
+     1  Wow64 Emulation Layer
+     1  NT Layer DLL
+     1  Debugger handled exception
+     1  Debugger continued
+     1  An exception is raised so a debugger can load, unload or track symbols and breakpoints within these 16-bit segments.
+     1  Debugger will reply later.
+     1  Debugger cannot provide handle.
+     1  Debugger terminated thread.
+     1  Debugger terminated process.
+     1  Debugger got control C.
+     1  Debugger received RIP exception.
+     1  Debugger received control break.
+     1  Debugger command communication exception.
+     1  {Kernel Debugger Awakened}
+     1  the system debugger was awakened by an interrupt.
+     1  Debugger did not handle the exception.
+     1  {Display Driver Stopped Responding and recovered}
+     1  The specified information class is not a valid information class for the specified object.
+     1  The specified information record length does not match the length required for the specified information class.
+     1  The validation information class requested was invalid.
+     1  The network responded incorrectly.
+     1  The network transport on your computer has closed a network connection because it had to wait too long for a response from the remote computer.
+     1  The transport timed out a request waiting for a response.
+     1  The transport did not receive a release for a pending response.
+     1  The transport had previously responded to a transaction request.
+     1  The parameter(s) passed to the server in the client/server shared memory window were invalid. Too much data may have been put in the shared memory window.
+     1  The transport connection was gracefully closed.
+     1  The contacted server does not support the indicated part of the DFS namespace.
+     1  The application failed to initialize because the window station is shutting down.
+     1  The requested operation did not satisfy one or more constraints associated with the class of the object.
+     1  The directory service detected an attempt to modify the object class of an object.
+     1  Copy protection error - The given DVD's region does not correspond to the
+     1  Debugger Inactive: Windows may have been started without kernel debugging enabled.
+     1  The requested operation is out of order with respect to other operations.
+     1  The remote server sent an invalid response for a file being opened with Client Side Encryption.
+     1  An attempt was made to modify both a KERNEL and normal Extended Attribute (EA) in the same operation.
+     1  The device is not responding and cannot be safely removed.
+     1  The device is unresponsive.
+     1  You can't connect to the file share because it's not secure. This share requires the obsolete SMB1 protocol, which is unsafe and could expose your system to attack.
+     1  A run level switch agent did not respond within the specified timeout.
+     1  Debugger did not perform a state change.
+     1  Debugger has found the application is not idle.
+     1  The modem did not respond to the command sent to it.
+     1  The client failed to respond to the server connect message.
+     1  The Terminal Server security layer detected an error in the protocol stream and has disconnected the client.
+     1  The caller has called a response API, but the response is not expected because the TM did not issue the corresponding request to the caller.
+     1  The object (file, stream, link) corresponding to the handle has been deleted by a transaction savepoint rollback.
+     1  The transaction outcome is unavailable because the resource manager responsible for it has disconnected.
+     1  The object specified could not be created or opened, because its associated TransactionManager is not online.  The TransactionManager must be brought fully Online by calling RecoverTransactionManager to recover to the end of its LogFile before objects in its Transaction or ResourceManager namespaces can be opened.  In addition, errors in writing records to its LogFile can cause a TransactionManager to go offline.
+     1  The specified TransactionManager was unable to create the objects contained in its logfile in the Ob namespace. Therefore, the TransactionManager was unable to recover.
+     1  The specified operation could not be performed on this Superior enlistment, because the enlistment was not created with the corresponding completion response in the NotificationMask.
+     1  Window DC is not available for presentation
+     1  Window handle is invalid
+     1  Notifying indirect display UMDF class driver to abandon current swapchain.
+     1  Notifying indirect display UMDF class driver that indirect display device has been stopped.
+     1  System failed to determine a mode that is supported by both the display adapter and the monitor connected to it.
+     1  Specified content geometry transformation is not supported on the respective VidPN present path.
+     1  Specified gamma ramp is not supported on the respective VidPN present path.
+     1  Multi-sampling is not supported on the respective VidPN present path.
+     1  The operating system asynchronously destroyed the monitor which corresponds to this handle because the operating system's state changed. This error typically occurs because the monitor PDO associated with this handle was removed, the monitor PDO associated with this handle was stopped, or a display mode change occurred. A display mode change occurs when windows sends a WM_DISPLAYCHANGE windows message to applications.
+     1  This function cannot find an actual GDI display device which corresponds to the specified GDI display device name.
+     1  The layer does not exist.
+     1  The operation is not supported by the specified layer.
+     1  The action type is not compatible with the layer.
+     1  The raw context or the provider context is not compatible with the layer.
+     1  TPM 1.2: NV_LoadKey blob requires both owner and blob authorization.
+     1  TPM 2.0: The TPM command's commandSize value is inconsistent with contents of the command buffer; either the size is not the same as the bytes loaded by the hardware interface layer or the value is not large enough to hold a command header.
+     1  The TPM is too busy to respond to the command immediately, but the command could be resubmitted at a later time.
+     1  The claim type requested is not supported.
+     1  Processor did not respond within the timeout period.
+     1  IPsec dropped an incoming ESP packet in authenticated firewall mode. This drop is benign.
+     1  The attribute type is not a supported grouping attribute as defined by a higher layer specification.

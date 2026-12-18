@@ -1,0 +1,107 @@
+=== entries ===
+
+-- disasm from 0x40674e --
+ 0x40674e:	mov qword ptr [rsp + 0xc0], rbx  48 89 9c 24 c0 00 00 00
+ 0x406756:	mov qword ptr [rsp + 0x70], r15  4c 89 7c 24 70
+ 0x40675b:	call 0x38df30                    e8 d0 77 f8 ff
+ 0x406760:	mov dword ptr [r14], r13d        45 89 2e
+ 0x406763:	test rsi, rsi                    48 85 f6
+ 0x406766:	je 0x4068b5                      0f 84 49 01 00 00
+ 0x40676c:	cmp qword ptr [r14 + 0x88], rdi  49 39 be 88 00 00 00
+ 0x406773:	jne 0x40679c                     75 27
+ 0x406775:	call 0x3d0130                    e8 b6 99 fc ff
+ 0x40677a:	mov edx, 0x259                   ba 59 02 00 00
+ 0x40677f:	lea r8, [rip + 0x2961f2]         4c 8d 05 f2 61 29 00
+ 0x406786:	lea rcx, [rip + 0x295eb3]        48 8d 0d b3 5e 29 00
+ 0x40678d:	call 0x3d0250                    e8 be 9a fc ff
+ 0x406792:	mov edx, 0x9a                    ba 9a 00 00 00
+ 0x406797:	jmp 0x406d70                     e9 d4 05 00 00
+ 0x40679c:	mov rcx, qword ptr [r14 + 0x20]  49 8b 4e 20
+ 0x4067a0:	mov rdi, qword ptr [rsi + 0x18]  48 8b 7e 18
+ 0x4067a4:	mov rbx, qword ptr [r14 + 0x10]  49 8b 5e 10
+ 0x4067a8:	call 0x4038c0                    e8 13 d1 ff ff
+
+bytes before 0x40674e: 00e83c9cfcffb8ffffffffe98d060000 | at: 48899c24c00000004c897c2470e8d077
+
+-- disasm from 0x3a4200 --
+ 0x3a4200:	push rbp                         40 55
+ 0x3a4202:	push rbx                         53
+ 0x3a4203:	push rsi                         56
+ 0x3a4204:	push rdi                         57
+ 0x3a4205:	push r12                         41 54
+ 0x3a4207:	push r13                         41 55
+
+=== E8/E9 to 0x3a4200, 0x40674e ===
+ op0xe8 ->0x3a4200: ['0x3a357c', '0x3a35c9', '0x3a3c50', '0x3a3c9c']
+ op0xe8 ->0x40674e: []
+ op0xe9 ->0x3a4200: []
+ op0xe9 ->0x40674e: []
+
+=== qword VA / dword RVA refs to 0x3a4200, 0x40674e ===
+ 0x3a4200 qwordVA=[] dwordRVA=['0x1ce2bb0']
+ 0x40674e qwordVA=[] dwordRVA=['0x79cbf8', '0x79cc08', '0x1ce9bb0', '0x1ce9bb8']
+
+=== E8 call sites to 0x3a4200 context (first 2) ===
+
+-- disasm from 0x3a355c --
+ 0x3a355c:	and al, 0x38                     44 24 38
+ 0x3a355f:	mov rax, qword ptr [rsp + 0x80]  48 8b 84 24 80 00 00 00
+ 0x3a3567:	mov qword ptr [rsp + 0x30], r10  4c 89 54 24 30
+
+-- disasm from 0x3a3c30 --
+ 0x3a3c30:	mov eax, dword ptr [rsp + 0x80]  8b 84 24 80 00 00 00
+ 0x3a3c37:	mov qword ptr [rsp + 0x30], 0    48 c7 44 24 30 00 00 00 00
+
+=== fallthrough into 0x3a4200? bytes before ===
+ 0000b906000000e894c1020033c04883c428c3cccccccccccccccccccccccccc
+
+-- disasm from 0x3a41b0 --
+ 0x3a41b0:	mov eax, 0x28                    b8 28 00 00 00
+ 0x3a41b5:	call 0x3c94b0                    e8 f6 52 02 00
+ 0x3a41ba:	sub rsp, rax                     48 2b e0
+ 0x3a41bd:	call 0x3d0130                    e8 6e bf 02 00
+ 0x3a41c2:	lea r8, [rip + 0x2ce077]         4c 8d 05 77 e0 2c 00
+ 0x3a41c9:	mov edx, 0x15                    ba 15 00 00 00
+ 0x3a41ce:	lea rcx, [rip + 0x2ce073]        48 8d 0d 73 e0 2c 00
+ 0x3a41d5:	call 0x3d0250                    e8 76 c0 02 00
+ 0x3a41da:	xor r8d, r8d                     45 33 c0
+ 0x3a41dd:	mov edx, 0xb1                    ba b1 00 00 00
+ 0x3a41e2:	mov ecx, 6                       b9 06 00 00 00
+ 0x3a41e7:	call 0x3d0380                    e8 94 c1 02 00
+ 0x3a41ec:	xor eax, eax                     33 c0
+ 0x3a41ee:	add rsp, 0x28                    48 83 c4 28
+ 0x3a41f2:	ret                              c3
+ 0x3a41f3:	int3                             cc
+ 0x3a41f4:	int3                             cc
+ 0x3a41f5:	int3                             cc
+ 0x3a41f6:	int3                             cc
+ 0x3a41f7:	int3                             cc
+ 0x3a41f8:	int3                             cc
+ 0x3a41f9:	int3                             cc
+ 0x3a41fa:	int3                             cc
+ 0x3a41fb:	int3                             cc
+ 0x3a41fc:	int3                             cc
+ 0x3a41fd:	int3                             cc
+ 0x3a41fe:	int3                             cc
+ 0x3a41ff:	int3                             cc
+
+=== who reaches 0x40674e: preceding bytes / ret boundary ===
+
+-- disasm from 0x40672e --
+
+=== sites 0x4067dc/0x406ae0 in context ===
+
+-- disasm from 0x4067c4 --
+ 0x4067c4:	test eax, eax                    85 c0
+ 0x4067c6:	je 0x4067e4                      74 1c
+ 0x4067c8:	mov r9, qword ptr [r14 + 0x10]   4d 8b 4e 10
+ 0x4067cc:	lea r8, [rsp + 0x58]             4c 8d 44 24 58
+ 0x4067d1:	mov rdx, qword ptr [r14 + 8]     49 8b 56 08
+
+-- disasm from 0x406ac8 --
+ 0x406ac8:	test eax, eax                    85 c0
+ 0x406aca:	je 0x406ae8                      74 1c
+ 0x406acc:	mov r9, qword ptr [r14 + 0x10]   4d 8b 4e 10
+ 0x406ad0:	lea r8, [rsp + 0x58]             4c 8d 44 24 58
+ 0x406ad5:	mov rdx, qword ptr [r14 + 8]     49 8b 56 08
+done

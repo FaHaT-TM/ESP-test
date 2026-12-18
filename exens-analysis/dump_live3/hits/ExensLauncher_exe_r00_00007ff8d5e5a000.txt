@@ -1,0 +1,9 @@
+base 0x7ff8d5e5a000  size 811008
+eeracontrol.exe
+excel.exe
+microsoftedge.exe
+searchui.exe
+shellexperiencehost.exe
+winword.exe
+Debugger
+WinRtClassActivationInfoDebuggerPresent

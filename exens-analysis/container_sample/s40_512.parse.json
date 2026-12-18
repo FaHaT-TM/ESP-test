@@ -1,0 +1,101 @@
+{
+ "snapshot": "C:\\Users\\1vvv1\\Documents\\.freebuff\\123\\exens-analysis\\container_sample\\s40_512.bin",
+ "size": 512,
+ "paths": 2,
+ "unique_paths": 2,
+ "sys_paths": 0,
+ "boundary": {
+  "joins": [
+   {
+    "from": 224,
+    "to": 336,
+    "gap": 24,
+    "solo_count": 8
+   }
+  ],
+  "candidates": [
+   {
+    "nul_term": 0,
+    "align": 1,
+    "hdr": 24
+   },
+   {
+    "nul_term": 0,
+    "align": 2,
+    "hdr": 24
+   },
+   {
+    "nul_term": 0,
+    "align": 4,
+    "hdr": 24
+   },
+   {
+    "nul_term": 2,
+    "align": 4,
+    "hdr": 20
+   },
+   {
+    "nul_term": 0,
+    "align": 8,
+    "hdr": 24
+   },
+   {
+    "nul_term": 2,
+    "align": 8,
+    "hdr": 16
+   },
+   {
+    "nul_term": 0,
+    "align": 16,
+    "hdr": 16
+   },
+   {
+    "nul_term": 2,
+    "align": 16,
+    "hdr": 16
+   }
+  ],
+  "layout": null,
+  "last_tail": 88
+ },
+ "key_blocks": [
+  {
+   "off": 16,
+   "hex": "5706d3b73b94907a90d265fb422d792a32e68c3d6ade40d9a829624314f4a8b2"
+  },
+  {
+   "off": 128,
+   "hex": "fe27a4f45a29bec16bd5d198781e066fc350e783b62a0c5b60aa271e3e7e3c1c"
+  },
+  {
+   "off": 464,
+   "hex": "fe27a4f45a29bec16bd5d198781e066fc350e783b62a0c5b60aa271e3e7e3c1c"
+  }
+ ],
+ "records": [
+  {
+   "off": 224,
+   "str": "C:\\Windows\\System32\\ApplicationFrameHost.exe",
+   "end": 312,
+   "chars": 44,
+   "hdr_start": null,
+   "hdr_hex": "bd8f616500080080",
+   "tag_u32": 1700892605,
+   "f_u16a": 2048,
+   "f_u16b": 32768,
+   "fields_status": "hypothesis"
+  },
+  {
+   "off": 336,
+   "str": "ProgramData\\Dolby\\DAX3\\RADARHOST\\DSRHost.exe",
+   "end": 424,
+   "chars": 44,
+   "hdr_start": null,
+   "hdr_hex": "ba8f186500090080",
+   "tag_u32": 1696108474,
+   "f_u16a": 2304,
+   "f_u16b": 32768,
+   "fields_status": "hypothesis"
+  }
+ ]
+}

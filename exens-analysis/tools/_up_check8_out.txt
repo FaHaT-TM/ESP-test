@@ -1,0 +1,87 @@
+
+call site 0x3a357c aligned start=0x3a357c bytes=e87f0c0000
+
+-- from 0x3a357c --
+ 0x3a357c:	call 0x3a4200                      e8 7f 0c 00 00
+ 0x3a3581:	add rsp, 0x58                      48 83 c4 58
+ 0x3a3585:	ret                                c3
+ 0x3a3586:	int3                               cc
+ 0x3a3587:	int3                               cc
+ 0x3a3588:	int3                               cc
+ 0x3a3589:	int3                               cc
+ 0x3a358a:	int3                               cc
+ 0x3a358b:	int3                               cc
+ 0x3a358c:	int3                               cc
+ 0x3a358d:	int3                               cc
+ 0x3a358e:	int3                               cc
+ 0x3a358f:	int3                               cc
+
+call site 0x3a35c9 aligned start=0x3a35c9 bytes=e8320c0000
+
+-- from 0x3a35c9 --
+ 0x3a35c9:	call 0x3a4200                      e8 32 0c 00 00
+ 0x3a35ce:	add rsp, 0x58                      48 83 c4 58
+ 0x3a35d2:	ret                                c3
+ 0x3a35d3:	int3                               cc
+ 0x3a35d4:	int3                               cc
+ 0x3a35d5:	int3                               cc
+ 0x3a35d6:	int3                               cc
+ 0x3a35d7:	int3                               cc
+ 0x3a35d8:	int3                               cc
+ 0x3a35d9:	int3                               cc
+ 0x3a35da:	int3                               cc
+ 0x3a35db:	int3                               cc
+ 0x3a35dc:	int3                               cc
+ 0x3a35dd:	int3                               cc
+ 0x3a35de:	int3                               cc
+ 0x3a35df:	int3                               cc
+
+call site 0x3a3c50 aligned start=0x3a3c50 bytes=e8ab050000
+
+-- from 0x3a3c50 --
+ 0x3a3c50:	call 0x3a4200                      e8 ab 05 00 00
+ 0x3a3c55:	add rsp, 0x58                      48 83 c4 58
+ 0x3a3c59:	ret                                c3
+ 0x3a3c5a:	int3                               cc
+ 0x3a3c5b:	int3                               cc
+ 0x3a3c5c:	int3                               cc
+ 0x3a3c5d:	int3                               cc
+ 0x3a3c5e:	int3                               cc
+ 0x3a3c5f:	int3                               cc
+ 0x3a3c60:	mov eax, 0x58                      b8 58 00 00 00
+
+call site 0x3a3c9c aligned start=0x3a3c9c bytes=e85f050000
+
+-- from 0x3a3c9c --
+ 0x3a3c9c:	call 0x3a4200                      e8 5f 05 00 00
+ 0x3a3ca1:	add rsp, 0x58                      48 83 c4 58
+ 0x3a3ca5:	ret                                c3
+ 0x3a3ca6:	int3                               cc
+ 0x3a3ca7:	int3                               cc
+ 0x3a3ca8:	int3                               cc
+ 0x3a3ca9:	int3                               cc
+ 0x3a3caa:	int3                               cc
+ 0x3a3cab:	int3                               cc
+ 0x3a3cac:	int3                               cc
+ 0x3a3cad:	int3                               cc
+ 0x3a3cae:	int3                               cc
+ 0x3a3caf:	int3                               cc
+
+=== refs to 0x4066d0 entry ===
+ op0xe8: []
+ op0xe9: ['0x404b5c', '0x404b8c', '0x404bba', '0x404eca', '0x4051dc', '0x40520c', '0x40523a', '0x40543a', '0x40573c', '0x40576c', '0x40579a']
+ qwordVA: []
+ dwordRVA: ['0x79cbf4', '0x79cc04', '0x1ce9ba4', '0x1ce9bac']
+
+=== refs to 0x3a4200 entry ===
+ op0xe8: ['0x3a357c', '0x3a35c9', '0x3a3c50', '0x3a3c9c']
+ op0xe9: []
+ qwordVA: []
+ dwordRVA: ['0x1ce2bb0']
+
+=== refs to 0x544fd0 entry (repeat clean) ===
+ op0xe8: []
+ op0xe9: []
+ qwordVA: ['0x7439e8', '0x743b18', '0x743c28', '0x743d18', '0x743e48']
+ dwordRVA: ['0x1cff4dc']
+done

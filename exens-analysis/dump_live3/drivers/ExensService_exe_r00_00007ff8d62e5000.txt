@@ -1,0 +1,4 @@
+base 0x7ff8d62e5000  size 53248
+WinSock 2.0     %08X-%08X       Ws2_32SpinCount Ws2_32NumHandleBuckets  System\CurrentControlSet\Services\Winsock2\Parameters   System\CurrentControlSet\Services\WinSock2\Parameters   PermittedLspCategories  A p p F u l l P a t h
+umHandleBuckets  System\CurrentControlSet\Services\Winsock2\Parameters   System\CurrentControlSet\Services\WinSock2\Parameters   PermittedLspCategories  A p p F u l l P a t h           % S y s t e m R o o t % \ s y s t e m 3 2 \ m s w s o c
+ws2_32\src\event.cpp     minio\sockets\winsock2\ws2_32\src\getproto.cpp  System\CurrentControlSet\Services\Tcpip\Parameters      DataBasePath    DRIVERS\ETC\    \       protocol    #           _CLUSTER_NETWORK_NAME_  _ C L U S T E R _ N E T

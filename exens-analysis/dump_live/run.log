@@ -1,0 +1,39 @@
+pid 10600  base 0x7ff6cd4b0000  module 30519296  C:\Program Files\Exens\ExensService.exe
+image 30519296 bytes, rebuilt PE 30473728 bytes
+saved 284 regions
+baseline scan; start the game now
+[  26s] no new names
+[  54s] no new names
+[  82s] no new names
+[ 110s] no new names
+[ 138s] no new names
+[ 166s] no new names
+  s_setup.exe
+[ 195s] ExensLauncher.exe 0x50829000: +1 names
+[ 225s] no new names
+[ 253s] no new names
+[ 281s] no new names
+[ 309s] no new names
+[ 337s] no new names
+[ 366s] no new names
+  ice.exe
+[ 394s] ExensLauncher.exe 0x50829000: +1 names
+[ 423s] no new names
+[ 451s] no new names
+[ 479s] no new names
+[ 507s] no new names
+[ 535s] no new names
+[ 565s] no new names
+[ 595s] no new names
+[ 626s] no new names
+[ 658s] no new names
+[ 688s] no new names
+[ 719s] no new names
+[ 749s] no new names
+[ 780s] no new names
+[ 811s] no new names
+[ 843s] no new names
+[ 875s] no new names
+[ 907s] no new names
+full dump of ExensService.exe -> C:\Users\1vvv1\Documents\.freebuff\exens-analysis\dump_live\session
+hits 104, summary C:\Users\1vvv1\Documents\.freebuff\exens-analysis\dump_live\summary.txt

@@ -1,0 +1,421 @@
+
+--- disasm from RVA 0x3a44a0 len 288 ---
+ 0x3a44a0:	add eax, 0xcd8b4100     	05 00 41 8b cd
+ 0x3a44a5:	sub ecx, 1              	83 e9 01
+ 0x3a44a8:	je 0x3a4584             	0f 84 d6 00 00 00
+ 0x3a44ae:	cmp ecx, 1              	83 f9 01
+ 0x3a44b1:	je 0x3a44c1             	74 0e
+ 0x3a44b3:	test rbx, rbx           	48 85 db
+ 0x3a44b6:	je 0x3a45fe             	0f 84 42 01 00 00
+ 0x3a44bc:	jmp 0x3a45a9            	e9 e8 00 00 00
+ 0x3a44c1:	mov rcx, qword ptr [rdi + 0x20]	48 8b 4f 20
+ 0x3a44c5:	call 0x4038b0           	e8 e6 f3 05 00
+ 0x3a44ca:	mov r8, qword ptr [rdi + 0x10]	4c 8b 47 10
+ 0x3a44ce:	mov rcx, rax            	48 8b c8
+ 0x3a44d1:	mov rdx, qword ptr [rsp + 0x50]	48 8b 54 24 50
+ 0x3a44d6:	mov r12, rax            	4c 8b e0
+ 0x3a44d9:	call 0x405a90           	e8 b2 15 06 00
+ 0x3a44de:	mov r14, rax            	4c 8b f0
+ 0x3a44e1:	test rax, rax           	48 85 c0
+ 0x3a44e4:	jne 0x3a45a9            	0f 85 bf 00 00 00
+ 0x3a44ea:	mov r13, qword ptr [rsp + 0x60]	4c 8b 6c 24 60
+ 0x3a44ef:	mov ebx, 0x80           	bb 80 00 00 00
+ 0x3a44f4:	call 0x3d9070           	e8 77 4b 03 00
+ 0x3a44f9:	mov rcx, qword ptr [rbp - 0x69]	48 8b 4d 97
+ 0x3a44fd:	call 0x403850           	e8 4e f3 05 00
+ 0x3a4502:	xor r12d, r12d          	45 33 e4
+ 0x3a4505:	mov qword ptr [rbp - 0x69], r12	4c 89 65 97
+ 0x3a4509:	test r13, r13           	4d 85 ed
+ 0x3a450c:	jne 0x3a4522            	75 14
+ 0x3a450e:	test r15, r15           	4d 85 ff
+ 0x3a4511:	je 0x3a4522             	74 0f
+ 0x3a4513:	mov rcx, qword ptr [rdi + 8]	48 8b 4f 08
+ 0x3a4517:	mov rdx, r15            	49 8b d7
+ 0x3a451a:	call 0x403620           	e8 01 f1 05 00
+ 0x3a451f:	mov r13, rax            	4c 8b e8
+ 0x3a4522:	mov rcx, qword ptr [rsi + 0x28]	48 8b 4e 28
+ 0x3a4526:	mov rdx, qword ptr [rcx + 0x78]	48 8b 51 78
+ 0x3a452a:	test rdx, rdx           	48 85 d2
+ 0x3a452d:	jne 0x3a498d            	0f 85 5a 04 00 00
+ 0x3a4533:	call 0x3d0130           	e8 f8 bb 02 00
+ 0x3a4538:	lea r8, [rip + 0x2cdd49]	4c 8d 05 49 dd 2c 00
+ 0x3a453f:	mov edx, 0x131          	ba 31 01 00 00
+ 0x3a4544:	lea rcx, [rip + 0x2cdcfd]	48 8d 0d fd dc 2c 00
+ 0x3a454b:	call 0x3d0250           	e8 00 bd 02 00
+ 0x3a4550:	xor r8d, r8d            	45 33 c0
+ 0x3a4553:	mov edx, 0x96           	ba 96 00 00 00
+ 0x3a4558:	mov ecx, 6              	b9 06 00 00 00
+ 0x3a455d:	call 0x3d0380           	e8 1e be 02 00
+ 0x3a4562:	xor eax, eax            	33 c0
+ 0x3a4564:	mov rcx, qword ptr [rbp - 0x11]	48 8b 4d ef
+ 0x3a4568:	xor rcx, rsp            	48 33 cc
+ 0x3a456b:	call 0x37e610           	e8 a0 a0 fd ff
+ 0x3a4570:	add rsp, 0xf8           	48 81 c4 f8 00 00 00
+ 0x3a4577:	pop r15                 	41 5f
+ 0x3a4579:	pop r14                 	41 5e
+ 0x3a457b:	pop r13                 	41 5d
+ 0x3a457d:	pop r12                 	41 5c
+ 0x3a457f:	pop rdi                 	5f
+ 0x3a4580:	pop rsi                 	5e
+ 0x3a4581:	pop rbx                 	5b
+ 0x3a4582:	pop rbp                 	5d
+ 0x3a4583:	ret                     	c3
+ 0x3a4584:	mov r8, qword ptr [rdi + 0x10]	4c 8b 47 10 <==
+ 0x3a4588:	mov rdx, qword ptr [rsp + 0x50]	48 8b 54 24 50
+ 0x3a458d:	mov rcx, qword ptr [rdi + 8]	48 8b 4f 08
+ 0x3a4591:	call 0x404960           	e8 ca 03 06 00
+ 0x3a4596:	mov r14, rax            	4c 8b f0
+ 0x3a4599:	test rax, rax           	48 85 c0
+ 0x3a459c:	je 0x3a45fe             	74 60
+ 0x3a459e:	mov rcx, rax            	48 8b c8
+ 0x3a45a1:	call 0x404950           	e8 aa 03 06 00
+ 0x3a45a6:	mov r12, rax            	4c 8b e0
+ 0x3a45a9:	mov rcx, qword ptr [rdi + 0x20]	48 8b 4f 20
+ 0x3a45ad:	mov rbx, qword ptr [rdi + 0x10]	48 8b 5f 10
+ 0x3a45b1:	call 0x4038c0           	e8 0a f3 05 00
+ 0x3a45b6:	mov rdx, rax            	48 8b d0
+ 0x3a45b9:	mov r8, rbx             	4c 8b c3
+ 0x3a45bc:	mov rcx, r12            	49 8b cc
+
+bytes before 0x3a4584: ...4881c4f8000000415f415e415d415c5f5e5b5dc3 | at: 4c8b4710488b542450488b4f08e8ca03
+
+--- disasm from RVA 0x404b2c len 16 ---
+ 0x404b2c:	jmp rax                 	ff e0
+ 0x404b2e:	xor eax, eax            	33 c0
+ 0x404b30:	add rsp, 0x20           	48 83 c4 20
+ 0x404b34:	pop rbx                 	5b
+ 0x404b35:	ret                     	c3
+ 0x404b36:	int3                    	cc
+ 0x404b37:	int3                    	cc
+ 0x404b38:	int3                    	cc
+ 0x404b39:	int3                    	cc
+ 0x404b3a:	int3                    	cc
+ 0x404b3b:	int3                    	cc
+  bytes at site: e96f1b0000 (next_ip=0x404b61 target=0x4066d0)
+
+--- disasm from RVA 0x404b5c len 16 ---
+ 0x404b5c:	jmp 0x4066d0            	e9 6f 1b 00 00
+ 0x404b61:	int3                    	cc
+ 0x404b62:	int3                    	cc
+ 0x404b63:	int3                    	cc
+ 0x404b64:	int3                    	cc
+ 0x404b65:	int3                    	cc
+ 0x404b66:	int3                    	cc
+ 0x404b67:	int3                    	cc
+ 0x404b68:	int3                    	cc
+ 0x404b69:	int3                    	cc
+ 0x404b6a:	int3                    	cc
+ 0x404b6b:	int3                    	cc
+  bytes at site: e93f1b0000 (next_ip=0x404b91 target=0x4066d0)
+
+--- disasm from RVA 0x404b8a len 16 ---
+  bytes at site: e9111b0000 (next_ip=0x404bbf target=0x4066d0)
+
+--- disasm from RVA 0x404e9a len 16 ---
+ 0x404e9a:	and al, 0x60            	24 60
+ 0x404e9c:	add rsp, 0x30           	48 83 c4 30
+ 0x404ea0:	pop r15                 	41 5f
+ 0x404ea2:	pop rdi                 	5f
+ 0x404ea3:	pop rsi                 	5e
+ 0x404ea4:	ret                     	c3
+ 0x404ea5:	int3                    	cc
+ 0x404ea6:	int3                    	cc
+ 0x404ea7:	int3                    	cc
+ 0x404ea8:	int3                    	cc
+ 0x404ea9:	int3                    	cc
+  bytes at site: e901180000 (next_ip=0x404ecf target=0x4066d0)
+
+--- disasm from RVA 0x4051ac len 16 ---
+ 0x4051ac:	mov edi, dword ptr [rsp + 0x30]	8b 7c 24 30
+ 0x4051b0:	add rsp, 0x38           	48 83 c4 38
+ 0x4051b4:	ret                     	c3
+ 0x4051b5:	int3                    	cc
+ 0x4051b6:	int3                    	cc
+ 0x4051b7:	int3                    	cc
+ 0x4051b8:	int3                    	cc
+ 0x4051b9:	int3                    	cc
+ 0x4051ba:	int3                    	cc
+ 0x4051bb:	int3                    	cc
+  bytes at site: e9ef140000 (next_ip=0x4051e1 target=0x4066d0)
+
+--- disasm from RVA 0x40540a len 16 ---
+ 0x40540a:	mov edi, dword ptr [rsp + 0x30]	8b 7c 24 30
+ 0x40540e:	add rsp, 0x38           	48 83 c4 38
+ 0x405412:	ret                     	c3
+ 0x405413:	int3                    	cc
+ 0x405414:	int3                    	cc
+ 0x405415:	int3                    	cc
+ 0x405416:	int3                    	cc
+ 0x405417:	int3                    	cc
+ 0x405418:	int3                    	cc
+ 0x405419:	int3                    	cc
+  bytes at site: e991120000 (next_ip=0x40543f target=0x4066d0)
+
+--- disasm from RVA 0x4066d0 len 64 ---
+ 0x4066d0:	push rbp                	40 55 <==
+ 0x4066d2:	push rsi                	56
+ 0x4066d3:	push rdi                	57
+ 0x4066d4:	push r12                	41 54
+ 0x4066d6:	push r13                	41 55
+ 0x4066d8:	push r14                	41 56
+ 0x4066da:	mov eax, 0x78           	b8 78 00 00 00
+ 0x4066df:	call 0x3c94b0           	e8 cc 2d fc ff
+ 0x4066e4:	sub rsp, rax            	48 2b e0
+ 0x4066e7:	mov rax, qword ptr [rip + 0x431a52]	48 8b 05 52 1a 43 00
+ 0x4066ee:	xor rax, rsp            	48 33 c4
+ 0x4066f1:	mov qword ptr [rsp + 0x60], rax	48 89 44 24 60
+ 0x4066f6:	xor ebp, ebp            	33 ed
+ 0x4066f8:	mov qword ptr [rsp + 0x40], r9	4c 89 4c 24 40
+ 0x4066fd:	xor r12d, r12d          	45 33 e4
+ 0x406700:	mov qword ptr [rsp + 0x58], rbp	48 89 6c 24 58
+ 0x406705:	xor edi, edi            	33 ff
+ 0x406707:	mov r13d, r8d           	45 8b e8
+ 0x40670a:	mov rsi, rdx            	48 8b f2
+ 0x40670d:	mov r14, rcx            	4c 8b f1
+
+--- qwords in image range (VA of any known target / code area) around 0x7439e8 ---
+ 0x7439e8: VA 0x7ff6cd9f4fd0 RVA 0x544fd0
+ 0x7439f8: VA 0x7ff6cd9f5040 RVA 0x545040
+ 0x743a08: VA 0x7ff6cd9f52c0 RVA 0x5452c0
+ 0x743a18: VA 0x7ff6cd9f5040 RVA 0x545040
+ 0x743a28: VA 0x7ff6cd9f57d0 RVA 0x5457d0
+ 0x743a38: VA 0x7ff6cd9f5ed0 RVA 0x545ed0
+ 0x743a48: VA 0x7ff6cd9f5f10 RVA 0x545f10
+ 0x743a58: VA 0x7ff6cd9f6050 RVA 0x546050
+ 0x743a68: VA 0x7ff6cd9f6420 RVA 0x546420
+ 0x743a78: VA 0x7ff6cd9f6420 RVA 0x546420
+ 0x743a88: VA 0x7ff6cd9f5b40 RVA 0x545b40
+ 0x743a98: VA 0x7ff6cd9f5ce0 RVA 0x545ce0
+ 0x743aa8: VA 0x7ff6cd9f5b40 RVA 0x545b40
+ 0x743ab8: VA 0x7ff6cd9f5d20 RVA 0x545d20
+ 0x743ac8: VA 0x7ff6cd9f6070 RVA 0x546070
+ 0x743ad8: VA 0x7ff6cd9f6170 RVA 0x546170
+ 0x743ae8: VA 0x7ff6cd9f6180 RVA 0x546180
+ 0x743af8: VA 0x7ff6cd9f62a0 RVA 0x5462a0
+ 0x743b18: VA 0x7ff6cd9f4fd0 RVA 0x544fd0
+ 0x743b28: VA 0x7ff6cd9f50c0 RVA 0x5450c0
+ 0x743b38: VA 0x7ff6cd9f52c0 RVA 0x5452c0
+ 0x743b48: VA 0x7ff6cd9f50c0 RVA 0x5450c0
+ 0x743b58: VA 0x7ff6cd9f57d0 RVA 0x5457d0
+ 0x743b68: VA 0x7ff6cd9f5ed0 RVA 0x545ed0
+ 0x743b78: VA 0x7ff6cd9f5f10 RVA 0x545f10
+ 0x743b88: VA 0x7ff6cd9f6050 RVA 0x546050
+ 0x743b98: VA 0x7ff6cd9f63a0 RVA 0x5463a0
+ 0x743ba8: VA 0x7ff6cd9f63a0 RVA 0x5463a0
+ 0x743bb8: VA 0x7ff6cd9f50c0 RVA 0x5450c0
+ 0x743bc8: VA 0x7ff6cd9f50c0 RVA 0x5450c0
+ 0x743bd8: VA 0x7ff6cd9f6070 RVA 0x546070
+ 0x743be8: VA 0x7ff6cd9f6170 RVA 0x546170
+ 0x743bf8: VA 0x7ff6cd9f62b0 RVA 0x5462b0
+ 0x743c08: VA 0x7ff6cd9f6390 RVA 0x546390
+ 0x743c28: VA 0x7ff6cd9f4fd0 RVA 0x544fd0
+ 0x743c38: VA 0x7ff6cd9f5140 RVA 0x545140
+ 0x743c48: VA 0x7ff6cd9f52c0 RVA 0x5452c0
+ 0x743c58: VA 0x7ff6cd9f5140 RVA 0x545140
+ 0x743c68: VA 0x7ff6cd9f57d0 RVA 0x5457d0
+ 0x743c78: VA 0x7ff6cd9f5ed0 RVA 0x545ed0
+ 0x743c88: VA 0x7ff6cd9f5f10 RVA 0x545f10
+ 0x743c98: VA 0x7ff6cd9f6050 RVA 0x546050
+ 0x743ca8: VA 0x7ff6cd9f5140 RVA 0x545140
+ 0x743cb8: VA 0x7ff6cd9f5140 RVA 0x545140
+ 0x743cc8: VA 0x7ff6cd9f6070 RVA 0x546070
+ 0x743cd8: VA 0x7ff6cd9f6170 RVA 0x546170
+ 0x743ce8: VA 0x7ff6cd9f62b0 RVA 0x5462b0
+ 0x743cf8: VA 0x7ff6cd9f6390 RVA 0x546390
+ 0x743d18: VA 0x7ff6cd9f4fd0 RVA 0x544fd0
+ 0x743d28: VA 0x7ff6cd9f51c0 RVA 0x5451c0
+ 0x743d38: VA 0x7ff6cd9f55a0 RVA 0x5455a0
+ 0x743d48: VA 0x7ff6cd9f51c0 RVA 0x5451c0
+ 0x743d58: VA 0x7ff6cd9f59b0 RVA 0x5459b0
+ 0x743d68: VA 0x7ff6cd9f5ed0 RVA 0x545ed0
+ 0x743d78: VA 0x7ff6cd9f5f10 RVA 0x545f10
+ 0x743d88: VA 0x7ff6cd9f6060 RVA 0x546060
+ 0x743d98: VA 0x7ff6cd9f6510 RVA 0x546510
+ 0x743da8: VA 0x7ff6cd9f6510 RVA 0x546510
+ 0x743db8: VA 0x7ff6cd9f5c10 RVA 0x545c10
+ 0x743dc8: VA 0x7ff6cd9f5d00 RVA 0x545d00
+ 0x743dd8: VA 0x7ff6cd9f5c10 RVA 0x545c10
+ 0x743de8: VA 0x7ff6cd9f5d40 RVA 0x545d40
+ 0x743df8: VA 0x7ff6cd9f6070 RVA 0x546070
+ 0x743e08: VA 0x7ff6cd9f6170 RVA 0x546170
+ 0x743e18: VA 0x7ff6cd9f6180 RVA 0x546180
+ 0x743e28: VA 0x7ff6cd9f62a0 RVA 0x5462a0
+ 0x743e48: VA 0x7ff6cd9f4fd0 RVA 0x544fd0
+ 0x743e58: VA 0x7ff6cd9f5240 RVA 0x545240
+ 0x743e68: VA 0x7ff6cd9f55a0 RVA 0x5455a0
+ 0x743e78: VA 0x7ff6cd9f5240 RVA 0x545240
+ 0x743e88: VA 0x7ff6cd9f59b0 RVA 0x5459b0
+ 0x743e98: VA 0x7ff6cd9f5ed0 RVA 0x545ed0
+ 0x743ea8: VA 0x7ff6cd9f5f10 RVA 0x545f10
+ 0x743eb8: VA 0x7ff6cd9f6060 RVA 0x546060
+ 0x743ec8: VA 0x7ff6cd9f6490 RVA 0x546490
+ 0x743ed8: VA 0x7ff6cd9f6490 RVA 0x546490
+ 0x743ee8: VA 0x7ff6cd9f5240 RVA 0x545240
+ 0x743ef8: VA 0x7ff6cd9f5240 RVA 0x545240
+ 0x743f08: VA 0x7ff6cd9f6070 RVA 0x546070
+ 0x743f18: VA 0x7ff6cd9f6170 RVA 0x546170
+ 0x743f28: VA 0x7ff6cd9f62b0 RVA 0x5462b0
+ 0x743f38: VA 0x7ff6cd9f6390 RVA 0x546390
+ 0x743f50: VA 0x7ff6cdb454f0 RVA 0x6954f0
+ 0x743fa0: VA 0x7ff6cdbf41c8 RVA 0x7441c8
+ 0x743fc8: VA 0x7ff6cdbf41d8 RVA 0x7441d8
+ 0x744020: VA 0x7ff6cdbf41d8 RVA 0x7441d8
+
+--- qwords equal to VA(0x544fd0)=0x7ff6cd9f4fd0 context ---
+ hit 0x7439e8, neighbours qwords:
+   0x7439c8: 0x65646f6365645f73 -
+   0x7439d0: 0x72 -
+   0x7439d8: 0x0 -
+   0x7439e0: 0x1 -
+   0x7439e8: 0x7ff6cd9f4fd0 RVA 0x544fd0
+   0x7439f0: 0x1b -
+   0x7439f8: 0x7ff6cd9f5040 RVA 0x545040
+   0x743a00: 0x3 -
+   0x743a08: 0x7ff6cd9f52c0 RVA 0x5452c0
+ hit 0x743b18, neighbours qwords:
+   0x743af8: 0x7ff6cd9f62a0 RVA 0x5462a0
+   0x743b00: 0x0 -
+   0x743b08: 0x0 -
+   0x743b10: 0x1 -
+   0x743b18: 0x7ff6cd9f4fd0 RVA 0x544fd0
+   0x743b20: 0x1b -
+   0x743b28: 0x7ff6cd9f50c0 RVA 0x5450c0
+   0x743b30: 0x3 -
+   0x743b38: 0x7ff6cd9f52c0 RVA 0x5452c0
+ hit 0x743c28, neighbours qwords:
+   0x743c08: 0x7ff6cd9f6390 RVA 0x546390
+   0x743c10: 0x0 -
+   0x743c18: 0x0 -
+   0x743c20: 0x1 -
+   0x743c28: 0x7ff6cd9f4fd0 RVA 0x544fd0
+   0x743c30: 0x1b -
+   0x743c38: 0x7ff6cd9f5140 RVA 0x545140
+   0x743c40: 0x3 -
+   0x743c48: 0x7ff6cd9f52c0 RVA 0x5452c0
+ hit 0x743d18, neighbours qwords:
+   0x743cf8: 0x7ff6cd9f6390 RVA 0x546390
+   0x743d00: 0x0 -
+   0x743d08: 0x0 -
+   0x743d10: 0x1 -
+   0x743d18: 0x7ff6cd9f4fd0 RVA 0x544fd0
+   0x743d20: 0x1b -
+   0x743d28: 0x7ff6cd9f51c0 RVA 0x5451c0
+   0x743d30: 0x3 -
+   0x743d38: 0x7ff6cd9f55a0 RVA 0x5455a0
+ hit 0x743e48, neighbours qwords:
+   0x743e28: 0x7ff6cd9f62a0 RVA 0x5462a0
+   0x743e30: 0x0 -
+   0x743e38: 0x0 -
+   0x743e40: 0x1 -
+   0x743e48: 0x7ff6cd9f4fd0 RVA 0x544fd0
+   0x743e50: 0x1b -
+   0x743e58: 0x7ff6cd9f5240 RVA 0x545240
+   0x743e60: 0x3 -
+   0x743e68: 0x7ff6cd9f55a0 RVA 0x5455a0
+
+--- dword hits context ---
+ off 0x79cbf4 bytes: 60000000210d04000df40e0008341800d06640004e674000cccb790021000000
+ off 0x79cc04 bytes: d06640004e674000cccb790021000000d06640004e674000cccb790001130200
+ off 0x1ce9ba4 bytes: e05a40003f5b4000accb7900505b4000d0664000b4cb7900d06640004e674000
+ off 0x1ce9bac bytes: accb7900505b4000d0664000b4cb7900d06640004e674000cccb79004e674000
+ off 0x1cff4dc bytes: 949a7b00a04e5400c54f5400a49a7b00d04f540034505400c49c7b0040505400
+
+--- disasm from RVA 0x544e00 len 352 ---
+ 0x544e00:	mov dword ptr [rdi + 8], esi	89 77 08
+ 0x544e03:	mov rbx, qword ptr [rsi + 0x28]	48 8b 5e 28
+ 0x544e07:	add rsi, 0x28           	48 83 c6 28
+ 0x544e0b:	test rbx, rbx           	48 85 db
+ 0x544e0e:	jne 0x544d31            	0f 85 1d ff ff ff
+ 0x544e14:	mov eax, 1              	b8 01 00 00 00
+ 0x544e19:	mov rbx, qword ptr [rsp + 0x30]	48 8b 5c 24 30
+ 0x544e1e:	mov rsi, qword ptr [rsp + 0x38]	48 8b 74 24 38
+ 0x544e23:	add rsp, 0x20           	48 83 c4 20
+ 0x544e27:	pop rdi                 	5f
+ 0x544e28:	ret                     	c3
+ 0x544e29:	call 0x3d0130           	e8 02 b3 e8 ff
+ 0x544e2e:	mov edx, 0x80c          	ba 0c 08 00 00
+ 0x544e33:	jmp 0x544e57            	eb 22
+ 0x544e35:	call 0x3d0130           	e8 f6 b2 e8 ff
+ 0x544e3a:	mov edx, 0x7f0          	ba f0 07 00 00
+ 0x544e3f:	jmp 0x544e57            	eb 16
+ 0x544e41:	call 0x3d0130           	e8 ea b2 e8 ff
+ 0x544e46:	mov edx, 0x7e0          	ba e0 07 00 00
+ 0x544e4b:	jmp 0x544e57            	eb 0a
+ 0x544e4d:	call 0x3d0130           	e8 de b2 e8 ff
+ 0x544e52:	mov edx, 0x7d5          	ba d5 07 00 00
+ 0x544e57:	lea r8, [rip + 0x1fe8fa]	4c 8d 05 fa e8 1f 00
+ 0x544e5e:	lea rcx, [rip + 0x1fe38b]	48 8d 0d 8b e3 1f 00
+ 0x544e65:	call 0x3d0250           	e8 e6 b3 e8 ff
+ 0x544e6a:	mov r9, rbx             	4c 8b cb
+ 0x544e6d:	lea r8, [rip + 0x16df8c]	4c 8d 05 8c df 16 00
+ 0x544e74:	mov edx, 0xfc           	ba fc 00 00 00
+ 0x544e79:	mov ecx, 0x39           	b9 39 00 00 00
+ 0x544e7e:	call 0x3d0380           	e8 fd b4 e8 ff
+ 0x544e83:	mov rbx, qword ptr [rsp + 0x30]	48 8b 5c 24 30
+ 0x544e88:	xor eax, eax            	33 c0
+ 0x544e8a:	mov rsi, qword ptr [rsp + 0x38]	48 8b 74 24 38
+ 0x544e8f:	add rsp, 0x20           	48 83 c4 20
+ 0x544e93:	pop rdi                 	5f
+ 0x544e94:	ret                     	c3
+ 0x544e95:	int3                    	cc
+ 0x544e96:	int3                    	cc
+ 0x544e97:	int3                    	cc
+ 0x544e98:	int3                    	cc
+ 0x544e99:	int3                    	cc
+ 0x544e9a:	int3                    	cc
+ 0x544e9b:	int3                    	cc
+ 0x544e9c:	int3                    	cc
+ 0x544e9d:	int3                    	cc
+ 0x544e9e:	int3                    	cc
+ 0x544e9f:	int3                    	cc
+ 0x544ea0:	mov qword ptr [rsp + 8], rbx	48 89 5c 24 08
+ 0x544ea5:	mov qword ptr [rsp + 0x10], rbp	48 89 6c 24 10
+ 0x544eaa:	mov qword ptr [rsp + 0x18], rsi	48 89 74 24 18
+ 0x544eaf:	mov qword ptr [rsp + 0x20], rdi	48 89 7c 24 20
+ 0x544eb4:	push r14                	41 56
+ 0x544eb6:	mov eax, 0x30           	b8 30 00 00 00
+ 0x544ebb:	call 0x3c94b0           	e8 f0 45 e8 ff
+ 0x544ec0:	sub rsp, rax            	48 2b e0
+ 0x544ec3:	mov rsi, r9             	49 8b f1
+ 0x544ec6:	mov rbp, r8             	49 8b e8
+ 0x544ec9:	mov r14, rdx            	4c 8b f2
+ 0x544ecc:	mov rbx, rcx            	48 8b d9
+ 0x544ecf:	call 0x457510           	e8 3c 26 f1 ff
+ 0x544ed4:	test eax, eax           	85 c0
+ 0x544ed6:	je 0x544f34             	74 5c
+ 0x544ed8:	mov eax, dword ptr [rsp + 0x68]	8b 44 24 68
+ 0x544edc:	mov r9, rsi             	4c 8b ce
+ 0x544edf:	mov rdi, qword ptr [rsp + 0x78]	48 8b 7c 24 78
+ 0x544ee4:	mov r8, rbp             	4c 8b c5
+ 0x544ee7:	mov qword ptr [rsp + 0x28], rdi	48 89 7c 24 28
+ 0x544eec:	mov rdx, r14            	49 8b d6
+ 0x544eef:	mov rcx, rbx            	48 8b cb
+ 0x544ef2:	mov dword ptr [rsp + 0x20], eax	89 44 24 20
+ 0x544ef6:	call 0x543b70           	e8 75 ec ff ff
+ 0x544efb:	test eax, eax           	85 c0
+ 0x544efd:	je 0x544f34             	74 35
+ 0x544eff:	cmp dword ptr [rbx + 0x68], 6	83 7b 68 06
+ 0x544f03:	jne 0x544f51            	75 4c
+ 0x544f05:	call 0x3d0130           	e8 26 b2 e8 ff
+ 0x544f0a:	lea r8, [rip + 0x1fea7f]	4c 8d 05 7f ea 1f 00
+ 0x544f11:	mov edx, 0x995          	ba 95 09 00 00
+ 0x544f16:	lea rcx, [rip + 0x1fe2d3]	48 8d 0d d3 e2 1f 00
+ 0x544f1d:	call 0x3d0250           	e8 2e b3 e8 ff
+ 0x544f22:	xor r8d, r8d            	45 33 c0
+ 0x544f25:	mov edx, 0xb2           	ba b2 00 00 00
+ 0x544f2a:	mov ecx, 4              	b9 04 00 00 00
+ 0x544f2f:	call 0x3d0380           	e8 4c b4 e8 ff
+ 0x544f34:	xor eax, eax            	33 c0
+ 0x544f36:	mov rbx, qword ptr [rsp + 0x40]	48 8b 5c 24 40
+ 0x544f3b:	mov rbp, qword ptr [rsp + 0x48]	48 8b 6c 24 48
+ 0x544f40:	mov rsi, qword ptr [rsp + 0x50]	48 8b 74 24 50
+ 0x544f45:	mov rdi, qword ptr [rsp + 0x58]	48 8b 7c 24 58
+ 0x544f4a:	add rsp, 0x30           	48 83 c4 30
+ 0x544f4e:	pop r14                 	41 5e
+ 0x544f50:	ret                     	c3
+ 0x544f51:	mov rdx, qword ptr [rsp + 0x60]	48 8b 54 24 60
+ 0x544f56:	mov r9, rdi             	4c 8b cf
+ 0x544f59:	xor r8d, r8d            	45 33 c0
+ 0x544f5c:	mov rcx, rbx            	48 8b cb
+
+bytes at 0x544fd0: 48895c240857b820000000e8d044e8ff

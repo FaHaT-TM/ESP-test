@@ -1,0 +1,1 @@
+[dbg] w_=400 h_=300 client=400x300 display=400x300 swap=400x300 fmt=28

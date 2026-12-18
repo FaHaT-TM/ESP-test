@@ -1,0 +1,5 @@
+start
+hwnd 0x1706f6
+--after layered click
+LBUTTONDOWN
+LBUTTONUP

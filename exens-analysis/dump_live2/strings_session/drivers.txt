@@ -1,0 +1,4 @@
+     1  dxgkrnl.sys
+     1  ntosext.sys
+     1  werkernel.sys
+     1  ws2ifsl.sys

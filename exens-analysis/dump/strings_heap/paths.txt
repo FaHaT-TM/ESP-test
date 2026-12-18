@@ -1,0 +1,399 @@
+    20  https://github.com/dot-asm>
+    11  0c74acf8-9071-43ee-3d35-2263b2a89fcb
+    10  5298b528-05e7-466c-bb1d-3a03862756c9
+     7  9C7565A2-47C2-4869-B388-8C7F9AD8E577
+     7  Software\Policies\Microsoft\Windows\Safer\CodeIdentifiers
+     6  System\CurrentControlSet\Services\Tcpip\Parameters
+     5  Software\Microsoft\Windows NT\CurrentVersion\Windows
+     5  Software\Microsoft\Windows NT\CurrentVersion
+     5  Software\Classes
+     5  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Perflib
+     4  SOFTWARE\Microsoft\Windows NT\CurrentVersion
+     4  \\.\pipe
+     4  System\Setup
+     4  System\CurrentControlSet\Control\SafeBoot\Option
+     3  SOFTWARE\Classes
+     3  Software\Classes\
+     3  System\CurrentControlSet\Control
+     3  http://schemas.microsoft.com/SMI/2016/WindowsSettings
+     3  http://schemas.microsoft.com/SMI/2011/WindowsSettings
+     3  Software\Microsoft\Rpc
+     2  Software\Microsoft\LanguageOverlay
+     2  E429B25A-E5D3-4D1F-9BE3-0C608477E3A1
+     2  81D4E9C9-1D3B-41BC-9E6C-4B40BF79E35E
+     2  FA550B04-5AD7-411f-A5AC-CA038EC515D7
+     2  C2CB2CF0-AF47-413E-9780-8BC3A3C16068
+     2  https://016f8d5d58b74dbcab7a5d04126d4baa@sentry.exbo.net/65
+     2  37d680ba-6b50-45a3-b479-b8d979bf0e07
+     2  System\CurrentControlSet\Control\Keyboard Layout
+     2  https://symweb
+     2  https://msdl.microsoft.com/download/symbols
+     2  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Containers
+     2  Software\Microsoft\Windows\CurrentVersion\Internet Settings\Wpad
+     2  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppContainer\Mappings
+     2  System\CurrentControlSet\Services\
+     2  Software\Microsoft\Windows NT\CurrentVersion\ProfileList
+     2  Software\Policies\Microsoft\Windows\System
+     2  System\CurrentControlSet\Control\Lsa
+     2  System\CurrentControlSet\Control\Lsa\FipsAlgorithmPolicy
+     2  SYSTEM\CurrentControlSet\Control\Cryptography\ECCParameters
+     2  SOFTWARE\Policies\Microsoft\Windows\Appx
+     2  SOFTWARE\Microsoft\Windows\CurrentVersion\AppModelUnlock
+     2  System\CurrentControlSet\Control\ComputerName\ComputerName
+     2  \\.\MountPointManager
+     2  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Repository\Families
+     2  System\CurrentControlSet\Control\Session Manager
+     2  System\CurrentControlSet\Control\ComputerName\ActiveComputerName
+     2  SOFTWARE\CLASSES
+     2  Software\Microsoft\Windows\CurrentVersion\AppModel\StateChange
+     2  System\CurrentControlSet\Control\CommonGlobUserSettings\
+     2  SYSTEM\CurrentControlSet\Control\International
+     2  SYSTEM\CurrentControlSet\Control\CI\Developer\DeveloperUnlock
+     2  Software\Microsoft\Windows\CurrentVersion\Policies\DataCollection
+     2  Software\Microsoft\Windows NT\CurrentVersion\AeDebug
+     2  Software\Microsoft\Windows NT\CurrentVersion\AeDebugProtected
+     2  Software\Microsoft\Windows NT\CurrentVersion\AeDebugProtected\AutoExclusionList
+     2  Software\Microsoft\Windows NT\CurrentVersion\AeDebug\AutoExclusionList
+     2  FE10D39B-A7F1-412c-83BA-D00788532ABB
+     2  963F9E1B-197A-4664-B7D1-BCF5443A528D
+     2  36BBB745-0999-4FD8-A538-4D4D84E4BD09
+     2  1BD51F8C-8CFC-4708-A88D-5690DE4D5C16
+     2  SOFTWARE\Wow6432Node
+     2  SOFTWARE\Classes\Wow6432Node
+     2  \\.\DISPLAY
+     2  SYSTEM\CurrentControlSet\Services\crypt32
+     2  Software\Microsoft\Cryptography\Wintrust\Config
+     2  Software\Microsoft\Cryptography\CatalogDB
+     2  DA32E281-383E-49A1-900A-AF3B74B90B0E
+     2  Software\Microsoft\Rpc\Extensions
+     2  SYSTEM\CurrentControlSet\Services\Netlogon\Parameters\GpParameters
+     2  SYSTEM\CurrentControlSet\Services\Netlogon\Parameters
+     2  Software\Policies\Microsoft\Windows\Safer
+     2  \\.\WMIDataDevice
+     2  SYSTEM\CurrentControlSet\Control\Lsa
+     2  51B76210-7912-43EC-948A-BF867C0B324B
+     2  7B051648-D996-466B-81C5-47E032DDEB65
+     2  http://schemas.microsoft.com/SMI/2014/WindowsSettings
+     2  http://schemas.microsoft.com/SMI/2017/WindowsSettings
+     2  Software\Microsoft\OLE
+     2  Software\Microsoft\WindowsRuntime
+     2  Software\Classes\PackagedCom
+     2  http://schemas.microsoft.com/SMI/2020/WindowsSettings
+     2  http://schemas.microsoft.com/SMI/2019/WindowsSettings
+     2  http://schemas.microsoft.com/SMI/2005/WindowsSettings
+     2  SYSTEM\CurrentControlSet\Control\WOW
+     2  System\CurrentControlSet\Control\NLS\Language
+     2  System\CurrentControlSet\Services
+     2  Software\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\
+     2  System\CurrentControlSet\Control\MUI\UILanguages
+     1  7C472071-36A7-4709-88CC-859513E583A9
+     1  9A4E8FC7-76BF-4A63-980D-FADDADF7E987
+     1  409C8376-007B-4357-AE8E-26316EE3FB0D
+     1  03B5835F-F03C-411B-9CE2-AA23E1171E36
+     1  A76C93D9-5523-4E90-AAFA-4DB112F9AC76
+     1  A028AE76-01B1-46C2-99C4-ACD9858AE02F
+     1  B5FE1F02-D5F2-4445-9C03-C568F23C99A1
+     1  3CAB88B7-CC3E-46A6-9765-B772AD7761FF
+     1  5FB02EC5-0A77-4684-B4FA-DEF8A2195628
+     1  591AE943-56BE-48F6-8966-06B43915CC5A
+     1  531FDEBF-9B4C-4A43-A2AA-960E8FCDC732
+     1  6024B45F-5C54-11D4-B921-0080C882687E
+     1  B115690A-EA02-48D5-A231-E3578D2FDF80
+     1  B2F9C502-1742-11D4-9790-0080C882687E
+     1  System\CurrentControlSet\Services\Tcpip6\Parameters\Winsock
+     1  e1a25daa-52be-4355-85a4-69bd03a4e435
+     1  9D320138-89FF-4E6B-9316-3A1A0708D77F
+     1  2D905E07-FC38-4b89-83E1-931D3630937F
+     1  Software\Microsoft\RegEdt32
+     1  SOFTWARE\\MICROSOFT\\CLOCK
+     1  Software\Microsoft\Windows NT\CurrentVersion\Devices
+     1  SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\EXTENSIONS
+     1  SOFTWARE\\MICROSOFT\\CHARMAP
+     1  SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\NETWORK\\PERSISTENT CONNECTIONS
+     1  Software\Microsoft\Windows NT\CurrentVersion\PrinterPorts
+     1  SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\TRUETYPE
+     1  SOFTWARE\\MICROSOFT\\WINDOWS NT\\CURRENTVERSION\\TWAIN
+     1  SOFTWARE\\MICROSOFT\\WINDOWS HELP
+     1  SYSTEM\\CURRENTCONTROLSET\\CONTROL\\WOW
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Exens
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall
+     1  Software\Microsoft\Windows NT\CurrentVersion\MiniDumpAuxiliaryDlls
+     1  Software\Microsoft\Windows NT\CurrentVersion\KnownManagedDebuggingDlls
+     1  Software\Microsoft\Windows NT\CurrentVersion\KnownFunctionTableDlls
+     1  SOFTWARE\Wow6432Node\Microsoft\Windows Kits\Ceip
+     1  SOFTWARE\Microsoft\Windows Kits\Ceip
+     1  Software\Microsoft\VisualStudio\MSPDB
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Hotfix
+     1  e2011457-1546-43c5-a5fe-008deee3d3f0
+     1  35138b9a-5d96-4fbd-8e2d-a2440225f93a
+     1  4a2f28e3-53b9-4441-ba9c-d69d4a4a6e38
+     1  1f676c76-80e1-4239-95bb-83d0f6d0da78
+     1  8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a
+     1  System\CurrentControlSet\Services\Tcpip\Parameters\Interfaces
+     1  System\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\?\DhcpRequestOptions
+     1  System\CurrentControlSet\Services\Dhcp\Parameters\Options
+     1  System\CurrentControlSet\Services\Tcpip6\Parameters
+     1  System\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\?\DhcpClassId
+     1  System\CurrentControlSet\Services\Dhcp\Parameters\DhcpClientClassLocation
+     1  System\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\?\DhcpClassIdBin
+     1  \\.\NDIS
+     1  System\CurrentControlSet\Services\Tcpip6\Parameters\Interfaces
+     1  System\CurrentControlSet\Services\Dhcp\Parametersv6\Dhcp6ClientClassLocation
+     1  System\CurrentControlSet\Services\Tcpip6\Parameters\Interfaces\?\Dhcpv6ClassIdBin
+     1  Software\Microsoft\windows\CurrentVersion\Internet Settings
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings
+     1  SYSTEM\CurrentControlSet\Services\Dnscache\Parameters\dnscache
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\WinHttp
+     1  F932B6C7-3A20-46A0-B8A0-8894AA421973
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\Connections
+     1  SOFTWARE\Policies\Microsoft\Windows\CurrentVersion\Internet Settings
+     1  Software\Policies\Microsoft\Internet Explorer\Main
+     1  Software\Policies\Microsoft\Windows\CurrentVersion\Internet Settings
+     1  SOFTWARE\Policies\Microsoft\Windows
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\PolicyExtensions
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\
+     1  SOFTWARE\Policies\Microsoft\Windows\
+     1  SYSTEM\CurrentControlSet\Services\NlaSvc\Parameters\Internet
+     1  F241A81C-FFA1-4CDB-83B9-F2000E3A2EA8
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\WinHttp\Passport Test
+     1  D00AA0AC-5A6E-4001-B586-E4B72BECDC19
+     1  https://%s:%hu
+     1  http://%s/%s
+     1  ABD802E8-FFCC-40D2-A5F1-F04B1D12CBC8
+     1  abe2869f-9b47-4cd9-a358-c22904dba7f7
+     1  82BD0E67-9FEA-4748-8672-D5EFE5B779B0
+     1  System\CurrentControlSet\Control\Terminal Server\WinStations
+     1  System\CurrentControlSet\Control\Terminal Server\Wds\rdpwd\Pds\tssecsrv
+     1  Software\Microsoft\Windows\DWM
+     1  Software\Microsoft\Avalon.Graphics
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Scaling
+     1  1F046ABF-3202-4DC1-8CB5-3C67617CE1FA
+     1  384742B1-2A77-4CB3-8CF8-1136F5E17E59
+     1  SYSTEM\CurrentControlSet\Services\NetBT\Parameters
+     1  System\CurrentControlSet\Services\NcbService\NCB
+     1  SYSTEM\CurrentControlSet\Services\Winsock\Setup Migration\Providers
+     1  SYSTEM\CurrentControlSet\Services\Winsock\Parameters
+     1  System\CurrentControlSet\Services\Winsock\Parameters\TCP on SAN
+     1  SYSTEM\CurrentControlSet\Services\WinSock2\Parameters
+     1  System\CurrentControlSet\Services\Winsock\Parameters\TCP on SAN\
+     1  System\CurrentControlSet\Services\AFD
+     1  SYSTEM\CurrentControlSet\Control\ServiceProvider\ServiceTypes
+     1  System\CurrentControlSet\Services\Tcpip\ServiceProvider
+     1  SYSTEM\CurrentControlSet\Control\ServiceProvider\ServiceTypes\
+     1  SYSTEM\CurrentControlSet\Control\ServiceProvider\Order
+     1  HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services
+     1  System\CurrentControlSet\Services\Tcp\Parameters
+     1  System\CurrentControlSet\Services\Tcp\VParameters
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\msasn1
+     1  System\CurrentControlSet\Control\ProfileList
+     1  Software\Microsoft\Windows NT\CurrentVersion\ProfileGuid
+     1  Software\Microsoft\Windows\CurrentVersion\UserState\UserStateTechnologies\ConfigurationControls
+     1  Software\Microsoft\Windows\CurrentVersion\UserState\RoamingUserProfile
+     1  Software\Microsoft\Windows NT\CurrentVersion\Winlogon
+     1  SYSTEM\CurrentControlSet\Policies\Microsoft\Cryptography\Configuration
+     1  System\CurrentControlset\Control\Lsa
+     1  Software\Microsoft\Internet Explorer\International
+     1  Software\Microsoft\Windows\CurrentVersion\URL\Prefixes
+     1  SOFTWARE\Policies\Microsoft\Windows\CurrentVersion\AppModel\StateManager
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\SystemAppData\
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Repository\Packages\
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Repository\Families\%s
+     1  Software\Classes\Local Settings\ImmutableMuiCache
+     1  Software\Classes\Local Settings\MuiCache
+     1  SYSTEM\CurrentControlSet\Control\MUI\StringCacheSettings
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Repository\Packages
+     1  Software\Policies\Microsoft\System\DNSClient
+     1  Software\Policies\Microsoft\Control Panel\International\Calendars\TwoDigitYearMax
+     1  System\CurrentControlSet\Services\CCG
+     1  Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap
+     1  Software\Policies\Microsoft\Control Panel\International
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Time Zones
+     1  Software\Microsoft\Windows\CurrentVersion\URL\DefaultPrefix
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Repository\Families\...family...
+     1  Software\Policies\Microsoft\Windows\DataCollection
+     1  SYSTEM\Software\Microsoft\TIP
+     1  00000000-0000-0000-0000-000000000000
+     1  Software\Microsoft\Windows\CurrentVersion\Appx
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Repository
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\PackageRepository
+     1  Software\Microsoft\Windows\CurrentVersion\Appx\PackageVolumes
+     1  Software\Microsoft\Wow64\x86\xtajit
+     1  System\CurrentControlSet\Control\FileSystem\
+     1  SYSTEM\CURRENTCONTROLSET\HARDWARE PROFILES\CURRENT
+     1  SOFTWARE\Microsoft\AppModel\Lookaside\Packages
+     1  Software\Microsoft\Windows NT\CurrentVersion\Terminal Server
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Repository\Families\%s\%s
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Repository\Families\...PackageFamilyName...
+     1  Software\Microsoft\Windows\CurrentVersion\Policies\Packages\Applications
+     1  Software\Microsoft\Windows\CurrentVersion\Policies\Packages\Applications\ContentUriRules
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Mappings
+     1  Software\Microsoft\Windows\CurrentVersion\AppModel
+     1  Hardware\DeviceMap\SERIALCOMM
+     1  \\.\COM
+     1  SOFTWARE\Microsoft\AppModel\Lookaside
+     1  SYSTEM\Software\Microsoft\TIP\TestResults
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\LanguagePack\DataStore_V1.0
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\LanguagePack\SurrogateFallback
+     1  SOFTWARE\Policies\Microsoft\Windows NT\Printers
+     1  Software\Microsoft\Windows NT\CurrentVersion\Type 1 Installer\Type 1 Fonts
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\FontLink\SystemLink
+     1  Software\Microsoft\Windows NT\CurrentVersion\GRE_Initialize
+     1  SYSTEM\CurrentControlSet\Control\MiniNT
+     1  Software\Microsoft\Cryptography\OID
+     1  Software\Microsoft\Cryptography\OID\
+     1  SYSTEM\CurrentControlSet\Services\KDC
+     1  Software\Microsoft\Cryptography\OID\EncodingType 0\CertDllCreateCertificateChainEngine\Config
+     1  SYSTEM\CurrentControlSet\Control\CI\Config
+     1  Software\Microsoft\SystemCertificates\Root\ProtectedRoots
+     1  Software\Microsoft\SystemCertificates
+     1  Software\Microsoft\SystemCertificates\AuthRoot\AutoUpdate
+     1  Software\Policies\Microsoft\SystemCertificates\TrustedPublisher\Safer
+     1  Software\Microsoft\SystemCertificates\TrustedPublisher\Safer
+     1  Software\Policies\Microsoft\SystemCertificates\Root\ProtectedRoots
+     1  Software\Policies\Microsoft\SystemCertificates\AuthRoot
+     1  http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en
+     1  Software\Policies\Microsoft\SystemCertificates
+     1  Software\Microsoft\EnterpriseCertificates
+     1  Software\Policies\Microsoft\SystemCertificates\ChainEngine\Config
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppContainer\Mappings\%s
+     1  Software\Microsoft\Cryptography\Services
+     1  Software\Microsoft\WCOSCertificates
+     1  https://%s/%s/%s
+     1  https://%s.pinrules.crt/%s
+     1  Software\Microsoft\Windows\Windows Error Reporting
+     1  SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\DataCollection
+     1  Software\Microsoft\Windows\CurrentVersion\PFX
+     1  Software\Microsoft\Cryptography\PFX
+     1  Software\Microsoft\Cryptography\OID\EncodingType 0\CertDllCreateCertificateChainEngine\Config\ClientAuthSortOrder
+     1  Software\Microsoft
+     1  http://www.microsoft.com/pki/certs/MicrosoftCodeVerifRoot.crt0
+     1  System\CurrentControlSet\Services\WinTrust\TrustProviders
+     1  Software\Microsoft\Cryptography\PersonalCertificates\ClientAuth
+     1  Software\Microsoft\Internet Explorer\Security
+     1  Software\Microsoft\Windows\CurrentVersion\WinTrust\Trust Providers\Software Publishing
+     1  Software\Microsoft\Cryptography\Providers\Trust\Initialization
+     1  Software\Microsoft\Cryptography\Providers\Trust\Message
+     1  Software\Microsoft\Cryptography\Providers\Trust\Signature
+     1  Software\Microsoft\Cryptography\Providers\Trust\Certificate
+     1  Software\Microsoft\Cryptography\Providers\Trust\CertCheck
+     1  Software\Microsoft\Cryptography\Providers\Trust\FinalPolicy
+     1  Software\Microsoft\Cryptography\Providers\Trust\DiagnosticPolicy
+     1  Software\Microsoft\Cryptography\Providers\Trust\Cleanup
+     1  System\CurrentControlSet\Control\AppID\Configuration\SMARTLOCKER
+     1  Software\Microsoft\Cryptography\Providers\Trust\Usages
+     1  System\CurrentControlSet\Control\CI\Policy
+     1  Software\Microsoft\Rpc\SecurityService
+     1  System\CurrentControlSet\Services\Rpc\Linkage
+     1  System\CurrentControlSet\Services\Rpc
+     1  Software\Policies\Microsoft\Windows NT\Rpc
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Virtualization\HvSocket\Addresses
+     1  Software\Microsoft\Rpc\Internet
+     1  System\CurrentControlSet\Control\SecurityProviders
+     1  Software\Microsoft\Rpc\SystemParameter001
+     1  SYSTEM\CurrentControlSet\Services
+     1  System\CurrentControlSet\Control\IDConfigDB
+     1  System\CurrentControlSet\Control\LSA\AccessProviders
+     1  Software\Microsoft\RemoteRegistryClient
+     1  System\CurrentControlSet\Control\Srp\GP\
+     1  Software\Microsoft\Windows\CurrentVersion\Group Policy\Appmgmt
+     1  Software\Microsoft\Windows NT\CurrentVersion\Diagnostics
+     1  8c7daf44-b6dc-11d1-9a4c-0020af6e7c57
+     1  System\CurrentControlSet\Control\SrpExtensionConfig
+     1  HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SystemRoot%
+     1  HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\ProgramFilesDir%
+     1  765294BA-60BC-48B8-92E9-89FD77769D91
+     1  Software\Microsoft\Windows\Tablet PC\
+     1  Software\Policies\Microsoft\Windows\Display
+     1  System\CurrentControlSet\Control\Error Message Instrument\
+     1  System\CurrentControlSet\Control\Keyboard Layouts\
+     1  System\CurrentControlSet\Control\Keyboard Layout\
+     1  Software\Microsoft\Windows\CurrentVersion\Media Center\
+     1  Software\Microsoft\Windows\CurrentVersion\Reliability
+     1  Software\Policies\Microsoft\Windows NT\Reliability
+     1  System\CurrentControlSet\Services\EventLog\Application\Error Instrument\
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags
+     1  System\CurrentControlSet\Services\i8042prt\Parameters
+     1  \\.\Nsi
+     1  Software\Microsoft\HookOleObject
+     1  b5866878-bd99-11d0-b04b-00c04fd91550
+     1  SOFTWARE\Microsoft\OLE\Diagnosis
+     1  Software\Microsoft\Ole\FeatureDevelopmentProperties
+     1  Software\Microsoft\OLE\AppCompat
+     1  SOFTWARE\Microsoft\OLE
+     1  Software\Microsoft\Ole\AppCompat
+     1  Software\Classes\Unmarshalers\System\
+     1  Software\Microsoft\OLE\Tracing
+     1  Software\Classes\Local Settings
+     1  Software\Microsoft\Ole
+     1  Software\Microsoft\COM3
+     1  Software\Policies\Microsoft\Windows\App Management
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options
+     1  SOFTWARE\Microsoft\Ole\AppCompat\DisablePerAppHive
+     1  Software\Microsoft\WindowsRuntime\AllowedCOMCLSIDs\
+     1  Software\Classes\Extensions
+     1  Software\Classes\ActivatableClasses
+     1  00030003-0000-0000-C000-000000000046
+     1  00000003-0000-0000-C000-000000000046
+     1  Software\Microsoft\Windows\CurrentVersion\Diagnostics\DiagTrack\Partners\COM\RundownIIDsOfInterest
+     1  SOFTWARE\Microsoft\Windows NT\CurrentVersion\DebugObjectRPCEnabled
+     1  SOFTWARE\Microsoft\Ole\Extensions
+     1  Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppContainer\Mappings\
+     1  System\CurrentControlSet\Control\Nls\Sorting\Ids
+     1  Software\Microsoft\Windows\CurrentVersion\SideBySide
+     1  Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+     1  http://schemas.microsoft.com/SMI/2013/WindowsSettings
+     1  System\CurrentControlSet\Control\Terminal Server
+     1  System\CurrentControlSet\Control\ComputerName
+     1  SYSTEM\Setup
+     1  SYSTEM\CurrentControlSet\Control\WinInit
+     1  0497B57D-2E66-424F-A0C6-157CD5D41700
+     1  System\CurrentControlSet\Control\Session Manager\AppCertDlls
+     1  System\CurrentControlSet\Control\MUI\CallbackDlls
+     1  System\CurrentControlSet\Services\LanmanServer\Parameters
+     1  System\CurrentControlSet\Services\DnsCache\Parameters
+     1  Software\Microsoft\CoreShell\Oobe
+     1  Software\Microsoft\Windows NT\CurrentVersion\Terminal Server\Compatibility\Applications\
+     1  Software\Policies\Microsoft\Windows\AppCompat
+     1  Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Quirks
+     1  Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\InstalledSDB
+     1  Software\Microsoft\Windows\Containers
+     1  \\.\PhysicalDrive
+     1  Software\Microsoft\IdentityStore\Providers
+     1  Software\Microsoft\SecurityManager\TransientObjects\
+     1  System\CurrentControlSet\Control\MiniNT
+     1  SYSTEM\CurrentControlSet\Control\WMI\Security
+     1  System\CurrentControlSet\Services\Winsock2\Parameters
+     1  System\CurrentControlSet\Services\WinSock2\Parameters
+     1  HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\WinSock2\Parameters
+     1  System\CurrentControlSet\Services\WS2IFSL
+     1  Software\Microsoft\Windows NT\CurrentVersion\OEM
+     1  Software\Microsoft\SecurityManager\AdminCapabilities
+     1  HARDWARE\DESCRIPTION\System\CentralProcessor\0
+     1  Software\Policies\Microsoft\Control Panel\Desktop
+     1  Software\Policies\Microsoft\MUI\Settings
+     1  System\CurrentControlSet\Control\MUI\Settings
+     1  System\CurrentControlSet\Control\ProductOptions
+     1  System\CurrentControlSet\Control\StateSeparation\RedirectionMap\Files
+     1  System\CurrentControlSet\Control\StateSeparation\RedirectionMap\Keys
+     1  Hardware\DeviceMap
+     1  Software\Microsoft\Windows NT\CurrentVersion\Image File Execution Options
+     1  SYSTEM\CurrentControlSet\Control\Session Manager
+     1  System\CurrentControlSet\Control\Srp\GP\DLL
+     1  Software\Microsoft\Windows\CurrentVersion\SideBySide\AssemblyStorageRoots
+     1  System\CurrentControlSet\Control\Session Manager\kernel
+     1  SYSTEM\CurrentControlSet\Control\Nls\CustomLocale
+     1  Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Compatibility Assistant\
+     1  Software\Microsoft\SQMClient\Windows\WMR
+     1  Software\Microsoft\Windows\Windows Error Reporting\Escalation
+     1  Software\Microsoft\Windows
+     1  System\CurrentControlSet\Control\Session Manager\Safe Load Prefixes
+     1  SYSTEM\CurrentControlSet\Control
+     1  System\CurrentControlSet\Control\MUI\Settings\LanguageConfiguration
+     1  SOFTWARE\Microsoft\windows nt\CurrentVersion\Image File Execution Options\
+     1  SYSTEM\CurrentControlSet\Control\Session Manager\Segment Heap
+     1  System\CurrentControlSet\Control\ValidationRunlevels
+     1  System\CurrentControlSet\Control\MUI\UILanguages\PendingDelete
+     1  http://go.microsoft.com/fwlink/?LinkId=228610 for recommended diagnostic steps and the procedure to re-enable account creation.
+     1  https://go.microsoft.com/fwlink/?linkid=851152 for more information.
+     1  https://go.microsoft.com/fwlink/?linkid=852747

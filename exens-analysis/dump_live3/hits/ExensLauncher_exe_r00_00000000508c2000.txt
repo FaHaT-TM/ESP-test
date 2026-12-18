@@ -1,0 +1,9 @@
+base 0x508c2000  size 65536
+applicationframehost.exe
+brave.exet.exe
+dax3api.exe
+freebuff.exeeupdate.exe
+svchost.exec.exener.exe
+wininit.exeontainer.exe
+wlanext.exe.exe
+

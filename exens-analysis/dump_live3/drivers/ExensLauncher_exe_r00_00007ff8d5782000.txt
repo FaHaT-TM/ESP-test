@@ -1,0 +1,3 @@
+base 0x7ff8d5782000  size 8192
+PSAPI.DLL EmptyWorkingSet EnumDeviceDrivers EnumPageFilesA EnumPageFilesW EnumProcessModules EnumProcessModulesEx EnumProcesses GetDeviceDriverBaseNameA GetDeviceDriverBaseNameW GetDevic
+RtlCaptureContext   RtlLookupFunctionEntry  + RtlVirtualUnwind  ntdll.dll   K32EnumDeviceDrivers    K32GetDeviceDriverFileNameW   K32GetModuleFileNameExW   K32GetWsChangesEx   K32EmptyWorkingSet    K32GetProcessImageFileNameW   K32QueryWor

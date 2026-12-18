@@ -1,0 +1,26 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261212154243
+Имя пользователя: DESKTOP-5UR8C7N\1vvv1
+Запуск от имени пользователя: DESKTOP-5UR8C7N\1vvv1
+Имя конфигурации: 
+Компьютер: DESKTOP-5UR8C7N (Microsoft Windows NT 10.0.19045.0)
+Ведущее приложение: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\1vvv1\Documents\.freebuff\exens-analysis\tools\_run_handle_names_inner.ps1
+ИД процесса: 8740
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+rows: 238
+named: 33 of 238
+wrote C:\Users\1vvv1\Documents\.freebuff\exens-analysis\recon-runs\20261212-153122\handles\names_second.tsv
+py exit: 0
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261212154244
+**********************

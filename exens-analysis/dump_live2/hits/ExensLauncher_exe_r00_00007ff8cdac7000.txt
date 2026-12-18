@@ -1,0 +1,11 @@
+base 0x7ff8cdac7000  size 438272
+
+CheckMultiPlaneOverlaySupport3
+CheckMultiplaneOverlaySupport failed: Exception thrown.
+CheckMultiplaneOverlaySupport failed: MPO plane resource is null.
+CheckMultiplaneOverlaySupport failed: plane resource is null.
+CheckMultiplaneOverlaySupport failed: resource QI for Texture 2d.
+CheckMultiplaneOverlaySupport failed: resource QI for resource internal.
+CheckMultiplaneOverlaySupport failed: resource kernel handle is null.
+D3D11on12_GetPresentMultiplaneOverlay
+PresentMultiplaneOverlay2

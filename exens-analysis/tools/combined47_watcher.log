@@ -1,0 +1,23 @@
+combined47 watcher start 04:41:57 duration 180s
+debug_privilege=True
+[04:41:57] attach pid 15736
+[04:41:57] {'t': 'hooked', 'fn': 'fill4_entry_3977d0', 'rva': '0x3977d0', 'addr': '0x7ff7b6ed77d0', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:41:57] {'t': 'hooked', 'fn': 'fill4_entry_4213d0', 'rva': '0x4213d0', 'addr': '0x7ff7b6f613d0', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:41:57] {'t': 'hooked', 'fn': 'fill5_pred_48e6eb', 'rva': '0x48e6eb', 'addr': '0x7ff7b6fce6eb', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:41:57] {'t': 'hooked', 'fn': 'fill6_pred_5a3d80', 'rva': '0x5a3d80', 'addr': '0x7ff7b70e3d80', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:41:57] {'t': 'hooked', 'fn': 'fill7_entry_3feb70', 'rva': '0x3feb70', 'addr': '0x7ff7b6f3eb70', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:41:57] {'t': 'hooked', 'fn': 'down_wrap_3a3530', 'rva': '0x3a3530', 'addr': '0x7ff7b6ee3530', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:41:57] {'t': 'hooked', 'fn': 'down_wrap_3a3590', 'rva': '0x3a3590', 'addr': '0x7ff7b6ee3590', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:41:57] {'t': 'hooked', 'fn': 'down_wrap_3a3c60', 'rva': '0x3a3c60', 'addr': '0x7ff7b6ee3c60', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:41:57] {'t': 'hooked', 'fn': 'down_big_3a4200', 'rva': '0x3a4200', 'addr': '0x7ff7b6ee4200', 'how': 'scanerr', 'off': None, 'rva_match': None, 'hits': None, 'err': 'Error: access violation accessing 0x7ff7b73de000'}
+[04:41:57] {'t': 'readyCombined47'}
+[04:41:57] hooked pid 15736
+[04:42:53] {'t': 'combined_enter', 'fn': 'down_wrap_3a3c60', 'rva': '0x3a3c60', 'n': 1, 'tid': 1764, 'rcx': '0x567940', 'rdx': '0x0', 'r8': '0x0', 'r9': '0x0', 'ret_rva': '0x994c23', 'ret_abs': '0x7ff7b74d4c23'}
+[04:42:53] {'t': 'combined_enter', 'fn': 'down_big_3a4200', 'rva': '0x3a4200', 'n': 1, 'tid': 1764, 'rcx': '0x567940', 'rdx': '0x0', 'r8': '0x0', 'r9': '0x0', 'ret_rva': '0x3a3ca1', 'ret_abs': '0x7ff7b6ee3ca1'}
+[04:42:53] {'t': 'combined_leave', 'fn': 'down_big_3a4200', 'rva': '0x3a4200', 'n': 1, 'rax': '0x1'}
+[04:42:53] {'t': 'combined_leave', 'fn': 'down_wrap_3a3c60', 'rva': '0x3a3c60', 'n': 1, 'rax': '0x1'}
+[04:43:11] {'t': 'combined_enter', 'fn': 'down_wrap_3a3c60', 'rva': '0x3a3c60', 'n': 2, 'tid': 1764, 'rcx': '0x567c60', 'rdx': '0x0', 'r8': '0x0', 'r9': '0x0', 'ret_rva': '0x994c23', 'ret_abs': '0x7ff7b74d4c23'}
+[04:43:11] {'t': 'combined_enter', 'fn': 'down_big_3a4200', 'rva': '0x3a4200', 'n': 2, 'tid': 1764, 'rcx': '0x567c60', 'rdx': '0x0', 'r8': '0x0', 'r9': '0x0', 'ret_rva': '0x3a3ca1', 'ret_abs': '0x7ff7b6ee3ca1'}
+[04:43:11] {'t': 'combined_leave', 'fn': 'down_big_3a4200', 'rva': '0x3a4200', 'n': 2, 'rax': '0x1'}
+[04:43:11] {'t': 'combined_leave', 'fn': 'down_wrap_3a3c60', 'rva': '0x3a3c60', 'n': 2, 'rax': '0x1'}
+combined47 watcher done
